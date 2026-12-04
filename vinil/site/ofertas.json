@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-04T07:56:17.125Z",
+ "geradoEm": "2026-12-04T20:53:25.907Z",
  "teto": 200,
  "tetoVarredura": 120,
  "fatorDiscogs": 0.9,
@@ -48,6 +48,22 @@
   }
  ],
  "ofertas": [
+  {
+   "id": "Locomotiva Discos:985b5d",
+   "fonte": "Locomotiva Discos",
+   "titulo": "COMPACTO RETROFOGUETES - THE NEW HYPNOTIC WAVE OF... 7\" (VINIL VERDE)",
+   "preco": 75,
+   "url": "https://www.locomotivadiscos.com.br/pd-985b5d-compacto-retrofoguetes-the-new-hypnotic-wave-of-7-vinil-verde.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/985B5D/18B6215/330xN.jpg",
+   "busca": "Ottis Redding",
+   "precoTotal": 75,
+   "teto": 120,
+   "criterios": {
+    "teto": true,
+    "discogs": null,
+    "maisBarato": null
+   }
+  },
   {
    "id": "Baratos Afins:202161374",
    "fonte": "Baratos Afins",
@@ -199,12 +215,11 @@
    }
   },
   {
-   "id": "Locomotiva Discos:96812b",
-   "fonte": "Locomotiva Discos",
-   "titulo": "LP VÁRIOS ARTISTAS - A DIVINA TRAGÉDIA - ALTERNATIVE POST-PUNK VOL. 3",
+   "id": "Baratos Afins:363303609",
+   "fonte": "Baratos Afins",
+   "titulo": "LOS EX TRIDENTES - LP",
    "preco": 150,
-   "url": "https://www.locomotivadiscos.com.br/pd-96812b-lp-varios-artistas-a-divina-tragedia-alternative-post-punk-vol-3.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/96812B/183D68B/330xN.jpg",
+   "url": "https://www.baratosafins.com.br/los-ex-tridentes-lp",
    "busca": "punk",
    "precoTotal": 150,
    "teto": 120,
@@ -215,11 +230,12 @@
    }
   },
   {
-   "id": "Baratos Afins:363303609",
-   "fonte": "Baratos Afins",
-   "titulo": "LOS EX TRIDENTES - LP",
+   "id": "Locomotiva Discos:96812b",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP VÁRIOS ARTISTAS - A DIVINA TRAGÉDIA - ALTERNATIVE POST-PUNK VOL. 3",
    "preco": 150,
-   "url": "https://www.baratosafins.com.br/los-ex-tridentes-lp",
+   "url": "https://www.locomotivadiscos.com.br/pd-96812b-lp-varios-artistas-a-divina-tragedia-alternative-post-punk-vol-3.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/96812B/183D68B/330xN.jpg",
    "busca": "punk",
    "precoTotal": 150,
    "teto": 120,
@@ -336,21 +352,6 @@
    }
   },
   {
-   "id": "Baratos Afins:202092391",
-   "fonte": "Baratos Afins",
-   "titulo": "ATLANTIC JAZZ PIANO- LP",
-   "preco": 180,
-   "url": "https://www.baratosafins.com.br/produto/atlantic-jazz-piano.html",
-   "busca": "jazz",
-   "precoTotal": 180,
-   "teto": 120,
-   "criterios": {
-    "teto": false,
-    "discogs": null,
-    "maisBarato": null
-   }
-  },
-  {
    "id": "Baratos Afins:202092536",
    "fonte": "Baratos Afins",
    "titulo": "ATLANTIC JAZZ THE AVANT-GARDE- LP",
@@ -420,6 +421,37 @@
    "url": "https://www.locomotivadiscos.com.br/pd-97d97e-lp-the-exploited-punks-not-dead-novo-lacrado.html",
    "imagem": "https://s3.amazonaws.com/img.iluria.com/product/97D97E/1894AAD/330xN.jpg",
    "busca": "punk",
+   "precoTotal": 220,
+   "teto": 120,
+   "criterios": {
+    "teto": false,
+    "discogs": null,
+    "maisBarato": null
+   }
+  },
+  {
+   "id": "Baratos Afins:202092391",
+   "fonte": "Baratos Afins",
+   "titulo": "ATLANTIC JAZZ PIANO- LP",
+   "preco": 220,
+   "url": "https://www.baratosafins.com.br/produto/atlantic-jazz-piano.html",
+   "busca": "jazz",
+   "precoTotal": 220,
+   "teto": 120,
+   "criterios": {
+    "teto": false,
+    "discogs": null,
+    "maisBarato": null
+   }
+  },
+  {
+   "id": "Locomotiva Discos:98368b",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP OMEGA - OMEGA (USADO) (EX)",
+   "preco": 220,
+   "url": "https://www.locomotivadiscos.com.br/pd-98368b-lp-omega-omega-usado-ex.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/98368B/18AC776/330xN.jpg",
+   "busca": "Ottis Redding",
    "precoTotal": 220,
    "teto": 120,
    "criterios": {
@@ -520,11 +552,11 @@
    "observacao": "Menor preço entre 10 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "the-rapture-pieces-of-the-people-we-love",
    "busca": "The Rapture – Pieces of the People We Love",
-   "precoTotal": 283.52,
+   "precoTotal": 286.72,
    "custos": {
-    "frete": 112.4,
-    "impostoImportacao": 80.56,
-    "icms": 53.7,
+    "frete": 114,
+    "impostoImportacao": 81.52,
+    "icms": 54.34,
     "despacho": 15
    },
    "teto": 200,
@@ -597,11 +629,11 @@
    "observacao": "Menor preço entre 10 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "rotten-mind-unflavored",
    "busca": "Rotten Mind – Unflavored",
-   "precoTotal": 325.16,
+   "precoTotal": 328.36,
    "custos": {
-    "frete": 112.4,
-    "impostoImportacao": 93.05,
-    "icms": 62.03,
+    "frete": 114,
+    "impostoImportacao": 94.01,
+    "icms": 62.67,
     "despacho": 15
    },
    "teto": 200,
@@ -737,11 +769,11 @@
    "observacao": "Menor preço entre 14 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "foals-what-went-down",
    "busca": "Foals – What went down",
-   "precoTotal": 420.66,
+   "precoTotal": 423.86,
    "custos": {
-    "frete": 112.4,
-    "impostoImportacao": 121.7,
-    "icms": 81.13,
+    "frete": 114,
+    "impostoImportacao": 122.66,
+    "icms": 81.77,
     "despacho": 15
    },
    "teto": 200,
@@ -766,11 +798,11 @@
    "observacao": "Menor preço entre 6 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "rotten-mind-unflavored",
    "busca": "Rotten Mind – Unflavored",
-   "precoTotal": 441.76,
+   "precoTotal": 444.96,
    "custos": {
-    "frete": 112.4,
-    "impostoImportacao": 128.03,
-    "icms": 85.35,
+    "frete": 114,
+    "impostoImportacao": 128.99,
+    "icms": 85.99,
     "despacho": 15
    },
    "teto": 200,
@@ -811,11 +843,11 @@
    "observacao": "Menor preço entre 6 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "rotten-mind-unflavored",
    "busca": "Rotten Mind – Unflavored",
-   "precoTotal": 483.6,
+   "precoTotal": 486.8,
    "custos": {
-    "frete": 112.4,
-    "impostoImportacao": 140.58,
-    "icms": 93.72,
+    "frete": 114,
+    "impostoImportacao": 141.54,
+    "icms": 94.36,
     "despacho": 15
    },
    "teto": 200,
@@ -840,11 +872,11 @@
    "observacao": "Menor preço entre 36 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "home-front-games-of-power",
    "busca": "Home Front – Games of Power",
-   "precoTotal": 508.5,
+   "precoTotal": 511.7,
    "custos": {
-    "frete": 112.4,
-    "impostoImportacao": 148.05,
-    "icms": 98.7,
+    "frete": 114,
+    "impostoImportacao": 149.01,
+    "icms": 99.34,
     "despacho": 15
    },
    "teto": 200,
@@ -869,11 +901,11 @@
    "observacao": "Menor preço entre 1 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "schedule-1-crucible",
    "busca": "Schedule 1 – Crucible",
-   "precoTotal": 520.3,
+   "precoTotal": 523.5,
    "custos": {
-    "frete": 112.4,
-    "impostoImportacao": 151.59,
-    "icms": 101.06,
+    "frete": 114,
+    "impostoImportacao": 152.55,
+    "icms": 101.7,
     "despacho": 15
    },
    "teto": 200,
@@ -898,11 +930,11 @@
    "observacao": "Menor preço entre 1 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "schedule-1-crucible",
    "busca": "Schedule 1 – Crucible",
-   "precoTotal": 688.6,
+   "precoTotal": 691.8,
    "custos": {
-    "frete": 112.4,
-    "impostoImportacao": 202.08,
-    "icms": 134.72,
+    "frete": 114,
+    "impostoImportacao": 203.04,
+    "icms": 135.36,
     "despacho": 15
    },
    "teto": 200,
@@ -927,11 +959,11 @@
    "observacao": "Menor preço entre 8 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "lcd-soundsystem-sound-of-silver",
    "busca": "LCD Soundsystem – Sound of Silver",
-   "precoTotal": 734.82,
+   "precoTotal": 738.02,
    "custos": {
-    "frete": 112.4,
-    "impostoImportacao": 215.95,
-    "icms": 143.96,
+    "frete": 114,
+    "impostoImportacao": 216.91,
+    "icms": 144.6,
     "despacho": 15
    },
    "teto": 200,
@@ -956,11 +988,11 @@
    "observacao": "Menor preço entre 8 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "lcd-soundsystem-sound-of-silver",
    "busca": "LCD Soundsystem – Sound of Silver",
-   "precoTotal": 849.58,
+   "precoTotal": 852.78,
    "custos": {
-    "frete": 112.4,
-    "impostoImportacao": 250.37,
-    "icms": 166.92,
+    "frete": 114,
+    "impostoImportacao": 251.33,
+    "icms": 167.56,
     "despacho": 15
    },
    "teto": 200,
@@ -985,11 +1017,11 @@
    "observacao": "Menor preço entre 1 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "home-front-games-of-power",
    "busca": "Home Front – Games of Power",
-   "precoTotal": 967.64,
+   "precoTotal": 970.84,
    "custos": {
-    "frete": 112.4,
-    "impostoImportacao": 285.79,
-    "icms": 190.53,
+    "frete": 114,
+    "impostoImportacao": 286.75,
+    "icms": 191.17,
     "despacho": 15
    },
    "teto": 200,
@@ -1014,11 +1046,11 @@
    "observacao": "Menor preço entre 5 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "foals-what-went-down",
    "busca": "Foals – What went down",
-   "precoTotal": 1551.22,
+   "precoTotal": 1554.42,
    "custos": {
-    "frete": 112.4,
-    "impostoImportacao": 460.87,
-    "icms": 307.24,
+    "frete": 114,
+    "impostoImportacao": 461.83,
+    "icms": 307.88,
     "despacho": 15
    },
    "teto": 200,
@@ -1043,11 +1075,11 @@
    "observacao": "Menor preço entre 1 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "the-rapture-pieces-of-the-people-we-love",
    "busca": "The Rapture – Pieces of the People We Love",
-   "precoTotal": 3276.52,
+   "precoTotal": 3279.72,
    "custos": {
-    "frete": 112.4,
-    "impostoImportacao": 978.46,
-    "icms": 652.3,
+    "frete": 114,
+    "impostoImportacao": 979.42,
+    "icms": 652.94,
     "despacho": 15
    },
    "teto": 200,
@@ -1059,5 +1091,9 @@
    }
   }
  ],
- "erros": []
+ "erros": [
+  "Patuá Discos: falha em \"punk\": HTTP 429 em https://www.patuadiscos.com.br/search/?q=punk",
+  "Patuá Discos: falha em \"jazz\": HTTP 429 em https://www.patuadiscos.com.br/search/?q=jazz",
+  "Patuá Discos: falha em \"Ottis Redding\": HTTP 429 em https://www.patuadiscos.com.br/search/?q=Ottis%20Redding"
+ ]
 }
