@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-05T07:45:24.918Z",
+ "geradoEm": "2026-12-05T20:29:48.512Z",
  "teto": 200,
  "tetoVarredura": 120,
  "fatorDiscogs": 0.9,
@@ -49,6 +49,22 @@
  ],
  "ofertas": [
   {
+   "id": "Locomotiva Discos:63e155",
+   "fonte": "Locomotiva Discos",
+   "titulo": "Compacto CANTOR DOM - VOCÊ TEM O DOM (7\")",
+   "preco": 77,
+   "url": "https://www.locomotivadiscos.com.br/pd-63e155-compacto-cantor-dom-voce-tem-o-dom-7.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/63E155/F5C951/330xN.jpg",
+   "busca": "Ottis Redding",
+   "precoTotal": 77,
+   "teto": 120,
+   "criterios": {
+    "teto": true,
+    "discogs": null,
+    "maisBarato": null
+   }
+  },
+  {
    "id": "Baratos Afins:202161374",
    "fonte": "Baratos Afins",
    "titulo": "JOÃO CARLOS ASSIS BRASIL - JAZZ BRASIL- LP",
@@ -56,6 +72,22 @@
    "url": "https://www.baratosafins.com.br/produto/joao-carlos-assis-brasil-jazz-brasil.html",
    "busca": "jazz",
    "precoTotal": 85,
+   "teto": 120,
+   "criterios": {
+    "teto": true,
+    "discogs": null,
+    "maisBarato": null
+   }
+  },
+  {
+   "id": "Locomotiva Discos:872a63",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP VARIOUS TERESINA CANTA THERESINA (USADO) (EX)",
+   "preco": 90,
+   "url": "https://www.locomotivadiscos.com.br/pd-872a63-lp-various-teresina-canta-theresina-usado-ex.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/872A63/1528656/330xN.jpg",
+   "busca": "Ottis Redding",
+   "precoTotal": 90,
    "teto": 120,
    "criterios": {
     "teto": true,
@@ -382,38 +414,6 @@
    }
   },
   {
-   "id": "Locomotiva Discos:884a81",
-   "fonte": "Locomotiva Discos",
-   "titulo": "LP BROKEN UP - SOUL VICTIM (NOVO/LACRADO)",
-   "preco": 195,
-   "url": "https://www.locomotivadiscos.com.br/pd-884a81-lp-broken-up-soul-victim-novo-lacrado.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/884A81/155A7F3/330xN.jpg",
-   "busca": "Ottis Redding",
-   "precoTotal": 195,
-   "teto": 120,
-   "criterios": {
-    "teto": false,
-    "discogs": null,
-    "maisBarato": null
-   }
-  },
-  {
-   "id": "Locomotiva Discos:97e03e",
-   "fonte": "Locomotiva Discos",
-   "titulo": "LP THE SALSOUL ORCHESTRA - CHRISTMAS JOLLIES (USADO/IMP)",
-   "preco": 195,
-   "url": "https://www.locomotivadiscos.com.br/pd-97e03e-lp-the-salsoul-orchestra-christmas-jollies-usado-imp.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/97E03E/1896276/330xN.jpg",
-   "busca": "Ottis Redding",
-   "precoTotal": 195,
-   "teto": 120,
-   "criterios": {
-    "teto": false,
-    "discogs": null,
-    "maisBarato": null
-   }
-  },
-  {
    "id": "Locomotiva Discos:9870ed",
    "fonte": "Locomotiva Discos",
    "titulo": "LP PETER AND THE TEST TUBE BABIES - THE LOUD BLARING PUNK ROCK LP",
@@ -500,6 +500,22 @@
    "url": "https://www.baratosafins.com.br/produto/50-years-of-jazz-guitar.html",
    "busca": "jazz",
    "precoTotal": 250,
+   "teto": 120,
+   "criterios": {
+    "teto": false,
+    "discogs": null,
+    "maisBarato": null
+   }
+  },
+  {
+   "id": "Locomotiva Discos:989681",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP FLAMING LIPS - TRANSMISSIONS FROM THE SATELLITE (IMP/NOVO/LACRADO)",
+   "preco": 260,
+   "url": "https://www.locomotivadiscos.com.br/pd-989681-lp-flaming-lips-transmissions-from-the-satellite-imp-novo-lacrado.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/989681/18C5F13/330xN.jpg",
+   "busca": "Ottis Redding",
+   "precoTotal": 260,
    "teto": 120,
    "criterios": {
     "teto": false,
@@ -708,22 +724,6 @@
    }
   },
   {
-   "id": "Locomotiva Discos:94ba9a",
-   "fonte": "Locomotiva Discos",
-   "titulo": "LP DAFT PUNK - RANDOM ACCESS MEMORIES (NOVO/LACRADO/DUPLO) 180g",
-   "preco": 350,
-   "url": "https://www.locomotivadiscos.com.br/pd-94ba9a-lp-daft-punk-random-access-memories-novo-lacrado-duplo-180g.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/94BA9A/17D7C3D/330xN.jpg",
-   "busca": "punk",
-   "precoTotal": 350,
-   "teto": 120,
-   "criterios": {
-    "teto": false,
-    "discogs": null,
-    "maisBarato": null
-   }
-  },
-  {
    "id": "Locomotiva Discos:9874aa",
    "fonte": "Locomotiva Discos",
    "titulo": "LP CAP'N JAZZ - BURRITOS, INSPIRATION POINT, FORK... (NOVO/LACRADO)",
@@ -756,6 +756,38 @@
    }
   },
   {
+   "id": "Locomotiva Discos:986276",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP SONIC YOUTH - EXPERIMENTAL JET SET, TRASH AND NO STAR (USADO/NM)",
+   "preco": 390,
+   "url": "https://www.locomotivadiscos.com.br/pd-986276-lp-sonic-youth-experimental-jet-set-trash-and-no-star-usado-nm.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/986276/18B806C/330xN.jpg",
+   "busca": "Ottis Redding",
+   "precoTotal": 390,
+   "teto": 120,
+   "criterios": {
+    "teto": false,
+    "discogs": null,
+    "maisBarato": null
+   }
+  },
+  {
+   "id": "Locomotiva Discos:95ccf2",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP MEHRPOUYA- SOUL RAGA (TRIPLO/NOVO/LACRADO/IMP)",
+   "preco": 400,
+   "url": "https://www.locomotivadiscos.com.br/pd-95ccf2-lp-mehrpouya-soul-raga-triplo-novo-lacrado-imp.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/95CCF2/1810DD3/330xN.jpg",
+   "busca": "Ottis Redding",
+   "precoTotal": 400,
+   "teto": 120,
+   "criterios": {
+    "teto": false,
+    "discogs": null,
+    "maisBarato": null
+   }
+  },
+  {
    "id": "discogs:7392977",
    "fonte": "Discogs",
    "titulo": "Foals - What Went Down (2015, UK & Europe)",
@@ -766,7 +798,7 @@
    },
    "url": "https://www.discogs.com/sell/release/7392977",
    "imagem": "https://i.discogs.com/59a1RRECUuB-8DYG6mDzsuBCh7Ud5rcF1Fpu0fqRA0I/rs:fit/g:sm/q:90/h:480/w:480/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczOTI5/NzctMTQ0MDUyNjY2/NC01MjAzLmpwZWc.jpeg",
-   "observacao": "Menor preço entre 55 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
+   "observacao": "Menor preço entre 54 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "foals-what-went-down",
    "busca": "Foals – What went down",
    "precoTotal": 414,
@@ -869,7 +901,7 @@
    },
    "url": "https://www.discogs.com/sell/release/26287316",
    "imagem": "https://i.discogs.com/6rLoqnU4DTf4MitESLfsQRPGLEQd1LhWKjte1I8qs6Q/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2Mjg3/MzE2LTE2ODgyMDEx/OTMtNTI2Ni5qcGVn.jpeg",
-   "observacao": "Menor preço entre 36 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
+   "observacao": "Menor preço entre 35 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "home-front-games-of-power",
    "busca": "Home Front – Games of Power",
    "precoTotal": 516,
@@ -927,7 +959,7 @@
    },
    "url": "https://www.discogs.com/sell/release/35365384",
    "imagem": "https://i.discogs.com/yJWVWkmZfK4LBBJxe4-EqM9B0QrTKdgfsZUb-OGzOss/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MzY1/Mzg0LTE3NjAzNzU2/MTEtODcxOC5qcGVn.jpeg",
-   "observacao": "Menor preço entre 36 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
+   "observacao": "Menor preço entre 35 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "foals-what-went-down",
    "busca": "Foals – What went down",
    "precoTotal": 558.44,
