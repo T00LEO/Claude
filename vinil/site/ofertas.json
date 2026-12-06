@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-05T20:29:48.512Z",
+ "geradoEm": "2026-12-06T07:31:57.829Z",
  "teto": 200,
  "tetoVarredura": 120,
  "fatorDiscogs": 0.9,
@@ -16,7 +16,7 @@
    "artista": "The Rapture",
    "titulo": "Pieces of the People We Love",
    "teto": 200,
-   "refDiscogs": 292.9469060351413
+   "refDiscogs": 51.87
   },
   {
    "chave": "rotten-mind-unflavored",
@@ -30,7 +30,7 @@
    "artista": "Home Front",
    "titulo": "Games of Power",
    "teto": 200,
-   "refDiscogs": 158.110875
+   "refDiscogs": 136.25878500000002
   },
   {
    "chave": "foals-what-went-down",
@@ -49,22 +49,6 @@
  ],
  "ofertas": [
   {
-   "id": "Locomotiva Discos:63e155",
-   "fonte": "Locomotiva Discos",
-   "titulo": "Compacto CANTOR DOM - VOCÊ TEM O DOM (7\")",
-   "preco": 77,
-   "url": "https://www.locomotivadiscos.com.br/pd-63e155-compacto-cantor-dom-voce-tem-o-dom-7.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/63E155/F5C951/330xN.jpg",
-   "busca": "Ottis Redding",
-   "precoTotal": 77,
-   "teto": 120,
-   "criterios": {
-    "teto": true,
-    "discogs": null,
-    "maisBarato": null
-   }
-  },
-  {
    "id": "Baratos Afins:202161374",
    "fonte": "Baratos Afins",
    "titulo": "JOÃO CARLOS ASSIS BRASIL - JAZZ BRASIL- LP",
@@ -72,22 +56,6 @@
    "url": "https://www.baratosafins.com.br/produto/joao-carlos-assis-brasil-jazz-brasil.html",
    "busca": "jazz",
    "precoTotal": 85,
-   "teto": 120,
-   "criterios": {
-    "teto": true,
-    "discogs": null,
-    "maisBarato": null
-   }
-  },
-  {
-   "id": "Locomotiva Discos:872a63",
-   "fonte": "Locomotiva Discos",
-   "titulo": "LP VARIOUS TERESINA CANTA THERESINA (USADO) (EX)",
-   "preco": 90,
-   "url": "https://www.locomotivadiscos.com.br/pd-872a63-lp-various-teresina-canta-theresina-usado-ex.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/872A63/1528656/330xN.jpg",
-   "busca": "Ottis Redding",
-   "precoTotal": 90,
    "teto": 120,
    "criterios": {
     "teto": true,
@@ -117,6 +85,22 @@
    "preco": 110,
    "url": "https://www.baratosafins.com.br/produto/lionel-hampton-and-his-jazz-giants.html",
    "busca": "jazz",
+   "precoTotal": 110,
+   "teto": 120,
+   "criterios": {
+    "teto": true,
+    "discogs": null,
+    "maisBarato": null
+   }
+  },
+  {
+   "id": "Locomotiva Discos:6f7573",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP NITZER EBB - LIGHTNING MAN (1990) IMPORTADO (NM)",
+   "preco": 110,
+   "url": "https://www.locomotivadiscos.com.br/pd-6f7573-lp-nitzer-ebb-lightning-man-1990-importado-nm.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/6F7573/11458BD/330xN.jpg",
+   "busca": "Ottis Redding",
    "precoTotal": 110,
    "teto": 120,
    "criterios": {
@@ -508,22 +492,6 @@
    }
   },
   {
-   "id": "Locomotiva Discos:989681",
-   "fonte": "Locomotiva Discos",
-   "titulo": "LP FLAMING LIPS - TRANSMISSIONS FROM THE SATELLITE (IMP/NOVO/LACRADO)",
-   "preco": 260,
-   "url": "https://www.locomotivadiscos.com.br/pd-989681-lp-flaming-lips-transmissions-from-the-satellite-imp-novo-lacrado.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/989681/18C5F13/330xN.jpg",
-   "busca": "Ottis Redding",
-   "precoTotal": 260,
-   "teto": 120,
-   "criterios": {
-    "teto": false,
-    "discogs": null,
-    "maisBarato": null
-   }
-  },
-  {
    "id": "Locomotiva Discos:972fd9",
    "fonte": "Locomotiva Discos",
    "titulo": "LP DAFT PUNK - DISCOVERY (2xLPs) (NOVO/LACRADO)",
@@ -555,6 +523,22 @@
    }
   },
   {
+   "id": "Locomotiva Discos:98801c",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP JACK WHITE - FROZEN CHARLOTTE (VINIL AZUL) (NOVO/LACRADO)",
+   "preco": 280,
+   "url": "https://www.locomotivadiscos.com.br/pd-98801c-lp-jack-white-frozen-charlotte-vinil-azul-novo-lacrado.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/98801C/18BFE73/330xN.jpg",
+   "busca": "Ottis Redding",
+   "precoTotal": 280,
+   "teto": 120,
+   "criterios": {
+    "teto": false,
+    "discogs": null,
+    "maisBarato": null
+   }
+  },
+  {
    "id": "discogs:1324380",
    "fonte": "Discogs",
    "titulo": "The Rapture - Pieces Of The People We Love (2007, UK)",
@@ -576,7 +560,36 @@
     "despacho": 15
    },
    "teto": 200,
-   "refDiscogs": 292.9469060351413,
+   "refDiscogs": 51.87,
+   "criterios": {
+    "teto": false,
+    "discogs": true,
+    "maisBarato": null
+   }
+  },
+  {
+   "id": "discogs:1324386",
+   "fonte": "Discogs",
+   "titulo": "The Rapture - Pieces Of The People We Love (2007, UK)",
+   "preco": 24.78,
+   "precoOriginal": {
+    "valor": 24.78,
+    "moeda": "BRL"
+   },
+   "url": "https://www.discogs.com/sell/release/1324386",
+   "imagem": "https://i.discogs.com/G4xOIesjUESvvKB1rRp9SsSxqPkFIzTTaxjI72iXjnY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMjQz/ODYtMTI2OTExNjM1/NC5qcGVn.jpeg",
+   "observacao": "Menor preço entre 10 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
+   "desejo": "the-rapture-pieces-of-the-people-we-love",
+   "busca": "The Rapture – Pieces of the People We Love",
+   "precoTotal": 292.56,
+   "custos": {
+    "frete": 114,
+    "impostoImportacao": 83.27,
+    "icms": 55.51,
+    "despacho": 15
+   },
+   "teto": 200,
+   "refDiscogs": 51.87,
    "criterios": {
     "teto": false,
     "discogs": true,
@@ -756,38 +769,6 @@
    }
   },
   {
-   "id": "Locomotiva Discos:986276",
-   "fonte": "Locomotiva Discos",
-   "titulo": "LP SONIC YOUTH - EXPERIMENTAL JET SET, TRASH AND NO STAR (USADO/NM)",
-   "preco": 390,
-   "url": "https://www.locomotivadiscos.com.br/pd-986276-lp-sonic-youth-experimental-jet-set-trash-and-no-star-usado-nm.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/986276/18B806C/330xN.jpg",
-   "busca": "Ottis Redding",
-   "precoTotal": 390,
-   "teto": 120,
-   "criterios": {
-    "teto": false,
-    "discogs": null,
-    "maisBarato": null
-   }
-  },
-  {
-   "id": "Locomotiva Discos:95ccf2",
-   "fonte": "Locomotiva Discos",
-   "titulo": "LP MEHRPOUYA- SOUL RAGA (TRIPLO/NOVO/LACRADO/IMP)",
-   "preco": 400,
-   "url": "https://www.locomotivadiscos.com.br/pd-95ccf2-lp-mehrpouya-soul-raga-triplo-novo-lacrado-imp.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/95CCF2/1810DD3/330xN.jpg",
-   "busca": "Ottis Redding",
-   "precoTotal": 400,
-   "teto": 120,
-   "criterios": {
-    "teto": false,
-    "discogs": null,
-    "maisBarato": null
-   }
-  },
-  {
    "id": "discogs:7392977",
    "fonte": "Discogs",
    "titulo": "Foals - What Went Down (2015, UK & Europe)",
@@ -862,6 +843,64 @@
    }
   },
   {
+   "id": "discogs:37531311",
+   "fonte": "Discogs",
+   "titulo": "Home Front (2) - Games Of Power (2026, Europe)",
+   "preco": 120.82,
+   "precoOriginal": {
+    "valor": 120.82,
+    "moeda": "BRL"
+   },
+   "url": "https://www.discogs.com/sell/release/37531311",
+   "imagem": "https://i.discogs.com/DyDY_XxAFP6dR6wHpIYrZCxDEaX2q_MvMNVYERIYw0U/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NTMx/MzExLTE3ODQ0OTIz/MjYtMTczNS5qcGVn.jpeg",
+   "observacao": "Menor preço entre 8 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
+   "desejo": "home-front-games-of-power",
+   "busca": "Home Front – Games of Power",
+   "precoTotal": 484.64,
+   "custos": {
+    "frete": 114,
+    "impostoImportacao": 140.89,
+    "icms": 93.93,
+    "despacho": 15
+   },
+   "teto": 200,
+   "refDiscogs": 136.25878500000002,
+   "criterios": {
+    "teto": false,
+    "discogs": true,
+    "maisBarato": null
+   }
+  },
+  {
+   "id": "discogs:30474635",
+   "fonte": "Discogs",
+   "titulo": "Schedule 1 - Crucible (2024, Spain)",
+   "preco": 123.29,
+   "precoOriginal": {
+    "valor": 123.29,
+    "moeda": "BRL"
+   },
+   "url": "https://www.discogs.com/sell/release/30474635",
+   "imagem": "https://i.discogs.com/qBFSO8u60xMW-S-z5fAW8vhYHuCP_npGqDCl_xBeAPM/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNDc0/NjM1LTE3MTM4MDMz/NzctNDYzNC5qcGVn.jpeg",
+   "observacao": "Menor preço entre 3 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
+   "desejo": "schedule-1-crucible",
+   "busca": "Schedule 1 – Crucible",
+   "precoTotal": 489.58,
+   "custos": {
+    "frete": 114,
+    "impostoImportacao": 142.37,
+    "icms": 94.92,
+    "despacho": 15
+   },
+   "teto": 200,
+   "refDiscogs": 111.15,
+   "criterios": {
+    "teto": false,
+    "discogs": false,
+    "maisBarato": null
+   }
+  },
+  {
    "id": "discogs:24320123",
    "fonte": "Discogs",
    "titulo": "Rotten Mind - Unflavored (2022, Sweden)",
@@ -884,35 +923,6 @@
    },
    "teto": 200,
    "refDiscogs": 138.9375,
-   "criterios": {
-    "teto": false,
-    "discogs": true,
-    "maisBarato": null
-   }
-  },
-  {
-   "id": "discogs:26287316",
-   "fonte": "Discogs",
-   "titulo": "Home Front (2) - Games Of Power (2023, UK)",
-   "preco": 136.5,
-   "precoOriginal": {
-    "valor": 136.5,
-    "moeda": "BRL"
-   },
-   "url": "https://www.discogs.com/sell/release/26287316",
-   "imagem": "https://i.discogs.com/6rLoqnU4DTf4MitESLfsQRPGLEQd1LhWKjte1I8qs6Q/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2Mjg3/MzE2LTE2ODgyMDEx/OTMtNTI2Ni5qcGVn.jpeg",
-   "observacao": "Menor preço entre 35 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
-   "desejo": "home-front-games-of-power",
-   "busca": "Home Front – Games of Power",
-   "precoTotal": 516,
-   "custos": {
-    "frete": 114,
-    "impostoImportacao": 150.3,
-    "icms": 100.2,
-    "despacho": 15
-   },
-   "teto": 200,
-   "refDiscogs": 158.110875,
    "criterios": {
     "teto": false,
     "discogs": true,
@@ -1057,7 +1067,7 @@
     "despacho": 15
    },
    "teto": 200,
-   "refDiscogs": 158.110875,
+   "refDiscogs": 136.25878500000002,
    "criterios": {
     "teto": false,
     "discogs": false,
@@ -1144,7 +1154,7 @@
     "despacho": 15
    },
    "teto": 200,
-   "refDiscogs": 292.9469060351413,
+   "refDiscogs": 51.87,
    "criterios": {
     "teto": false,
     "discogs": false,
