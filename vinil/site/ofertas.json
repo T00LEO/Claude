@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-06T07:31:57.829Z",
+ "geradoEm": "2026-12-06T20:31:04.655Z",
  "teto": 200,
  "tetoVarredura": 120,
  "fatorDiscogs": 0.9,
@@ -85,22 +85,6 @@
    "preco": 110,
    "url": "https://www.baratosafins.com.br/produto/lionel-hampton-and-his-jazz-giants.html",
    "busca": "jazz",
-   "precoTotal": 110,
-   "teto": 120,
-   "criterios": {
-    "teto": true,
-    "discogs": null,
-    "maisBarato": null
-   }
-  },
-  {
-   "id": "Locomotiva Discos:6f7573",
-   "fonte": "Locomotiva Discos",
-   "titulo": "LP NITZER EBB - LIGHTNING MAN (1990) IMPORTADO (NM)",
-   "preco": 110,
-   "url": "https://www.locomotivadiscos.com.br/pd-6f7573-lp-nitzer-ebb-lightning-man-1990-importado-nm.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/6F7573/11458BD/330xN.jpg",
-   "busca": "Ottis Redding",
    "precoTotal": 110,
    "teto": 120,
    "criterios": {
@@ -461,6 +445,22 @@
    }
   },
   {
+   "id": "Locomotiva Discos:9812ec",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP GOJIRA - FORTITUDE (USADO/NM)",
+   "preco": 230,
+   "url": "https://www.locomotivadiscos.com.br/pd-9812ec-lp-gojira-fortitude-usado-nm.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/9812EC/18A32D9/330xN.jpg",
+   "busca": "Ottis Redding",
+   "precoTotal": 230,
+   "teto": 120,
+   "criterios": {
+    "teto": false,
+    "discogs": null,
+    "maisBarato": null
+   }
+  },
+  {
    "id": "Locomotiva Discos:983776",
    "fonte": "Locomotiva Discos",
    "titulo": "LP RUPA - DISCO JAZZ (NOVO/LACRADO/IMP)",
@@ -514,22 +514,6 @@
    "preco": 280,
    "url": "https://www.baratosafins.com.br/produto/tulio-mourao-jazz-mineiro.html",
    "busca": "jazz",
-   "precoTotal": 280,
-   "teto": 120,
-   "criterios": {
-    "teto": false,
-    "discogs": null,
-    "maisBarato": null
-   }
-  },
-  {
-   "id": "Locomotiva Discos:98801c",
-   "fonte": "Locomotiva Discos",
-   "titulo": "LP JACK WHITE - FROZEN CHARLOTTE (VINIL AZUL) (NOVO/LACRADO)",
-   "preco": 280,
-   "url": "https://www.locomotivadiscos.com.br/pd-98801c-lp-jack-white-frozen-charlotte-vinil-azul-novo-lacrado.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/98801C/18BFE73/330xN.jpg",
-   "busca": "Ottis Redding",
    "precoTotal": 280,
    "teto": 120,
    "criterios": {
@@ -779,7 +763,7 @@
    },
    "url": "https://www.discogs.com/sell/release/7392977",
    "imagem": "https://i.discogs.com/59a1RRECUuB-8DYG6mDzsuBCh7Ud5rcF1Fpu0fqRA0I/rs:fit/g:sm/q:90/h:480/w:480/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczOTI5/NzctMTQ0MDUyNjY2/NC01MjAzLmpwZWc.jpeg",
-   "observacao": "Menor preço entre 54 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
+   "observacao": "Menor preço entre 51 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "foals-what-went-down",
    "busca": "Foals – What went down",
    "precoTotal": 414,
