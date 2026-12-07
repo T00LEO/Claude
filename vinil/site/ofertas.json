@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-06T20:31:04.655Z",
+ "geradoEm": "2026-12-07T08:10:06.324Z",
  "teto": 200,
  "tetoVarredura": 120,
  "fatorDiscogs": 0.9,
@@ -124,6 +124,22 @@
    }
   },
   {
+   "id": "Locomotiva Discos:62035e",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP THE MAYFIELDS - COMPACT & BIJOU (NOVO/LACRADO)",
+   "preco": 120,
+   "url": "https://www.locomotivadiscos.com.br/pd-62035e-lp-the-mayfields-compact-bijou-novo-lacrado.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/62035E/F1034F/330xN.jpg",
+   "busca": "Ottis Redding",
+   "precoTotal": 120,
+   "teto": 120,
+   "criterios": {
+    "teto": true,
+    "discogs": null,
+    "maisBarato": null
+   }
+  },
+  {
    "id": "Baratos Afins:202157491",
    "fonte": "Baratos Afins",
    "titulo": "JAZZ ARRANGER VOL1- LP",
@@ -199,12 +215,11 @@
    }
   },
   {
-   "id": "Locomotiva Discos:96812b",
-   "fonte": "Locomotiva Discos",
-   "titulo": "LP VÁRIOS ARTISTAS - A DIVINA TRAGÉDIA - ALTERNATIVE POST-PUNK VOL. 3",
+   "id": "Baratos Afins:363303609",
+   "fonte": "Baratos Afins",
+   "titulo": "LOS EX TRIDENTES - LP",
    "preco": 150,
-   "url": "https://www.locomotivadiscos.com.br/pd-96812b-lp-varios-artistas-a-divina-tragedia-alternative-post-punk-vol-3.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/96812B/183D68B/330xN.jpg",
+   "url": "https://www.baratosafins.com.br/los-ex-tridentes-lp",
    "busca": "punk",
    "precoTotal": 150,
    "teto": 120,
@@ -215,11 +230,12 @@
    }
   },
   {
-   "id": "Baratos Afins:363303609",
-   "fonte": "Baratos Afins",
-   "titulo": "LOS EX TRIDENTES - LP",
+   "id": "Locomotiva Discos:96812b",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP VÁRIOS ARTISTAS - A DIVINA TRAGÉDIA - ALTERNATIVE POST-PUNK VOL. 3",
    "preco": 150,
-   "url": "https://www.baratosafins.com.br/los-ex-tridentes-lp",
+   "url": "https://www.locomotivadiscos.com.br/pd-96812b-lp-varios-artistas-a-divina-tragedia-alternative-post-punk-vol-3.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/96812B/183D68B/330xN.jpg",
    "busca": "punk",
    "precoTotal": 150,
    "teto": 120,
@@ -445,22 +461,6 @@
    }
   },
   {
-   "id": "Locomotiva Discos:9812ec",
-   "fonte": "Locomotiva Discos",
-   "titulo": "LP GOJIRA - FORTITUDE (USADO/NM)",
-   "preco": 230,
-   "url": "https://www.locomotivadiscos.com.br/pd-9812ec-lp-gojira-fortitude-usado-nm.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/9812EC/18A32D9/330xN.jpg",
-   "busca": "Ottis Redding",
-   "precoTotal": 230,
-   "teto": 120,
-   "criterios": {
-    "teto": false,
-    "discogs": null,
-    "maisBarato": null
-   }
-  },
-  {
    "id": "Locomotiva Discos:983776",
    "fonte": "Locomotiva Discos",
    "titulo": "LP RUPA - DISCO JAZZ (NOVO/LACRADO/IMP)",
@@ -483,6 +483,22 @@
    "preco": 250,
    "url": "https://www.baratosafins.com.br/produto/50-years-of-jazz-guitar.html",
    "busca": "jazz",
+   "precoTotal": 250,
+   "teto": 120,
+   "criterios": {
+    "teto": false,
+    "discogs": null,
+    "maisBarato": null
+   }
+  },
+  {
+   "id": "Locomotiva Discos:975f18",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP DE MENOS CRIME - SÃO MATEUS PRA VIDA (NOVO)",
+   "preco": 250,
+   "url": "https://www.locomotivadiscos.com.br/pd-975f18-lp-de-menos-crime-sao-mateus-pra-vida-novo.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/975F18/18755E9/330xN.jpg",
+   "busca": "Ottis Redding",
    "precoTotal": 250,
    "teto": 120,
    "criterios": {
@@ -856,35 +872,6 @@
    }
   },
   {
-   "id": "discogs:30474635",
-   "fonte": "Discogs",
-   "titulo": "Schedule 1 - Crucible (2024, Spain)",
-   "preco": 123.29,
-   "precoOriginal": {
-    "valor": 123.29,
-    "moeda": "BRL"
-   },
-   "url": "https://www.discogs.com/sell/release/30474635",
-   "imagem": "https://i.discogs.com/qBFSO8u60xMW-S-z5fAW8vhYHuCP_npGqDCl_xBeAPM/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNDc0/NjM1LTE3MTM4MDMz/NzctNDYzNC5qcGVn.jpeg",
-   "observacao": "Menor preço entre 3 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
-   "desejo": "schedule-1-crucible",
-   "busca": "Schedule 1 – Crucible",
-   "precoTotal": 489.58,
-   "custos": {
-    "frete": 114,
-    "impostoImportacao": 142.37,
-    "icms": 94.92,
-    "despacho": 15
-   },
-   "teto": 200,
-   "refDiscogs": 111.15,
-   "criterios": {
-    "teto": false,
-    "discogs": false,
-    "maisBarato": null
-   }
-  },
-  {
    "id": "discogs:24320123",
    "fonte": "Discogs",
    "titulo": "Rotten Mind - Unflavored (2022, Sweden)",
@@ -953,7 +940,7 @@
    },
    "url": "https://www.discogs.com/sell/release/35365384",
    "imagem": "https://i.discogs.com/yJWVWkmZfK4LBBJxe4-EqM9B0QrTKdgfsZUb-OGzOss/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MzY1/Mzg0LTE3NjAzNzU2/MTEtODcxOC5qcGVn.jpeg",
-   "observacao": "Menor preço entre 35 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
+   "observacao": "Menor preço entre 34 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "foals-what-went-down",
    "busca": "Foals – What went down",
    "precoTotal": 558.44,
