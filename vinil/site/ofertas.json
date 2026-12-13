@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-13T04:26:08.130Z",
+ "geradoEm": "2026-12-13T21:35:27.607Z",
  "teto": 200,
  "tetoVarredura": 120,
  "fatorDiscogs": 0.9,
@@ -37,7 +37,7 @@
    "artista": "Foals",
    "titulo": "What went down",
    "teto": 200,
-   "refDiscogs": 182.0926075268817
+   "refDiscogs": 219.65093344155844
   },
   {
    "chave": "schedule-1-crucible",
@@ -382,6 +382,22 @@
    }
   },
   {
+   "id": "Locomotiva Discos:896eb2",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP THE REFLEKTORS - REFLEKTOR (USADO/IMP) (EX) SINGLE",
+   "preco": 190,
+   "url": "https://www.locomotivadiscos.com.br/pd-896eb2-lp-the-reflektors-reflektor-usado-imp-ex-single.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/896EB2/158D81B/330xN.jpg",
+   "busca": "Ottis Redding",
+   "precoTotal": 190,
+   "teto": 120,
+   "criterios": {
+    "teto": false,
+    "discogs": null,
+    "maisBarato": null
+   }
+  },
+  {
    "id": "Locomotiva Discos:9870ed",
    "fonte": "Locomotiva Discos",
    "titulo": "LP PETER AND THE TEST TUBE BABIES - THE LOUD BLARING PUNK ROCK LP",
@@ -583,22 +599,6 @@
    }
   },
   {
-   "id": "Locomotiva Discos:96d525",
-   "fonte": "Locomotiva Discos",
-   "titulo": "LP PYRAMID - PYRAMID (NOVO/IMP)",
-   "preco": 315,
-   "url": "https://www.locomotivadiscos.com.br/pd-96d525-lp-pyramid-pyramid-novo-imp.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/96D525/18533F9/330xN.jpg",
-   "busca": "Ottis Redding",
-   "precoTotal": 315,
-   "teto": 120,
-   "criterios": {
-    "teto": false,
-    "discogs": null,
-    "maisBarato": null
-   }
-  },
-  {
    "id": "Baratos Afins:375651404",
    "fonte": "Baratos Afins",
    "titulo": "RED HOT CHILI PEPPERS - MOTHER'S MILK - LP",
@@ -753,28 +753,28 @@
    }
   },
   {
-   "id": "discogs:7392977",
+   "id": "discogs:15492475",
    "fonte": "Discogs",
    "titulo": "Foals - What Went Down (2015, UK & Europe)",
-   "preco": 86.25,
+   "preco": 92.04,
    "precoOriginal": {
-    "valor": 86.25,
+    "valor": 92.04,
     "moeda": "BRL"
    },
-   "url": "https://www.discogs.com/sell/release/7392977",
-   "imagem": "https://i.discogs.com/59a1RRECUuB-8DYG6mDzsuBCh7Ud5rcF1Fpu0fqRA0I/rs:fit/g:sm/q:90/h:480/w:480/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczOTI5/NzctMTQ0MDUyNjY2/NC01MjAzLmpwZWc.jpeg",
-   "observacao": "Menor preço entre 53 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
+   "url": "https://www.discogs.com/sell/release/15492475",
+   "imagem": "https://i.discogs.com/hN4taDZHlkTFowUvGOqQ40KMM7UwxymMyE8J6v0hTlk/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NDky/NDc1LTE1OTI0MzIx/MjAtNTY5NC5qcGVn.jpeg",
+   "observacao": "Menor preço entre 13 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "foals-what-went-down",
    "busca": "Foals – What went down",
-   "precoTotal": 417.1,
+   "precoTotal": 428.68,
    "custos": {
     "frete": 114.8,
-    "impostoImportacao": 120.63,
-    "icms": 80.42,
+    "impostoImportacao": 124.1,
+    "icms": 82.74,
     "despacho": 15
    },
    "teto": 200,
-   "refDiscogs": 182.0926075268817,
+   "refDiscogs": 219.65093344155844,
    "criterios": {
     "teto": false,
     "discogs": true,
@@ -895,7 +895,7 @@
    },
    "url": "https://www.discogs.com/sell/release/9691744",
    "imagem": "https://i.discogs.com/UhDD5b6JzdNIWBxvpEe_0pIpIw_ZWejlmcMJsJAXf1M/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk2OTE3/NDQtMTU4MDA0Mzk5/Ni04MjY0LmpwZWc.jpeg",
-   "observacao": "Menor preço entre 64 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
+   "observacao": "Menor preço entre 63 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "lcd-soundsystem-sound-of-silver",
    "busca": "LCD Soundsystem – Sound of Silver",
    "precoTotal": 589.48,
@@ -914,24 +914,24 @@
    }
   },
   {
-   "id": "discogs:27423360",
+   "id": "discogs:1312950",
    "fonte": "Discogs",
-   "titulo": "LCD Soundsystem - Sound Of Silver (2023, US)",
-   "preco": 172.5,
+   "titulo": "LCD Soundsystem - Sound Of Silver (2007, US)",
+   "preco": 189.75,
    "precoOriginal": {
-    "valor": 172.5,
+    "valor": 189.75,
     "moeda": "BRL"
    },
-   "url": "https://www.discogs.com/sell/release/27423360",
-   "imagem": "https://i.discogs.com/5Cp2gZYkVIHbbHokK4HVnEho_Ltmoql6KqefGmvuX68/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NDIz/MzYwLTE2ODcxMzEy/NTQtOTc1Mi5qcGVn.jpeg",
-   "observacao": "Menor preço entre 28 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
+   "url": "https://www.discogs.com/sell/release/1312950",
+   "imagem": "https://i.discogs.com/hIzE3Jtg4GDuWsQk3MSJbOsPRzcT6ydO1HNFqn5_Ojw/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMTI5/NTAtMTU4OTI0ODUy/OS0yNzM1LmpwZWc.jpeg",
+   "observacao": "Menor preço entre 8 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "lcd-soundsystem-sound-of-silver",
    "busca": "LCD Soundsystem – Sound of Silver",
-   "precoTotal": 589.6,
+   "precoTotal": 624.1,
    "custos": {
     "frete": 114.8,
-    "impostoImportacao": 172.38,
-    "icms": 114.92,
+    "impostoImportacao": 182.73,
+    "icms": 121.82,
     "despacho": 15
    },
    "teto": 200,
@@ -953,7 +953,7 @@
    },
    "url": "https://www.discogs.com/sell/release/3921382",
    "imagem": "https://i.discogs.com/51Zr-CJGnND4PeIrN8aDBIhThBPy07U5MB0aeFvz4FY/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MjEz/ODItMTM0OTI5OTA3/Mi0xOTMyLmpwZWc.jpeg",
-   "observacao": "Menor preço entre 8 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
+   "observacao": "Menor preço entre 9 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "lcd-soundsystem-sound-of-silver",
    "busca": "LCD Soundsystem – Sound of Silver",
    "precoTotal": 704.6,
@@ -1051,7 +1051,7 @@
     "despacho": 15
    },
    "teto": 200,
-   "refDiscogs": 182.0926075268817,
+   "refDiscogs": 219.65093344155844,
    "criterios": {
     "teto": false,
     "discogs": false,
