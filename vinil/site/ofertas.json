@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-13T21:35:27.607Z",
+ "geradoEm": "2026-12-14T14:04:30.087Z",
  "teto": 200,
  "tetoVarredura": 120,
  "fatorDiscogs": 0.9,
@@ -37,7 +37,7 @@
    "artista": "Foals",
    "titulo": "What went down",
    "teto": 200,
-   "refDiscogs": 219.65093344155844
+   "refDiscogs": 182.0926075268817
   },
   {
    "chave": "schedule-1-crucible",
@@ -382,22 +382,6 @@
    }
   },
   {
-   "id": "Locomotiva Discos:896eb2",
-   "fonte": "Locomotiva Discos",
-   "titulo": "LP THE REFLEKTORS - REFLEKTOR (USADO/IMP) (EX) SINGLE",
-   "preco": 190,
-   "url": "https://www.locomotivadiscos.com.br/pd-896eb2-lp-the-reflektors-reflektor-usado-imp-ex-single.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/896EB2/158D81B/330xN.jpg",
-   "busca": "Ottis Redding",
-   "precoTotal": 190,
-   "teto": 120,
-   "criterios": {
-    "teto": false,
-    "discogs": null,
-    "maisBarato": null
-   }
-  },
-  {
    "id": "Locomotiva Discos:9870ed",
    "fonte": "Locomotiva Discos",
    "titulo": "LP PETER AND THE TEST TUBE BABIES - THE LOUD BLARING PUNK ROCK LP",
@@ -483,6 +467,22 @@
    "preco": 250,
    "url": "https://www.baratosafins.com.br/produto/50-years-of-jazz-guitar.html",
    "busca": "jazz",
+   "precoTotal": 250,
+   "teto": 120,
+   "criterios": {
+    "teto": false,
+    "discogs": null,
+    "maisBarato": null
+   }
+  },
+  {
+   "id": "Locomotiva Discos:989169",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP MOLCHAT DOMA - ETAZHI (USADO/NM)",
+   "preco": 250,
+   "url": "https://www.locomotivadiscos.com.br/pd-989169-lp-molchat-doma-etazhi-usado-nm.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/989169/18C46A0/330xN.jpg",
+   "busca": "Ottis Redding",
    "precoTotal": 250,
    "teto": 120,
    "criterios": {
@@ -753,28 +753,28 @@
    }
   },
   {
-   "id": "discogs:15492475",
+   "id": "discogs:7392977",
    "fonte": "Discogs",
    "titulo": "Foals - What Went Down (2015, UK & Europe)",
-   "preco": 92.04,
+   "preco": 86.25,
    "precoOriginal": {
-    "valor": 92.04,
+    "valor": 86.25,
     "moeda": "BRL"
    },
-   "url": "https://www.discogs.com/sell/release/15492475",
-   "imagem": "https://i.discogs.com/hN4taDZHlkTFowUvGOqQ40KMM7UwxymMyE8J6v0hTlk/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NDky/NDc1LTE1OTI0MzIx/MjAtNTY5NC5qcGVn.jpeg",
-   "observacao": "Menor preço entre 13 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
+   "url": "https://www.discogs.com/sell/release/7392977",
+   "imagem": "https://i.discogs.com/59a1RRECUuB-8DYG6mDzsuBCh7Ud5rcF1Fpu0fqRA0I/rs:fit/g:sm/q:90/h:480/w:480/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczOTI5/NzctMTQ0MDUyNjY2/NC01MjAzLmpwZWc.jpeg",
+   "observacao": "Menor preço entre 52 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "foals-what-went-down",
    "busca": "Foals – What went down",
-   "precoTotal": 428.68,
+   "precoTotal": 417.1,
    "custos": {
     "frete": 114.8,
-    "impostoImportacao": 124.1,
-    "icms": 82.74,
+    "impostoImportacao": 120.63,
+    "icms": 80.42,
     "despacho": 15
    },
    "teto": 200,
-   "refDiscogs": 219.65093344155844,
+   "refDiscogs": 182.0926075268817,
    "criterios": {
     "teto": false,
     "discogs": true,
@@ -823,6 +823,35 @@
    "criterios": {
     "teto": false,
     "discogs": null,
+    "maisBarato": null
+   }
+  },
+  {
+   "id": "discogs:30474635",
+   "fonte": "Discogs",
+   "titulo": "Schedule 1 - Crucible (2024, Spain)",
+   "preco": 123.04,
+   "precoOriginal": {
+    "valor": 123.04,
+    "moeda": "BRL"
+   },
+   "url": "https://www.discogs.com/sell/release/30474635",
+   "imagem": "https://i.discogs.com/qBFSO8u60xMW-S-z5fAW8vhYHuCP_npGqDCl_xBeAPM/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNDc0/NjM1LTE3MTM4MDMz/NzctNDYzNC5qcGVn.jpeg",
+   "observacao": "Menor preço entre 3 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
+   "desejo": "schedule-1-crucible",
+   "busca": "Schedule 1 – Crucible",
+   "precoTotal": 490.68,
+   "custos": {
+    "frete": 114.8,
+    "impostoImportacao": 142.7,
+    "icms": 95.14,
+    "despacho": 15
+   },
+   "teto": 200,
+   "refDiscogs": 110.91935483870967,
+   "criterios": {
+    "teto": false,
+    "discogs": false,
     "maisBarato": null
    }
   },
@@ -885,6 +914,35 @@
    }
   },
   {
+   "id": "discogs:35365384",
+   "fonte": "Discogs",
+   "titulo": "Foals - What Went Down (2025, Worldwide)",
+   "preco": 159.1,
+   "precoOriginal": {
+    "valor": 159.1,
+    "moeda": "BRL"
+   },
+   "url": "https://www.discogs.com/sell/release/35365384",
+   "imagem": "https://i.discogs.com/yJWVWkmZfK4LBBJxe4-EqM9B0QrTKdgfsZUb-OGzOss/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MzY1/Mzg0LTE3NjAzNzU2/MTEtODcxOC5qcGVn.jpeg",
+   "observacao": "Menor preço entre 36 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
+   "desejo": "foals-what-went-down",
+   "busca": "Foals – What went down",
+   "precoTotal": 562.8,
+   "custos": {
+    "frete": 114.8,
+    "impostoImportacao": 164.34,
+    "icms": 109.56,
+    "despacho": 15
+   },
+   "teto": 200,
+   "refDiscogs": 182.0926075268817,
+   "criterios": {
+    "teto": false,
+    "discogs": true,
+    "maisBarato": null
+   }
+  },
+  {
    "id": "discogs:9691744",
    "fonte": "Discogs",
    "titulo": "LCD Soundsystem - Sound Of Silver (2016, Europe)",
@@ -895,7 +953,7 @@
    },
    "url": "https://www.discogs.com/sell/release/9691744",
    "imagem": "https://i.discogs.com/UhDD5b6JzdNIWBxvpEe_0pIpIw_ZWejlmcMJsJAXf1M/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk2OTE3/NDQtMTU4MDA0Mzk5/Ni04MjY0LmpwZWc.jpeg",
-   "observacao": "Menor preço entre 63 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
+   "observacao": "Menor preço entre 62 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "lcd-soundsystem-sound-of-silver",
    "busca": "LCD Soundsystem – Sound of Silver",
    "precoTotal": 589.48,
@@ -1051,7 +1109,7 @@
     "despacho": 15
    },
    "teto": 200,
-   "refDiscogs": 219.65093344155844,
+   "refDiscogs": 182.0926075268817,
    "criterios": {
     "teto": false,
     "discogs": false,
