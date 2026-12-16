@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-16T08:33:59.287Z",
+ "geradoEm": "2026-12-16T21:04:25.119Z",
  "teto": 200,
  "tetoVarredura": 120,
  "fatorDiscogs": 0.9,
@@ -64,6 +64,22 @@
    }
   },
   {
+   "id": "Locomotiva Discos:985a7c",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP A SPLIT SECOND - INTROVERSION LAY BACK AND JOIN (USADO/NM)",
+   "preco": 85,
+   "url": "https://www.locomotivadiscos.com.br/pd-985a7c-lp-a-split-second-introversion-lay-back-and-join-usado-nm.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/985A7C/18B5D88/330xN.jpg",
+   "busca": "Ottis Redding",
+   "precoTotal": 85,
+   "teto": 120,
+   "criterios": {
+    "teto": true,
+    "discogs": null,
+    "maisBarato": null
+   }
+  },
+  {
    "id": "Baratos Afins:202224871",
    "fonte": "Baratos Afins",
    "titulo": "ROY ELDRIDGE - LITTLE JAZZ- LP",
@@ -85,22 +101,6 @@
    "preco": 110,
    "url": "https://www.baratosafins.com.br/produto/lionel-hampton-and-his-jazz-giants.html",
    "busca": "jazz",
-   "precoTotal": 110,
-   "teto": 120,
-   "criterios": {
-    "teto": true,
-    "discogs": null,
-    "maisBarato": null
-   }
-  },
-  {
-   "id": "Locomotiva Discos:8aaac0",
-   "fonte": "Locomotiva Discos",
-   "titulo": "COMPACTO EBONIE LANE - VERY SPECIAL (NOVO)",
-   "preco": 110,
-   "url": "https://www.locomotivadiscos.com.br/pd-8aaac0-compacto-ebonie-lane-very-special-novo.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/8AAAC0/15C6633/330xN.jpg",
-   "busca": "Ottis Redding",
    "precoTotal": 110,
    "teto": 120,
    "criterios": {
@@ -215,11 +215,12 @@
    }
   },
   {
-   "id": "Baratos Afins:363303609",
-   "fonte": "Baratos Afins",
-   "titulo": "LOS EX TRIDENTES - LP",
+   "id": "Locomotiva Discos:96812b",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP VÁRIOS ARTISTAS - A DIVINA TRAGÉDIA - ALTERNATIVE POST-PUNK VOL. 3",
    "preco": 150,
-   "url": "https://www.baratosafins.com.br/los-ex-tridentes-lp",
+   "url": "https://www.locomotivadiscos.com.br/pd-96812b-lp-varios-artistas-a-divina-tragedia-alternative-post-punk-vol-3.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/96812B/183D68B/330xN.jpg",
    "busca": "punk",
    "precoTotal": 150,
    "teto": 120,
@@ -230,12 +231,11 @@
    }
   },
   {
-   "id": "Locomotiva Discos:96812b",
-   "fonte": "Locomotiva Discos",
-   "titulo": "LP VÁRIOS ARTISTAS - A DIVINA TRAGÉDIA - ALTERNATIVE POST-PUNK VOL. 3",
+   "id": "Baratos Afins:363303609",
+   "fonte": "Baratos Afins",
+   "titulo": "LOS EX TRIDENTES - LP",
    "preco": 150,
-   "url": "https://www.locomotivadiscos.com.br/pd-96812b-lp-varios-artistas-a-divina-tragedia-alternative-post-punk-vol-3.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/96812B/183D68B/330xN.jpg",
+   "url": "https://www.baratosafins.com.br/los-ex-tridentes-lp",
    "busca": "punk",
    "precoTotal": 150,
    "teto": 120,
@@ -523,22 +523,6 @@
    }
   },
   {
-   "id": "Locomotiva Discos:95998f",
-   "fonte": "Locomotiva Discos",
-   "titulo": "LP GUILHERME HELD - CORPO NÓS (DUPLO/NOVO/LACRADO)(COLORIDO+LIVRETO)",
-   "preco": 280,
-   "url": "https://www.locomotivadiscos.com.br/pd-95998f-lp-guilherme-held-corpo-nos-duplo-novo-lacrado-colorido-livreto.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/95998F/1805137/330xN.jpg",
-   "busca": "Ottis Redding",
-   "precoTotal": 280,
-   "teto": 120,
-   "criterios": {
-    "teto": false,
-    "discogs": null,
-    "maisBarato": null
-   }
-  },
-  {
    "id": "discogs:1324380",
    "fonte": "Discogs",
    "titulo": "The Rapture - Pieces Of The People We Love (2007, UK)",
@@ -552,11 +536,40 @@
    "observacao": "Menor preço entre 10 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "the-rapture-pieces-of-the-people-we-love",
    "busca": "The Rapture – Pieces of the People We Love",
-   "precoTotal": 290.74,
+   "precoTotal": 289.54,
    "custos": {
-    "frete": 115.6,
-    "impostoImportacao": 82.72,
-    "icms": 55.15,
+    "frete": 115,
+    "impostoImportacao": 82.36,
+    "icms": 54.91,
+    "despacho": 15
+   },
+   "teto": 200,
+   "refDiscogs": 52.12245161290321,
+   "criterios": {
+    "teto": false,
+    "discogs": true,
+    "maisBarato": null
+   }
+  },
+  {
+   "id": "discogs:1324386",
+   "fonte": "Discogs",
+   "titulo": "The Rapture - Pieces Of The People We Love (2007, UK)",
+   "preco": 24.9,
+   "precoOriginal": {
+    "valor": 24.9,
+    "moeda": "BRL"
+   },
+   "url": "https://www.discogs.com/sell/release/1324386",
+   "imagem": "https://i.discogs.com/G4xOIesjUESvvKB1rRp9SsSxqPkFIzTTaxjI72iXjnY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMjQz/ODYtMTI2OTExNjM1/NC5qcGVn.jpeg",
+   "observacao": "Menor preço entre 11 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
+   "desejo": "the-rapture-pieces-of-the-people-we-love",
+   "busca": "The Rapture – Pieces of the People We Love",
+   "precoTotal": 294.8,
+   "custos": {
+    "frete": 115,
+    "impostoImportacao": 83.94,
+    "icms": 55.96,
     "despacho": 15
    },
    "teto": 200,
@@ -583,35 +596,6 @@
     "teto": false,
     "discogs": false,
     "maisBarato": true
-   }
-  },
-  {
-   "id": "discogs:1324386",
-   "fonte": "Discogs",
-   "titulo": "The Rapture - Pieces Of The People We Love (2007, UK)",
-   "preco": 24.9,
-   "precoOriginal": {
-    "valor": 24.9,
-    "moeda": "BRL"
-   },
-   "url": "https://www.discogs.com/sell/release/1324386",
-   "imagem": "https://i.discogs.com/G4xOIesjUESvvKB1rRp9SsSxqPkFIzTTaxjI72iXjnY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMjQz/ODYtMTI2OTExNjM1/NC5qcGVn.jpeg",
-   "observacao": "Menor preço entre 11 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
-   "desejo": "the-rapture-pieces-of-the-people-we-love",
-   "busca": "The Rapture – Pieces of the People We Love",
-   "precoTotal": 296,
-   "custos": {
-    "frete": 115.6,
-    "impostoImportacao": 84.3,
-    "icms": 56.2,
-    "despacho": 15
-   },
-   "teto": 200,
-   "refDiscogs": 52.12245161290321,
-   "criterios": {
-    "teto": false,
-    "discogs": true,
-    "maisBarato": null
    }
   },
   {
@@ -658,11 +642,11 @@
    "observacao": "Menor preço entre 10 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "rotten-mind-unflavored",
    "busca": "Rotten Mind – Unflavored",
-   "precoTotal": 333.36,
+   "precoTotal": 332.16,
    "custos": {
-    "frete": 115.6,
-    "impostoImportacao": 95.51,
-    "icms": 63.67,
+    "frete": 115,
+    "impostoImportacao": 95.15,
+    "icms": 63.43,
     "despacho": 15
    },
    "teto": 200,
@@ -737,22 +721,6 @@
    }
   },
   {
-   "id": "Locomotiva Discos:945caa",
-   "fonte": "Locomotiva Discos",
-   "titulo": "LP TIM MAIA - RACIONAL VOL.1 (NOVO/LACRADO)",
-   "preco": 350,
-   "url": "https://www.locomotivadiscos.com.br/pd-945caa-lp-tim-maia-racional-vol-1-novo-lacrado.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/945CAA/17C452B/330xN.jpg",
-   "busca": "Ottis Redding",
-   "precoTotal": 350,
-   "teto": 120,
-   "criterios": {
-    "teto": false,
-    "discogs": null,
-    "maisBarato": null
-   }
-  },
-  {
    "id": "Locomotiva Discos:9874aa",
    "fonte": "Locomotiva Discos",
    "titulo": "LP CAP'N JAZZ - BURRITOS, INSPIRATION POINT, FORK... (NOVO/LACRADO)",
@@ -798,11 +766,11 @@
    "observacao": "Menor preço entre 51 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "foals-what-went-down",
    "busca": "Foals – What went down",
-   "precoTotal": 419.9,
+   "precoTotal": 418.7,
    "custos": {
-    "frete": 115.6,
-    "impostoImportacao": 121.47,
-    "icms": 80.98,
+    "frete": 115,
+    "impostoImportacao": 121.11,
+    "icms": 80.74,
     "despacho": 15
    },
    "teto": 200,
@@ -827,11 +795,11 @@
    "observacao": "Menor preço entre 6 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "rotten-mind-unflavored",
    "busca": "Rotten Mind – Unflavored",
-   "precoTotal": 454.64,
+   "precoTotal": 453.44,
    "custos": {
-    "frete": 115.6,
-    "impostoImportacao": 131.89,
-    "icms": 87.93,
+    "frete": 115,
+    "impostoImportacao": 131.53,
+    "icms": 87.69,
     "despacho": 15
    },
    "teto": 200,
@@ -872,11 +840,11 @@
    "observacao": "Menor preço entre 3 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "schedule-1-crucible",
    "busca": "Schedule 1 – Crucible",
-   "precoTotal": 493.98,
+   "precoTotal": 492.78,
    "custos": {
-    "frete": 115.6,
-    "impostoImportacao": 143.69,
-    "icms": 95.8,
+    "frete": 115,
+    "impostoImportacao": 143.33,
+    "icms": 95.56,
     "despacho": 15
    },
    "teto": 200,
@@ -901,11 +869,11 @@
    "observacao": "Menor preço entre 6 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "rotten-mind-unflavored",
    "busca": "Rotten Mind – Unflavored",
-   "precoTotal": 495.1,
+   "precoTotal": 493.9,
    "custos": {
-    "frete": 115.6,
-    "impostoImportacao": 144.03,
-    "icms": 96.02,
+    "frete": 115,
+    "impostoImportacao": 143.67,
+    "icms": 95.78,
     "despacho": 15
    },
    "teto": 200,
@@ -930,11 +898,11 @@
    "observacao": "Menor preço entre 1 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "schedule-1-crucible",
    "busca": "Schedule 1 – Crucible",
-   "precoTotal": 532.58,
+   "precoTotal": 531.38,
    "custos": {
-    "frete": 115.6,
-    "impostoImportacao": 155.27,
-    "icms": 103.52,
+    "frete": 115,
+    "impostoImportacao": 154.91,
+    "icms": 103.28,
     "despacho": 15
    },
    "teto": 200,
@@ -959,11 +927,11 @@
    "observacao": "Menor preço entre 34 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "foals-what-went-down",
    "busca": "Foals – What went down",
-   "precoTotal": 582.26,
+   "precoTotal": 581.06,
    "custos": {
-    "frete": 115.6,
-    "impostoImportacao": 170.18,
-    "icms": 113.45,
+    "frete": 115,
+    "impostoImportacao": 169.82,
+    "icms": 113.21,
     "despacho": 15
    },
    "teto": 200,
@@ -985,14 +953,14 @@
    },
    "url": "https://www.discogs.com/sell/release/9691744",
    "imagem": "https://i.discogs.com/UhDD5b6JzdNIWBxvpEe_0pIpIw_ZWejlmcMJsJAXf1M/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk2OTE3/NDQtMTU4MDA0Mzk5/Ni04MjY0LmpwZWc.jpeg",
-   "observacao": "Menor preço entre 63 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
+   "observacao": "Menor preço entre 61 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "lcd-soundsystem-sound-of-silver",
    "busca": "LCD Soundsystem – Sound of Silver",
-   "precoTotal": 593.48,
+   "precoTotal": 592.28,
    "custos": {
-    "frete": 115.6,
-    "impostoImportacao": 173.54,
-    "icms": 115.7,
+    "frete": 115,
+    "impostoImportacao": 173.18,
+    "icms": 115.46,
     "despacho": 15
    },
    "teto": 200,
@@ -1007,21 +975,21 @@
    "id": "discogs:1312950",
    "fonte": "Discogs",
    "titulo": "LCD Soundsystem - Sound Of Silver (2007, US)",
-   "preco": 191.07,
+   "preco": 202.36,
    "precoOriginal": {
-    "valor": 191.07,
+    "valor": 202.36,
     "moeda": "BRL"
    },
    "url": "https://www.discogs.com/sell/release/1312950",
    "imagem": "https://i.discogs.com/hIzE3Jtg4GDuWsQk3MSJbOsPRzcT6ydO1HNFqn5_Ojw/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMTI5/NTAtMTU4OTI0ODUy/OS0yNzM1LmpwZWc.jpeg",
-   "observacao": "Menor preço entre 8 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
+   "observacao": "Menor preço entre 7 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "lcd-soundsystem-sound-of-silver",
    "busca": "LCD Soundsystem – Sound of Silver",
-   "precoTotal": 628.34,
+   "precoTotal": 649.72,
    "custos": {
-    "frete": 115.6,
-    "impostoImportacao": 184,
-    "icms": 122.67,
+    "frete": 115,
+    "impostoImportacao": 190.42,
+    "icms": 126.94,
     "despacho": 15
    },
    "teto": 200,
@@ -1046,11 +1014,11 @@
    "observacao": "Menor preço entre 1 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "schedule-1-crucible",
    "busca": "Schedule 1 – Crucible",
-   "precoTotal": 709.4,
+   "precoTotal": 708.2,
    "custos": {
-    "frete": 115.6,
-    "impostoImportacao": 208.32,
-    "icms": 138.88,
+    "frete": 115,
+    "impostoImportacao": 207.96,
+    "icms": 138.64,
     "despacho": 15
    },
    "teto": 200,
@@ -1075,11 +1043,11 @@
    "observacao": "Menor preço entre 1 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "home-front-games-of-power",
    "busca": "Home Front – Games of Power",
-   "precoTotal": 987.76,
+   "precoTotal": 986.56,
    "custos": {
-    "frete": 115.6,
-    "impostoImportacao": 291.83,
-    "icms": 194.55,
+    "frete": 115,
+    "impostoImportacao": 291.47,
+    "icms": 194.31,
     "despacho": 15
    },
    "teto": 200,
@@ -1094,9 +1062,9 @@
    "id": "discogs:7404155",
    "fonte": "Discogs",
    "titulo": "Foals - What Went Down (2015, UK & Europe)",
-   "preco": 668.08,
+   "preco": 519.54,
    "precoOriginal": {
-    "valor": 668.08,
+    "valor": 519.54,
     "moeda": "BRL"
    },
    "url": "https://www.discogs.com/sell/release/7404155",
@@ -1104,11 +1072,11 @@
    "observacao": "Menor preço entre 5 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "foals-what-went-down",
    "busca": "Foals – What went down",
-   "precoTotal": 1582.36,
+   "precoTotal": 1284.08,
    "custos": {
-    "frete": 115.6,
-    "impostoImportacao": 470.21,
-    "icms": 313.47,
+    "frete": 115,
+    "impostoImportacao": 380.72,
+    "icms": 253.82,
     "despacho": 15
    },
    "teto": 200,
@@ -1133,11 +1101,11 @@
    "observacao": "Menor preço entre 3 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "lcd-soundsystem-sound-of-silver",
    "busca": "LCD Soundsystem – Sound of Silver",
-   "precoTotal": 1740.4,
+   "precoTotal": 1739.2,
    "custos": {
-    "frete": 115.6,
-    "impostoImportacao": 517.62,
-    "icms": 345.08,
+    "frete": 115,
+    "impostoImportacao": 517.26,
+    "icms": 344.84,
     "despacho": 15
    },
    "teto": 200,
@@ -1162,11 +1130,11 @@
    "observacao": "Menor preço entre 1 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "the-rapture-pieces-of-the-people-we-love",
    "busca": "The Rapture – Pieces of the People We Love",
-   "precoTotal": 3346.66,
+   "precoTotal": 3345.46,
    "custos": {
-    "frete": 115.6,
-    "impostoImportacao": 999.5,
-    "icms": 666.33,
+    "frete": 115,
+    "impostoImportacao": 999.14,
+    "icms": 666.09,
     "despacho": 15
    },
    "teto": 200,
