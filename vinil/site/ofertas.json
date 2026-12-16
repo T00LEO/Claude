@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-15T13:56:21.573Z",
+ "geradoEm": "2026-12-16T08:33:59.287Z",
  "teto": 200,
  "tetoVarredura": 120,
  "fatorDiscogs": 0.9,
@@ -9,42 +9,42 @@
    "artista": "LCD Soundsystem",
    "titulo": "Sound of Silver",
    "teto": 200,
-   "refDiscogs": 270.42479999999995
+   "refDiscogs": 271.8332625
   },
   {
    "chave": "the-rapture-pieces-of-the-people-we-love",
    "artista": "The Rapture",
    "titulo": "Pieces of the People We Love",
    "teto": 200,
-   "refDiscogs": 51.85238709677418
+   "refDiscogs": 52.12245161290321
   },
   {
    "chave": "rotten-mind-unflavored",
    "artista": "Rotten Mind",
    "titulo": "Unflavored",
    "teto": 200,
-   "refDiscogs": 138.89032258064515
+   "refDiscogs": 139.61370967741937
   },
   {
    "chave": "home-front-games-of-power",
    "artista": "Home Front",
    "titulo": "Games of Power",
    "teto": 200,
-   "refDiscogs": 195.46
+   "refDiscogs": 196.48
   },
   {
    "chave": "foals-what-went-down",
    "artista": "Foals",
    "titulo": "What went down",
    "teto": 200,
-   "refDiscogs": 182.4092903225806
+   "refDiscogs": 183.3593387096774
   },
   {
    "chave": "schedule-1-crucible",
    "artista": "Schedule 1",
    "titulo": "Crucible",
    "teto": 200,
-   "refDiscogs": 111.11225806451611
+   "refDiscogs": 111.69096774193548
   }
  ],
  "ofertas": [
@@ -85,6 +85,22 @@
    "preco": 110,
    "url": "https://www.baratosafins.com.br/produto/lionel-hampton-and-his-jazz-giants.html",
    "busca": "jazz",
+   "precoTotal": 110,
+   "teto": 120,
+   "criterios": {
+    "teto": true,
+    "discogs": null,
+    "maisBarato": null
+   }
+  },
+  {
+   "id": "Locomotiva Discos:8aaac0",
+   "fonte": "Locomotiva Discos",
+   "titulo": "COMPACTO EBONIE LANE - VERY SPECIAL (NOVO)",
+   "preco": 110,
+   "url": "https://www.locomotivadiscos.com.br/pd-8aaac0-compacto-ebonie-lane-very-special-novo.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/8AAAC0/15C6633/330xN.jpg",
+   "busca": "Ottis Redding",
    "precoTotal": 110,
    "teto": 120,
    "criterios": {
@@ -199,12 +215,11 @@
    }
   },
   {
-   "id": "Locomotiva Discos:96812b",
-   "fonte": "Locomotiva Discos",
-   "titulo": "LP VÁRIOS ARTISTAS - A DIVINA TRAGÉDIA - ALTERNATIVE POST-PUNK VOL. 3",
+   "id": "Baratos Afins:363303609",
+   "fonte": "Baratos Afins",
+   "titulo": "LOS EX TRIDENTES - LP",
    "preco": 150,
-   "url": "https://www.locomotivadiscos.com.br/pd-96812b-lp-varios-artistas-a-divina-tragedia-alternative-post-punk-vol-3.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/96812B/183D68B/330xN.jpg",
+   "url": "https://www.baratosafins.com.br/los-ex-tridentes-lp",
    "busca": "punk",
    "precoTotal": 150,
    "teto": 120,
@@ -215,11 +230,12 @@
    }
   },
   {
-   "id": "Baratos Afins:363303609",
-   "fonte": "Baratos Afins",
-   "titulo": "LOS EX TRIDENTES - LP",
+   "id": "Locomotiva Discos:96812b",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP VÁRIOS ARTISTAS - A DIVINA TRAGÉDIA - ALTERNATIVE POST-PUNK VOL. 3",
    "preco": 150,
-   "url": "https://www.baratosafins.com.br/los-ex-tridentes-lp",
+   "url": "https://www.locomotivadiscos.com.br/pd-96812b-lp-varios-artistas-a-divina-tragedia-alternative-post-punk-vol-3.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/96812B/183D68B/330xN.jpg",
    "busca": "punk",
    "precoTotal": 150,
    "teto": 120,
@@ -461,22 +477,6 @@
    }
   },
   {
-   "id": "Locomotiva Discos:986bb6",
-   "fonte": "Locomotiva Discos",
-   "titulo": "LP MARIA BC - MARATHON (VINIL VERDE) (NOVO/LACRADO)",
-   "preco": 240,
-   "url": "https://www.locomotivadiscos.com.br/pd-986bb6-lp-maria-bc-marathon-vinil-verde-novo-lacrado.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/986BB6/18BA3D7/330xN.jpg",
-   "busca": "Ottis Redding",
-   "precoTotal": 240,
-   "teto": 120,
-   "criterios": {
-    "teto": false,
-    "discogs": null,
-    "maisBarato": null
-   }
-  },
-  {
    "id": "Baratos Afins:199915400",
    "fonte": "Baratos Afins",
    "titulo": "50 YEARS OF JAZZ GUITAR - LP",
@@ -523,12 +523,28 @@
    }
   },
   {
+   "id": "Locomotiva Discos:95998f",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP GUILHERME HELD - CORPO NÓS (DUPLO/NOVO/LACRADO)(COLORIDO+LIVRETO)",
+   "preco": 280,
+   "url": "https://www.locomotivadiscos.com.br/pd-95998f-lp-guilherme-held-corpo-nos-duplo-novo-lacrado-colorido-livreto.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/95998F/1805137/330xN.jpg",
+   "busca": "Ottis Redding",
+   "precoTotal": 280,
+   "teto": 120,
+   "criterios": {
+    "teto": false,
+    "discogs": null,
+    "maisBarato": null
+   }
+  },
+  {
    "id": "discogs:1324380",
    "fonte": "Discogs",
    "titulo": "The Rapture - Pieces Of The People We Love (2007, UK)",
-   "preco": 22.15,
+   "preco": 22.27,
    "precoOriginal": {
-    "valor": 22.15,
+    "valor": 22.27,
     "moeda": "BRL"
    },
    "url": "https://www.discogs.com/sell/release/1324380",
@@ -536,15 +552,15 @@
    "observacao": "Menor preço entre 10 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "the-rapture-pieces-of-the-people-we-love",
    "busca": "The Rapture – Pieces of the People We Love",
-   "precoTotal": 290.1,
+   "precoTotal": 290.74,
    "custos": {
-    "frete": 115.4,
-    "impostoImportacao": 82.53,
-    "icms": 55.02,
+    "frete": 115.6,
+    "impostoImportacao": 82.72,
+    "icms": 55.15,
     "despacho": 15
    },
    "teto": 200,
-   "refDiscogs": 51.85238709677418,
+   "refDiscogs": 52.12245161290321,
    "criterios": {
     "teto": false,
     "discogs": true,
@@ -562,7 +578,7 @@
    "busca": "LCD Soundsystem – Sound of Silver",
    "precoTotal": 295,
    "teto": 200,
-   "refDiscogs": 270.42479999999995,
+   "refDiscogs": 271.8332625,
    "criterios": {
     "teto": false,
     "discogs": false,
@@ -573,9 +589,9 @@
    "id": "discogs:1324386",
    "fonte": "Discogs",
    "titulo": "The Rapture - Pieces Of The People We Love (2007, UK)",
-   "preco": 24.77,
+   "preco": 24.9,
    "precoOriginal": {
-    "valor": 24.77,
+    "valor": 24.9,
     "moeda": "BRL"
    },
    "url": "https://www.discogs.com/sell/release/1324386",
@@ -583,15 +599,15 @@
    "observacao": "Menor preço entre 11 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "the-rapture-pieces-of-the-people-we-love",
    "busca": "The Rapture – Pieces of the People We Love",
-   "precoTotal": 295.34,
+   "precoTotal": 296,
    "custos": {
-    "frete": 115.4,
-    "impostoImportacao": 84.1,
-    "icms": 56.07,
+    "frete": 115.6,
+    "impostoImportacao": 84.3,
+    "icms": 56.2,
     "despacho": 15
    },
    "teto": 200,
-   "refDiscogs": 51.85238709677418,
+   "refDiscogs": 52.12245161290321,
    "criterios": {
     "teto": false,
     "discogs": true,
@@ -632,9 +648,9 @@
    "id": "discogs:24281603",
    "fonte": "Discogs",
    "titulo": "Rotten Mind - Unflavored (2022, Sweden)",
-   "preco": 43.35,
+   "preco": 43.58,
    "precoOriginal": {
-    "valor": 43.35,
+    "valor": 43.58,
     "moeda": "BRL"
    },
    "url": "https://www.discogs.com/sell/release/24281603",
@@ -642,15 +658,15 @@
    "observacao": "Menor preço entre 10 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "rotten-mind-unflavored",
    "busca": "Rotten Mind – Unflavored",
-   "precoTotal": 332.5,
+   "precoTotal": 333.36,
    "custos": {
-    "frete": 115.4,
-    "impostoImportacao": 95.25,
-    "icms": 63.5,
+    "frete": 115.6,
+    "impostoImportacao": 95.51,
+    "icms": 63.67,
     "despacho": 15
    },
    "teto": 200,
-   "refDiscogs": 138.89032258064515,
+   "refDiscogs": 139.61370967741937,
    "criterios": {
     "teto": false,
     "discogs": true,
@@ -721,6 +737,22 @@
    }
   },
   {
+   "id": "Locomotiva Discos:945caa",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP TIM MAIA - RACIONAL VOL.1 (NOVO/LACRADO)",
+   "preco": 350,
+   "url": "https://www.locomotivadiscos.com.br/pd-945caa-lp-tim-maia-racional-vol-1-novo-lacrado.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/945CAA/17C452B/330xN.jpg",
+   "busca": "Ottis Redding",
+   "precoTotal": 350,
+   "teto": 120,
+   "criterios": {
+    "teto": false,
+    "discogs": null,
+    "maisBarato": null
+   }
+  },
+  {
    "id": "Locomotiva Discos:9874aa",
    "fonte": "Locomotiva Discos",
    "titulo": "LP CAP'N JAZZ - BURRITOS, INSPIRATION POINT, FORK... (NOVO/LACRADO)",
@@ -756,9 +788,9 @@
    "id": "discogs:7392977",
    "fonte": "Discogs",
    "titulo": "Foals - What Went Down (2015, UK & Europe)",
-   "preco": 86.4,
+   "preco": 86.85,
    "precoOriginal": {
-    "valor": 86.4,
+    "valor": 86.85,
     "moeda": "BRL"
    },
    "url": "https://www.discogs.com/sell/release/7392977",
@@ -766,15 +798,15 @@
    "observacao": "Menor preço entre 51 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "foals-what-went-down",
    "busca": "Foals – What went down",
-   "precoTotal": 418.6,
+   "precoTotal": 419.9,
    "custos": {
-    "frete": 115.4,
-    "impostoImportacao": 121.08,
-    "icms": 80.72,
+    "frete": 115.6,
+    "impostoImportacao": 121.47,
+    "icms": 80.98,
     "despacho": 15
    },
    "teto": 200,
-   "refDiscogs": 182.4092903225806,
+   "refDiscogs": 183.3593387096774,
    "criterios": {
     "teto": false,
     "discogs": true,
@@ -785,9 +817,9 @@
    "id": "discogs:28033284",
    "fonte": "Discogs",
    "titulo": "Rotten Mind - Unflavored (2023, Sweden)",
-   "preco": 103.68,
+   "preco": 104.22,
    "precoOriginal": {
-    "valor": 103.68,
+    "valor": 104.22,
     "moeda": "BRL"
    },
    "url": "https://www.discogs.com/sell/release/28033284",
@@ -795,15 +827,15 @@
    "observacao": "Menor preço entre 6 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "rotten-mind-unflavored",
    "busca": "Rotten Mind – Unflavored",
-   "precoTotal": 453.16,
+   "precoTotal": 454.64,
    "custos": {
-    "frete": 115.4,
-    "impostoImportacao": 131.45,
-    "icms": 87.63,
+    "frete": 115.6,
+    "impostoImportacao": 131.89,
+    "icms": 87.93,
     "despacho": 15
    },
    "teto": 200,
-   "refDiscogs": 138.89032258064515,
+   "refDiscogs": 139.61370967741937,
    "criterios": {
     "teto": false,
     "discogs": true,
@@ -830,9 +862,9 @@
    "id": "discogs:30474635",
    "fonte": "Discogs",
    "titulo": "Schedule 1 - Crucible (2024, Spain)",
-   "preco": 123.25,
+   "preco": 123.89,
    "precoOriginal": {
-    "valor": 123.25,
+    "valor": 123.89,
     "moeda": "BRL"
    },
    "url": "https://www.discogs.com/sell/release/30474635",
@@ -840,15 +872,15 @@
    "observacao": "Menor preço entre 3 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "schedule-1-crucible",
    "busca": "Schedule 1 – Crucible",
-   "precoTotal": 492.3,
+   "precoTotal": 493.98,
    "custos": {
-    "frete": 115.4,
-    "impostoImportacao": 143.19,
-    "icms": 95.46,
+    "frete": 115.6,
+    "impostoImportacao": 143.69,
+    "icms": 95.8,
     "despacho": 15
    },
    "teto": 200,
-   "refDiscogs": 111.11225806451611,
+   "refDiscogs": 111.69096774193548,
    "criterios": {
     "teto": false,
     "discogs": false,
@@ -859,9 +891,9 @@
    "id": "discogs:24320123",
    "fonte": "Discogs",
    "titulo": "Rotten Mind - Unflavored (2022, Sweden)",
-   "preco": 123.81,
+   "preco": 124.45,
    "precoOriginal": {
-    "valor": 123.81,
+    "valor": 124.45,
     "moeda": "BRL"
    },
    "url": "https://www.discogs.com/sell/release/24320123",
@@ -869,15 +901,15 @@
    "observacao": "Menor preço entre 6 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "rotten-mind-unflavored",
    "busca": "Rotten Mind – Unflavored",
-   "precoTotal": 493.42,
+   "precoTotal": 495.1,
    "custos": {
-    "frete": 115.4,
-    "impostoImportacao": 143.53,
-    "icms": 95.68,
+    "frete": 115.6,
+    "impostoImportacao": 144.03,
+    "icms": 96.02,
     "despacho": 15
    },
    "teto": 200,
-   "refDiscogs": 138.89032258064515,
+   "refDiscogs": 139.61370967741937,
    "criterios": {
     "teto": false,
     "discogs": true,
@@ -888,9 +920,9 @@
    "id": "discogs:30813726",
    "fonte": "Discogs",
    "titulo": "Schedule 1 - Crucible (2024, US)",
-   "preco": 142.45,
+   "preco": 143.19,
    "precoOriginal": {
-    "valor": 142.45,
+    "valor": 143.19,
     "moeda": "BRL"
    },
    "url": "https://www.discogs.com/sell/release/30813726",
@@ -898,15 +930,15 @@
    "observacao": "Menor preço entre 1 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "schedule-1-crucible",
    "busca": "Schedule 1 – Crucible",
-   "precoTotal": 530.7,
+   "precoTotal": 532.58,
    "custos": {
-    "frete": 115.4,
-    "impostoImportacao": 154.71,
-    "icms": 103.14,
+    "frete": 115.6,
+    "impostoImportacao": 155.27,
+    "icms": 103.52,
     "despacho": 15
    },
    "teto": 200,
-   "refDiscogs": 111.11225806451611,
+   "refDiscogs": 111.69096774193548,
    "criterios": {
     "teto": false,
     "discogs": false,
@@ -917,25 +949,25 @@
    "id": "discogs:35365384",
    "fonte": "Discogs",
    "titulo": "Foals - What Went Down (2025, Worldwide)",
-   "preco": 167.16,
+   "preco": 168.03,
    "precoOriginal": {
-    "valor": 167.16,
+    "valor": 168.03,
     "moeda": "BRL"
    },
    "url": "https://www.discogs.com/sell/release/35365384",
    "imagem": "https://i.discogs.com/yJWVWkmZfK4LBBJxe4-EqM9B0QrTKdgfsZUb-OGzOss/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MzY1/Mzg0LTE3NjAzNzU2/MTEtODcxOC5qcGVn.jpeg",
-   "observacao": "Menor preço entre 33 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
+   "observacao": "Menor preço entre 34 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "foals-what-went-down",
    "busca": "Foals – What went down",
-   "precoTotal": 580.12,
+   "precoTotal": 582.26,
    "custos": {
-    "frete": 115.4,
-    "impostoImportacao": 169.54,
-    "icms": 113.02,
+    "frete": 115.6,
+    "impostoImportacao": 170.18,
+    "icms": 113.45,
     "despacho": 15
    },
    "teto": 200,
-   "refDiscogs": 182.4092903225806,
+   "refDiscogs": 183.3593387096774,
    "criterios": {
     "teto": false,
     "discogs": false,
@@ -946,9 +978,9 @@
    "id": "discogs:9691744",
    "fonte": "Discogs",
    "titulo": "LCD Soundsystem - Sound Of Silver (2016, Europe)",
-   "preco": 172.74,
+   "preco": 173.64,
    "precoOriginal": {
-    "valor": 172.74,
+    "valor": 173.64,
     "moeda": "BRL"
    },
    "url": "https://www.discogs.com/sell/release/9691744",
@@ -956,15 +988,15 @@
    "observacao": "Menor preço entre 63 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "lcd-soundsystem-sound-of-silver",
    "busca": "LCD Soundsystem – Sound of Silver",
-   "precoTotal": 591.28,
+   "precoTotal": 593.48,
    "custos": {
-    "frete": 115.4,
-    "impostoImportacao": 172.88,
-    "icms": 115.26,
+    "frete": 115.6,
+    "impostoImportacao": 173.54,
+    "icms": 115.7,
     "despacho": 15
    },
    "teto": 200,
-   "refDiscogs": 270.42479999999995,
+   "refDiscogs": 271.8332625,
    "criterios": {
     "teto": false,
     "discogs": true,
@@ -975,9 +1007,9 @@
    "id": "discogs:1312950",
    "fonte": "Discogs",
    "titulo": "LCD Soundsystem - Sound Of Silver (2007, US)",
-   "preco": 190.08,
+   "preco": 191.07,
    "precoOriginal": {
-    "valor": 190.08,
+    "valor": 191.07,
     "moeda": "BRL"
    },
    "url": "https://www.discogs.com/sell/release/1312950",
@@ -985,44 +1017,15 @@
    "observacao": "Menor preço entre 8 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "lcd-soundsystem-sound-of-silver",
    "busca": "LCD Soundsystem – Sound of Silver",
-   "precoTotal": 625.96,
+   "precoTotal": 628.34,
    "custos": {
-    "frete": 115.4,
-    "impostoImportacao": 183.29,
-    "icms": 122.19,
+    "frete": 115.6,
+    "impostoImportacao": 184,
+    "icms": 122.67,
     "despacho": 15
    },
    "teto": 200,
-   "refDiscogs": 270.42479999999995,
-   "criterios": {
-    "teto": false,
-    "discogs": true,
-    "maisBarato": false
-   }
-  },
-  {
-   "id": "discogs:3921382",
-   "fonte": "Discogs",
-   "titulo": "LCD Soundsystem - Sound Of Silver (2012, UK)",
-   "preco": 230.4,
-   "precoOriginal": {
-    "valor": 230.4,
-    "moeda": "BRL"
-   },
-   "url": "https://www.discogs.com/sell/release/3921382",
-   "imagem": "https://i.discogs.com/51Zr-CJGnND4PeIrN8aDBIhThBPy07U5MB0aeFvz4FY/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MjEz/ODItMTM0OTI5OTA3/Mi0xOTMyLmpwZWc.jpeg",
-   "observacao": "Menor preço entre 8 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
-   "desejo": "lcd-soundsystem-sound-of-silver",
-   "busca": "LCD Soundsystem – Sound of Silver",
-   "precoTotal": 706.6,
-   "custos": {
-    "frete": 115.4,
-    "impostoImportacao": 207.48,
-    "icms": 138.32,
-    "despacho": 15
-   },
-   "teto": 200,
-   "refDiscogs": 270.42479999999995,
+   "refDiscogs": 271.8332625,
    "criterios": {
     "teto": false,
     "discogs": true,
@@ -1033,9 +1036,9 @@
    "id": "discogs:30409862",
    "fonte": "Discogs",
    "titulo": "Schedule 1 - Crucible (2024, US)",
-   "preco": 230.4,
+   "preco": 231.6,
    "precoOriginal": {
-    "valor": 230.4,
+    "valor": 231.6,
     "moeda": "BRL"
    },
    "url": "https://www.discogs.com/sell/release/30409862",
@@ -1043,15 +1046,15 @@
    "observacao": "Menor preço entre 1 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "schedule-1-crucible",
    "busca": "Schedule 1 – Crucible",
-   "precoTotal": 706.6,
+   "precoTotal": 709.4,
    "custos": {
-    "frete": 115.4,
-    "impostoImportacao": 207.48,
-    "icms": 138.32,
+    "frete": 115.6,
+    "impostoImportacao": 208.32,
+    "icms": 138.88,
     "despacho": 15
    },
    "teto": 200,
-   "refDiscogs": 111.11225806451611,
+   "refDiscogs": 111.69096774193548,
    "criterios": {
     "teto": false,
     "discogs": false,
@@ -1062,9 +1065,9 @@
    "id": "discogs:26264924",
    "fonte": "Discogs",
    "titulo": "Home Front (2) - Games Of Power (2023, UK)",
-   "preco": 368.86,
+   "preco": 370.78,
    "precoOriginal": {
-    "valor": 368.86,
+    "valor": 370.78,
     "moeda": "BRL"
    },
    "url": "https://www.discogs.com/sell/release/26264924",
@@ -1072,15 +1075,15 @@
    "observacao": "Menor preço entre 1 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "home-front-games-of-power",
    "busca": "Home Front – Games of Power",
-   "precoTotal": 983.52,
+   "precoTotal": 987.76,
    "custos": {
-    "frete": 115.4,
-    "impostoImportacao": 290.56,
-    "icms": 193.7,
+    "frete": 115.6,
+    "impostoImportacao": 291.83,
+    "icms": 194.55,
     "despacho": 15
    },
    "teto": 200,
-   "refDiscogs": 195.46,
+   "refDiscogs": 196.48,
    "criterios": {
     "teto": false,
     "discogs": false,
@@ -1091,9 +1094,9 @@
    "id": "discogs:7404155",
    "fonte": "Discogs",
    "titulo": "Foals - What Went Down (2015, UK & Europe)",
-   "preco": 664.62,
+   "preco": 668.08,
    "precoOriginal": {
-    "valor": 664.62,
+    "valor": 668.08,
     "moeda": "BRL"
    },
    "url": "https://www.discogs.com/sell/release/7404155",
@@ -1101,15 +1104,15 @@
    "observacao": "Menor preço entre 5 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "foals-what-went-down",
    "busca": "Foals – What went down",
-   "precoTotal": 1575.04,
+   "precoTotal": 1582.36,
    "custos": {
-    "frete": 115.4,
-    "impostoImportacao": 468.01,
-    "icms": 312.01,
+    "frete": 115.6,
+    "impostoImportacao": 470.21,
+    "icms": 313.47,
     "despacho": 15
    },
    "teto": 200,
-   "refDiscogs": 182.4092903225806,
+   "refDiscogs": 183.3593387096774,
    "criterios": {
     "teto": false,
     "discogs": false,
@@ -1117,12 +1120,41 @@
    }
   },
   {
+   "id": "discogs:1114048",
+   "fonte": "Discogs",
+   "titulo": "LCD Soundsystem - Sound Of Silver (2007, UK)",
+   "preco": 747.1,
+   "precoOriginal": {
+    "valor": 747.1,
+    "moeda": "BRL"
+   },
+   "url": "https://www.discogs.com/sell/release/1114048",
+   "imagem": "https://i.discogs.com/lHyyMEJu5HgBzY8J07eOAhefL0BrXpiuFQjKqzrV8YQ/rs:fit/g:sm/q:90/h:374/w:494/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMTQw/NDgtMTM0NDk3MzAy/OC03NTMyLmpwZWc.jpeg",
+   "observacao": "Menor preço entre 3 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
+   "desejo": "lcd-soundsystem-sound-of-silver",
+   "busca": "LCD Soundsystem – Sound of Silver",
+   "precoTotal": 1740.4,
+   "custos": {
+    "frete": 115.6,
+    "impostoImportacao": 517.62,
+    "icms": 345.08,
+    "despacho": 15
+   },
+   "teto": 200,
+   "refDiscogs": 271.8332625,
+   "criterios": {
+    "teto": false,
+    "discogs": false,
+    "maisBarato": false
+   }
+  },
+  {
    "id": "discogs:881288",
    "fonte": "Discogs",
    "titulo": "The Rapture - Pieces Of The People We Love (2006, UK & Europe)",
-   "preco": 1542.19,
+   "preco": 1550.23,
    "precoOriginal": {
-    "valor": 1542.19,
+    "valor": 1550.23,
     "moeda": "BRL"
    },
    "url": "https://www.discogs.com/sell/release/881288",
@@ -1130,15 +1162,15 @@
    "observacao": "Menor preço entre 1 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "the-rapture-pieces-of-the-people-we-love",
    "busca": "The Rapture – Pieces of the People We Love",
-   "precoTotal": 3330.18,
+   "precoTotal": 3346.66,
    "custos": {
-    "frete": 115.4,
-    "impostoImportacao": 994.55,
-    "icms": 663.04,
+    "frete": 115.6,
+    "impostoImportacao": 999.5,
+    "icms": 666.33,
     "despacho": 15
    },
    "teto": 200,
-   "refDiscogs": 51.85238709677418,
+   "refDiscogs": 52.12245161290321,
    "criterios": {
     "teto": false,
     "discogs": false,
