@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-16T21:04:25.119Z",
+ "geradoEm": "2026-12-17T05:52:11.108Z",
  "teto": 200,
  "tetoVarredura": 120,
  "fatorDiscogs": 0.9,
@@ -49,13 +49,14 @@
  ],
  "ofertas": [
   {
-   "id": "Baratos Afins:202161374",
-   "fonte": "Baratos Afins",
-   "titulo": "JOÃO CARLOS ASSIS BRASIL - JAZZ BRASIL- LP",
-   "preco": 85,
-   "url": "https://www.baratosafins.com.br/produto/joao-carlos-assis-brasil-jazz-brasil.html",
-   "busca": "jazz",
-   "precoTotal": 85,
+   "id": "Locomotiva Discos:8ef18b",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP VICTOR BIGLIONE - BALEIA AZUL (USADO) (EX)",
+   "preco": 30,
+   "url": "https://www.locomotivadiscos.com.br/pd-8ef18b-lp-victor-biglione-baleia-azul-usado-ex.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/8EF18B/16A01C3/330xN.jpg",
+   "busca": "Ottis Redding",
+   "precoTotal": 30,
    "teto": 120,
    "criterios": {
     "teto": true,
@@ -64,13 +65,12 @@
    }
   },
   {
-   "id": "Locomotiva Discos:985a7c",
-   "fonte": "Locomotiva Discos",
-   "titulo": "LP A SPLIT SECOND - INTROVERSION LAY BACK AND JOIN (USADO/NM)",
+   "id": "Baratos Afins:202161374",
+   "fonte": "Baratos Afins",
+   "titulo": "JOÃO CARLOS ASSIS BRASIL - JAZZ BRASIL- LP",
    "preco": 85,
-   "url": "https://www.locomotivadiscos.com.br/pd-985a7c-lp-a-split-second-introversion-lay-back-and-join-usado-nm.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/985A7C/18B5D88/330xN.jpg",
-   "busca": "Ottis Redding",
+   "url": "https://www.baratosafins.com.br/produto/joao-carlos-assis-brasil-jazz-brasil.html",
+   "busca": "jazz",
    "precoTotal": 85,
    "teto": 120,
    "criterios": {
@@ -101,6 +101,22 @@
    "preco": 110,
    "url": "https://www.baratosafins.com.br/produto/lionel-hampton-and-his-jazz-giants.html",
    "busca": "jazz",
+   "precoTotal": 110,
+   "teto": 120,
+   "criterios": {
+    "teto": true,
+    "discogs": null,
+    "maisBarato": null
+   }
+  },
+  {
+   "id": "Locomotiva Discos:5850a2",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP ELIANA PITTMAN & BOOKER PITTMAN - AO VIVO NA BOATE PORÃO 73",
+   "preco": 110,
+   "url": "https://www.locomotivadiscos.com.br/pd-5850a2-lp-eliana-pittman-booker-pittman-ao-vivo-na-boate-porao-73.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/5850A2/D77C1A/330xN.jpg",
+   "busca": "Ottis Redding",
    "precoTotal": 110,
    "teto": 120,
    "criterios": {
@@ -483,6 +499,22 @@
    "preco": 250,
    "url": "https://www.baratosafins.com.br/produto/50-years-of-jazz-guitar.html",
    "busca": "jazz",
+   "precoTotal": 250,
+   "teto": 120,
+   "criterios": {
+    "teto": false,
+    "discogs": null,
+    "maisBarato": null
+   }
+  },
+  {
+   "id": "Locomotiva Discos:9870a6",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP BLACK MIDI - SCHLAGENHEIM (USADO/IMP) (NM)",
+   "preco": 250,
+   "url": "https://www.locomotivadiscos.com.br/pd-9870a6-lp-black-midi-schlagenheim-usado-imp-nm.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/9870A6/18BB95F/330xN.jpg",
+   "busca": "Ottis Redding",
    "precoTotal": 250,
    "teto": 120,
    "criterios": {
