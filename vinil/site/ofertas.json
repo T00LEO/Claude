@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-17T22:05:00.672Z",
+ "geradoEm": "2026-12-18T05:22:36.075Z",
  "teto": 200,
  "tetoVarredura": 120,
  "fatorDiscogs": 0.9,
@@ -382,6 +382,22 @@
    }
   },
   {
+   "id": "Locomotiva Discos:9823a6",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP CAPITAUM FLORIPA - CAPITAUM FLORIPA ( NOVO/ LACRADO)",
+   "preco": 210,
+   "url": "https://www.locomotivadiscos.com.br/pd-9823a6-lp-capitaum-floripa-capitaum-floripa-novo-lacrado.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/9823A6/18A7C8C/330xN.jpg",
+   "busca": "Ottis Redding",
+   "precoTotal": 210,
+   "teto": 120,
+   "criterios": {
+    "teto": false,
+    "discogs": null,
+    "maisBarato": null
+   }
+  },
+  {
    "id": "Locomotiva Discos:9870ed",
    "fonte": "Locomotiva Discos",
    "titulo": "LP PETER AND THE TEST TUBE BABIES - THE LOUD BLARING PUNK ROCK LP",
@@ -420,6 +436,22 @@
    "preco": 220,
    "url": "https://www.baratosafins.com.br/produto/atlantic-jazz-piano.html",
    "busca": "jazz",
+   "precoTotal": 220,
+   "teto": 120,
+   "criterios": {
+    "teto": false,
+    "discogs": null,
+    "maisBarato": null
+   }
+  },
+  {
+   "id": "Locomotiva Discos:986ba2",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP BIG BLACK - RACER - X (NOVO/LACRADO)",
+   "preco": 220,
+   "url": "https://www.locomotivadiscos.com.br/pd-986ba2-lp-big-black-racer-x-novo-lacrado.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/986BA2/18BA391/330xN.jpg",
+   "busca": "Ottis Redding",
    "precoTotal": 220,
    "teto": 120,
    "criterios": {
@@ -729,22 +761,6 @@
    "imagem": "https://s3.amazonaws.com/img.iluria.com/product/986C21/18BA566/330xN.jpg",
    "busca": "jazz",
    "precoTotal": 390,
-   "teto": 120,
-   "criterios": {
-    "teto": false,
-    "discogs": null,
-    "maisBarato": null
-   }
-  },
-  {
-   "id": "Locomotiva Discos:985b4b",
-   "fonte": "Locomotiva Discos",
-   "titulo": "LP ARMAGEDDON - ARMEGADDON (180g/VERMELHO/GATEFOLD] (NOV/LAC/IMP)",
-   "preco": 395,
-   "url": "https://www.locomotivadiscos.com.br/pd-985b4b-lp-armageddon-armegaddon-180g-vermelho-gatefold-nov-lac-imp.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/985B4B/18B6178/330xN.jpg",
-   "busca": "Ottis Redding",
-   "precoTotal": 395,
    "teto": 120,
    "criterios": {
     "teto": false,
