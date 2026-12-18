@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-18T12:44:54.020Z",
+ "geradoEm": "2026-12-18T21:59:18.927Z",
  "teto": 200,
  "tetoVarredura": 120,
  "fatorDiscogs": 0.9,
@@ -221,6 +221,22 @@
    "preco": 150,
    "url": "https://www.baratosafins.com.br/los-ex-tridentes-lp",
    "busca": "punk",
+   "precoTotal": 150,
+   "teto": 120,
+   "criterios": {
+    "teto": false,
+    "discogs": null,
+    "maisBarato": null
+   }
+  },
+  {
+   "id": "Locomotiva Discos:911106",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP GASPAR Z'AFRICA - HIP-HOP CABOCLO (NOVO/LACRADO)",
+   "preco": 150,
+   "url": "https://www.locomotivadiscos.com.br/pd-911106-lp-gaspar-z-africa-hip-hop-caboclo-novo-lacrado.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/911106/170E80C/330xN.jpg",
+   "busca": "Ottis Redding",
    "precoTotal": 150,
    "teto": 120,
    "criterios": {
@@ -476,12 +492,12 @@
    }
   },
   {
-   "id": "Locomotiva Discos:986a43",
+   "id": "Locomotiva Discos:94bad1",
    "fonte": "Locomotiva Discos",
-   "titulo": "LP TIM BERNARDES - RECOMEÇAR (180g COM OBI) (NOVO/LACRADO)",
+   "titulo": "LP FUGAZI - REPEATER (NOVO/LACRADO)",
    "preco": 260,
-   "url": "https://www.locomotivadiscos.com.br/pd-986a43-lp-tim-bernardes-recomecar-180g-com-obi-novo-lacrado.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/986A43/18B9EFA/330xN.jpg",
+   "url": "https://www.locomotivadiscos.com.br/pd-94bad1-lp-fugazi-repeater-novo-lacrado.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/94BAD1/17D7CD9/330xN.jpg",
    "busca": "Ottis Redding",
    "precoTotal": 260,
    "teto": 120,
@@ -536,11 +552,11 @@
    "observacao": "Menor preço entre 10 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "the-rapture-pieces-of-the-people-we-love",
    "busca": "The Rapture – Pieces of the People We Love",
-   "precoTotal": 287.88,
+   "precoTotal": 286.28,
    "custos": {
-    "frete": 114.4,
-    "impostoImportacao": 81.86,
-    "icms": 54.58,
+    "frete": 113.6,
+    "impostoImportacao": 81.38,
+    "icms": 54.26,
     "despacho": 15
    },
    "teto": 200,
@@ -548,6 +564,22 @@
    "criterios": {
     "teto": false,
     "discogs": true,
+    "maisBarato": null
+   }
+  },
+  {
+   "id": "Locomotiva Discos:988bb8",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP GAL COSTA - ÍNDIA [CAPA DUPLA] (NOVO/LACRADO)",
+   "preco": 290,
+   "url": "https://www.locomotivadiscos.com.br/pd-988bb8-lp-gal-costa-india-capa-dupla-novo-lacrado.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/988BB8/18C2FF5/330xN.jpg",
+   "busca": "Ottis Redding",
+   "precoTotal": 290,
+   "teto": 120,
+   "criterios": {
+    "teto": false,
+    "discogs": null,
     "maisBarato": null
    }
   },
@@ -613,11 +645,11 @@
    "observacao": "Menor preço entre 10 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "rotten-mind-unflavored",
    "busca": "Rotten Mind – Unflavored",
-   "precoTotal": 330.06,
+   "precoTotal": 328.46,
    "custos": {
-    "frete": 114.4,
-    "impostoImportacao": 94.52,
-    "icms": 63.01,
+    "frete": 113.6,
+    "impostoImportacao": 94.04,
+    "icms": 62.69,
     "despacho": 15
    },
    "teto": 200,
@@ -692,6 +724,22 @@
    }
   },
   {
+   "id": "Locomotiva Discos:8c4f30",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP RODRIGO AMARANTE - DRAMA (IMP/COLORIDO)(NOVO/LACRADO)",
+   "preco": 370,
+   "url": "https://www.locomotivadiscos.com.br/pd-8c4f30-lp-rodrigo-amarante-drama-imp-colorido-novo-lacrado.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/8C4F30/16186A3/330xN.jpg",
+   "busca": "Ottis Redding",
+   "precoTotal": 370,
+   "teto": 120,
+   "criterios": {
+    "teto": false,
+    "discogs": null,
+    "maisBarato": null
+   }
+  },
+  {
    "id": "Locomotiva Discos:9874aa",
    "fonte": "Locomotiva Discos",
    "titulo": "LP CAP'N JAZZ - BURRITOS, INSPIRATION POINT, FORK... (NOVO/LACRADO)",
@@ -734,14 +782,14 @@
    },
    "url": "https://www.discogs.com/sell/release/7392977",
    "imagem": "https://i.discogs.com/59a1RRECUuB-8DYG6mDzsuBCh7Ud5rcF1Fpu0fqRA0I/rs:fit/g:sm/q:90/h:480/w:480/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczOTI5/NzctMTQ0MDUyNjY2/NC01MjAzLmpwZWc.jpeg",
-   "observacao": "Menor preço entre 52 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
+   "observacao": "Menor preço entre 53 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "foals-what-went-down",
    "busca": "Foals – What went down",
-   "precoTotal": 415.7,
+   "precoTotal": 414.1,
    "custos": {
-    "frete": 114.4,
-    "impostoImportacao": 120.21,
-    "icms": 80.14,
+    "frete": 113.6,
+    "impostoImportacao": 119.73,
+    "icms": 79.82,
     "despacho": 15
    },
    "teto": 200,
@@ -763,14 +811,14 @@
    },
    "url": "https://www.discogs.com/sell/release/15492475",
    "imagem": "https://i.discogs.com/hN4taDZHlkTFowUvGOqQ40KMM7UwxymMyE8J6v0hTlk/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NDky/NDc1LTE1OTI0MzIx/MjAtNTY5NC5qcGVn.jpeg",
-   "observacao": "Menor preço entre 21 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
+   "observacao": "Menor preço entre 22 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "foals-what-went-down",
    "busca": "Foals – What went down",
-   "precoTotal": 425.98,
+   "precoTotal": 424.38,
    "custos": {
-    "frete": 114.4,
-    "impostoImportacao": 123.29,
-    "icms": 82.2,
+    "frete": 113.6,
+    "impostoImportacao": 122.81,
+    "icms": 81.88,
     "despacho": 15
    },
    "teto": 200,
@@ -778,22 +826,6 @@
    "criterios": {
     "teto": false,
     "discogs": true,
-    "maisBarato": null
-   }
-  },
-  {
-   "id": "Locomotiva Discos:9830de",
-   "fonte": "Locomotiva Discos",
-   "titulo": "LP LINIKER - CAJU (VINIL DUPLO) (MARROM MESCLADO) (NOVO)",
-   "preco": 450,
-   "url": "https://www.locomotivadiscos.com.br/pd-9830de-lp-liniker-caju-vinil-duplo-marrom-mesclado-novo.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/9830DE/18AB0FC/330xN.jpg",
-   "busca": "Ottis Redding",
-   "precoTotal": 450,
-   "teto": 120,
-   "criterios": {
-    "teto": false,
-    "discogs": null,
     "maisBarato": null
    }
   },
@@ -811,11 +843,11 @@
    "observacao": "Menor preço entre 6 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "rotten-mind-unflavored",
    "busca": "Rotten Mind – Unflavored",
-   "precoTotal": 450.08,
+   "precoTotal": 448.48,
    "custos": {
-    "frete": 114.4,
-    "impostoImportacao": 130.52,
-    "icms": 87.02,
+    "frete": 113.6,
+    "impostoImportacao": 130.04,
+    "icms": 86.7,
     "despacho": 15
    },
    "teto": 200,
@@ -856,11 +888,11 @@
    "observacao": "Menor preço entre 3 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "schedule-1-crucible",
    "busca": "Schedule 1 – Crucible",
-   "precoTotal": 489.02,
+   "precoTotal": 487.42,
    "custos": {
-    "frete": 114.4,
-    "impostoImportacao": 142.21,
-    "icms": 94.8,
+    "frete": 113.6,
+    "impostoImportacao": 141.73,
+    "icms": 94.48,
     "despacho": 15
    },
    "teto": 200,
@@ -885,11 +917,11 @@
    "observacao": "Menor preço entre 6 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "rotten-mind-unflavored",
    "busca": "Rotten Mind – Unflavored",
-   "precoTotal": 490.12,
+   "precoTotal": 488.52,
    "custos": {
-    "frete": 114.4,
-    "impostoImportacao": 142.54,
-    "icms": 95.02,
+    "frete": 113.6,
+    "impostoImportacao": 142.06,
+    "icms": 94.7,
     "despacho": 15
    },
    "teto": 200,
@@ -914,11 +946,11 @@
    "observacao": "Menor preço entre 1 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "schedule-1-crucible",
    "busca": "Schedule 1 – Crucible",
-   "precoTotal": 527.22,
+   "precoTotal": 525.62,
    "custos": {
-    "frete": 114.4,
-    "impostoImportacao": 153.67,
-    "icms": 102.44,
+    "frete": 113.6,
+    "impostoImportacao": 153.19,
+    "icms": 102.12,
     "despacho": 15
    },
    "teto": 200,
@@ -943,11 +975,11 @@
    "observacao": "Menor preço entre 8 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "lcd-soundsystem-sound-of-silver",
    "busca": "LCD Soundsystem – Sound of Silver",
-   "precoTotal": 575.92,
+   "precoTotal": 574.32,
    "custos": {
-    "frete": 114.4,
-    "impostoImportacao": 168.28,
-    "icms": 112.18,
+    "frete": 113.6,
+    "impostoImportacao": 167.8,
+    "icms": 111.86,
     "despacho": 15
    },
    "teto": 200,
@@ -972,11 +1004,11 @@
    "observacao": "Menor preço entre 1 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "schedule-1-crucible",
    "busca": "Schedule 1 – Crucible",
-   "precoTotal": 702.2,
+   "precoTotal": 700.6,
    "custos": {
-    "frete": 114.4,
-    "impostoImportacao": 206.16,
-    "icms": 137.44,
+    "frete": 113.6,
+    "impostoImportacao": 205.68,
+    "icms": 137.12,
     "despacho": 15
    },
    "teto": 200,
@@ -1001,11 +1033,11 @@
    "observacao": "Menor preço entre 1 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "home-front-games-of-power",
    "busca": "Home Front – Games of Power",
-   "precoTotal": 977.68,
+   "precoTotal": 976.08,
    "custos": {
-    "frete": 114.4,
-    "impostoImportacao": 288.8,
-    "icms": 192.54,
+    "frete": 113.6,
+    "impostoImportacao": 288.32,
+    "icms": 192.22,
     "despacho": 15
    },
    "teto": 200,
@@ -1030,11 +1062,11 @@
    "observacao": "Menor preço entre 5 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "foals-what-went-down",
    "busca": "Foals – What went down",
-   "precoTotal": 1272.12,
+   "precoTotal": 1270.52,
    "custos": {
-    "frete": 114.4,
-    "impostoImportacao": 377.14,
-    "icms": 251.42,
+    "frete": 113.6,
+    "impostoImportacao": 376.66,
+    "icms": 251.1,
     "despacho": 15
    },
    "teto": 200,
@@ -1059,11 +1091,11 @@
    "observacao": "Menor preço entre 3 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "lcd-soundsystem-sound-of-silver",
    "busca": "LCD Soundsystem – Sound of Silver",
-   "precoTotal": 1722.5,
+   "precoTotal": 1720.9,
    "custos": {
-    "frete": 114.4,
-    "impostoImportacao": 512.25,
-    "icms": 341.5,
+    "frete": 113.6,
+    "impostoImportacao": 511.77,
+    "icms": 341.18,
     "despacho": 15
    },
    "teto": 200,
@@ -1088,11 +1120,11 @@
    "observacao": "Menor preço entre 1 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "the-rapture-pieces-of-the-people-we-love",
    "busca": "The Rapture – Pieces of the People We Love",
-   "precoTotal": 3312.12,
+   "precoTotal": 3310.52,
    "custos": {
-    "frete": 114.4,
-    "impostoImportacao": 989.14,
-    "icms": 659.42,
+    "frete": 113.6,
+    "impostoImportacao": 988.66,
+    "icms": 659.1,
     "despacho": 15
    },
    "teto": 200,
