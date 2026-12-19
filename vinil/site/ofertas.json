@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-19T17:04:55.678Z",
+ "geradoEm": "2026-12-19T21:17:55.672Z",
  "teto": 200,
  "tetoVarredura": 120,
  "fatorDiscogs": 0.9,
@@ -230,6 +230,22 @@
    }
   },
   {
+   "id": "Locomotiva Discos:94b424",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP ROMULO FRÓES E TIAGO ROSAS - NA GOELA (NOVO/LACRADO)",
+   "preco": 150,
+   "url": "https://www.locomotivadiscos.com.br/pd-94b424-lp-romulo-froes-e-tiago-rosas-na-goela-novo-lacrado.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/94B424/17D67DF/330xN.jpg",
+   "busca": "Ottis Redding",
+   "precoTotal": 150,
+   "teto": 120,
+   "criterios": {
+    "teto": false,
+    "discogs": null,
+    "maisBarato": null
+   }
+  },
+  {
    "id": "Baratos Afins:202092355",
    "fonte": "Baratos Afins",
    "titulo": "ATLANTIC JAZZ MAINSTREAM- LP",
@@ -382,6 +398,38 @@
    }
   },
   {
+   "id": "Locomotiva Discos:97be6c",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP DEVOTOS DE NOSSA SENHORA APARECIDA - DEVOTOS DE N$A (NOVO/LACRADO)",
+   "preco": 190,
+   "url": "https://www.locomotivadiscos.com.br/pd-97be6c-lp-devotos-de-nossa-senhora-aparecida-devotos-de-n-a-novo-lacrado.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/97BE6C/188D939/330xN.jpg",
+   "busca": "Ottis Redding",
+   "precoTotal": 190,
+   "teto": 120,
+   "criterios": {
+    "teto": false,
+    "discogs": null,
+    "maisBarato": null
+   }
+  },
+  {
+   "id": "Locomotiva Discos:95e09e",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP UNREST - IMPERIAL F.F.R.R. (IMP/NOVO/LACRADO)",
+   "preco": 200,
+   "url": "https://www.locomotivadiscos.com.br/pd-95e09e-lp-unrest-imperial-f-f-r-r-imp-novo-lacrado.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/95E09E/1815ADE/330xN.jpg",
+   "busca": "Ottis Redding",
+   "precoTotal": 200,
+   "teto": 120,
+   "criterios": {
+    "teto": false,
+    "discogs": null,
+    "maisBarato": null
+   }
+  },
+  {
    "id": "Locomotiva Discos:9870ed",
    "fonte": "Locomotiva Discos",
    "titulo": "LP PETER AND THE TEST TUBE BABIES - THE LOUD BLARING PUNK ROCK LP",
@@ -476,6 +524,22 @@
    }
   },
   {
+   "id": "Locomotiva Discos:9841ee",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP FREJAT - AMOR PRA RECOMEÇAR (180g BRANCO) (NOVO/LACRADO)",
+   "preco": 266,
+   "url": "https://www.locomotivadiscos.com.br/pd-9841ee-lp-frejat-amor-pra-recomecar-180g-branco-novo-lacrado.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/9841EE/18AF404/330xN.jpg",
+   "busca": "Ottis Redding",
+   "precoTotal": 266,
+   "teto": 120,
+   "criterios": {
+    "teto": false,
+    "discogs": null,
+    "maisBarato": null
+   }
+  },
+  {
    "id": "Locomotiva Discos:972fd9",
    "fonte": "Locomotiva Discos",
    "titulo": "LP DAFT PUNK - DISCOVERY (2xLPs) (NOVO/LACRADO)",
@@ -536,6 +600,22 @@
    }
   },
   {
+   "id": "Locomotiva Discos:988bb8",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP GAL COSTA - ÍNDIA [CAPA DUPLA] (NOVO/LACRADO)",
+   "preco": 290,
+   "url": "https://www.locomotivadiscos.com.br/pd-988bb8-lp-gal-costa-india-capa-dupla-novo-lacrado.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/988BB8/18C2FF5/330xN.jpg",
+   "busca": "Ottis Redding",
+   "precoTotal": 290,
+   "teto": 120,
+   "criterios": {
+    "teto": false,
+    "discogs": null,
+    "maisBarato": null
+   }
+  },
+  {
    "id": "Locomotiva Discos:972bd4",
    "fonte": "Locomotiva Discos",
    "titulo": "LP LCD SOUNDSYSTEM - SOUND OF SILVER (NOVO/IMP/DUPLO)",
@@ -551,6 +631,22 @@
     "teto": false,
     "discogs": false,
     "maisBarato": true
+   }
+  },
+  {
+   "id": "Locomotiva Discos:984eae",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP SNAIL MAIL - RICOCHET (NOVO/LACRADO)",
+   "preco": 295,
+   "url": "https://www.locomotivadiscos.com.br/pd-984eae-lp-snail-mail-ricochet-novo-lacrado.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/984EAE/18B2A84/330xN.jpg",
+   "busca": "Ottis Redding",
+   "precoTotal": 295,
+   "teto": 120,
+   "criterios": {
+    "teto": false,
+    "discogs": null,
+    "maisBarato": null
    }
   },
   {
@@ -747,7 +843,7 @@
    },
    "url": "https://www.discogs.com/sell/release/15492475",
    "imagem": "https://i.discogs.com/hN4taDZHlkTFowUvGOqQ40KMM7UwxymMyE8J6v0hTlk/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NDky/NDc1LTE1OTI0MzIx/MjAtNTY5NC5qcGVn.jpeg",
-   "observacao": "Menor preço entre 22 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
+   "observacao": "Menor preço entre 23 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "foals-what-went-down",
    "busca": "Foals – What went down",
    "precoTotal": 424.04,
@@ -937,7 +1033,7 @@
    },
    "url": "https://www.discogs.com/sell/release/27423360",
    "imagem": "https://i.discogs.com/5Cp2gZYkVIHbbHokK4HVnEho_Ltmoql6KqefGmvuX68/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NDIz/MzYwLTE2ODcxMzEy/NTQtOTc1Mi5qcGVn.jpeg",
-   "observacao": "Menor preço entre 35 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
+   "observacao": "Menor preço entre 36 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "lcd-soundsystem-sound-of-silver",
    "busca": "LCD Soundsystem – Sound of Silver",
    "precoTotal": 583,
