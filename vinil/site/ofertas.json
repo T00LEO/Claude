@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-19T12:06:51.577Z",
+ "geradoEm": "2026-12-19T17:04:55.678Z",
  "teto": 200,
  "tetoVarredura": 120,
  "fatorDiscogs": 0.9,
@@ -351,22 +351,6 @@
    }
   },
   {
-   "id": "Locomotiva Discos:983136",
-   "fonte": "Locomotiva Discos",
-   "titulo": "LP GERSON KING COMBO - MENSAGEIRO DA PAZ (VINIL ESFUMAÇADO) (NOVO)",
-   "preco": 180,
-   "url": "https://www.locomotivadiscos.com.br/pd-983136-lp-gerson-king-combo-mensageiro-da-paz-vinil-esfumacado-novo.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/983136/18AB206/330xN.jpg",
-   "busca": "Ottis Redding",
-   "precoTotal": 180,
-   "teto": 120,
-   "criterios": {
-    "teto": false,
-    "discogs": null,
-    "maisBarato": null
-   }
-  },
-  {
    "id": "Locomotiva Discos:97cc6f",
    "fonte": "Locomotiva Discos",
    "titulo": "LP MULAMBO JAZZAGRÁRIO - MULAMBO (NOVO/LACRADO)",
@@ -570,22 +554,6 @@
    }
   },
   {
-   "id": "Locomotiva Discos:985f58",
-   "fonte": "Locomotiva Discos",
-   "titulo": "LP MARCOS VALLE - MARCOS VALLE (1970/2026) (VINIL VERMELHO) (NOV/LAC)",
-   "preco": 295,
-   "url": "https://www.locomotivadiscos.com.br/pd-985f58-lp-marcos-valle-marcos-valle-1970-2026-vinil-vermelho-nov-lac.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/985F58/18B73EB/330xN.jpg",
-   "busca": "Ottis Redding",
-   "precoTotal": 295,
-   "teto": 120,
-   "criterios": {
-    "teto": false,
-    "discogs": null,
-    "maisBarato": null
-   }
-  },
-  {
    "id": "Baratos Afins:375651404",
    "fonte": "Baratos Afins",
    "titulo": "RED HOT CHILI PEPPERS - MOTHER'S MILK - LP",
@@ -779,7 +747,7 @@
    },
    "url": "https://www.discogs.com/sell/release/15492475",
    "imagem": "https://i.discogs.com/hN4taDZHlkTFowUvGOqQ40KMM7UwxymMyE8J6v0hTlk/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NDky/NDc1LTE1OTI0MzIx/MjAtNTY5NC5qcGVn.jpeg",
-   "observacao": "Menor preço entre 23 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
+   "observacao": "Menor preço entre 22 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "foals-what-went-down",
    "busca": "Foals – What went down",
    "precoTotal": 424.04,
