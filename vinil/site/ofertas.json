@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-18T21:59:18.927Z",
+ "geradoEm": "2026-12-19T05:11:51.066Z",
  "teto": 200,
  "tetoVarredura": 120,
  "fatorDiscogs": 0.9,
@@ -230,22 +230,6 @@
    }
   },
   {
-   "id": "Locomotiva Discos:911106",
-   "fonte": "Locomotiva Discos",
-   "titulo": "LP GASPAR Z'AFRICA - HIP-HOP CABOCLO (NOVO/LACRADO)",
-   "preco": 150,
-   "url": "https://www.locomotivadiscos.com.br/pd-911106-lp-gaspar-z-africa-hip-hop-caboclo-novo-lacrado.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/911106/170E80C/330xN.jpg",
-   "busca": "Ottis Redding",
-   "precoTotal": 150,
-   "teto": 120,
-   "criterios": {
-    "teto": false,
-    "discogs": null,
-    "maisBarato": null
-   }
-  },
-  {
    "id": "Baratos Afins:202092355",
    "fonte": "Baratos Afins",
    "titulo": "ATLANTIC JAZZ MAINSTREAM- LP",
@@ -367,6 +351,22 @@
    }
   },
   {
+   "id": "Locomotiva Discos:8e8036",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP RAY THOMAS - HOPES WISHES & DREAMS (IMPORT/USADO)",
+   "preco": 180,
+   "url": "https://www.locomotivadiscos.com.br/pd-8e8036-lp-ray-thomas-hopes-wishes-dreams-import-usado.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/8E8036/1689A1D/330xN.jpg",
+   "busca": "Ottis Redding",
+   "precoTotal": 180,
+   "teto": 120,
+   "criterios": {
+    "teto": false,
+    "discogs": null,
+    "maisBarato": null
+   }
+  },
+  {
    "id": "Locomotiva Discos:97cc6f",
    "fonte": "Locomotiva Discos",
    "titulo": "LP MULAMBO JAZZAGRÁRIO - MULAMBO (NOVO/LACRADO)",
@@ -390,6 +390,38 @@
    "url": "https://www.baratosafins.com.br/produto/nat-king-cole-the-feeling-of-jazz.html",
    "busca": "jazz",
    "precoTotal": 190,
+   "teto": 120,
+   "criterios": {
+    "teto": false,
+    "discogs": null,
+    "maisBarato": null
+   }
+  },
+  {
+   "id": "Locomotiva Discos:981c22",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP THIRTY SECONDS TO MARS - AMERICA (USADO/NM)",
+   "preco": 190,
+   "url": "https://www.locomotivadiscos.com.br/pd-981c22-lp-thirty-seconds-to-mars-america-usado-nm.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/981C22/18A5C3E/330xN.jpg",
+   "busca": "Ottis Redding",
+   "precoTotal": 190,
+   "teto": 120,
+   "criterios": {
+    "teto": false,
+    "discogs": null,
+    "maisBarato": null
+   }
+  },
+  {
+   "id": "Locomotiva Discos:96d24c",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP CARBONA - BACK TO BASICS(VINIL BRANCO/NOVO)",
+   "preco": 210,
+   "url": "https://www.locomotivadiscos.com.br/pd-96d24c-lp-carbona-back-to-basics-vinil-branco-novo.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/96D24C/1852759/330xN.jpg",
+   "busca": "Ottis Redding",
+   "precoTotal": 210,
    "teto": 120,
    "criterios": {
     "teto": false,
@@ -436,6 +468,22 @@
    "preco": 220,
    "url": "https://www.baratosafins.com.br/produto/atlantic-jazz-piano.html",
    "busca": "jazz",
+   "precoTotal": 220,
+   "teto": 120,
+   "criterios": {
+    "teto": false,
+    "discogs": null,
+    "maisBarato": null
+   }
+  },
+  {
+   "id": "Locomotiva Discos:96a379",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP MAGNETIC FIELDS - HOLIDAY (NOVO/LACRADO)",
+   "preco": 220,
+   "url": "https://www.locomotivadiscos.com.br/pd-96a379-lp-magnetic-fields-holiday-novo-lacrado.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/96A379/18466ED/330xN.jpg",
+   "busca": "Ottis Redding",
    "precoTotal": 220,
    "teto": 120,
    "criterios": {
@@ -492,12 +540,12 @@
    }
   },
   {
-   "id": "Locomotiva Discos:94bad1",
+   "id": "Locomotiva Discos:9841cd",
    "fonte": "Locomotiva Discos",
-   "titulo": "LP FUGAZI - REPEATER (NOVO/LACRADO)",
+   "titulo": "LP STREET BULLDOGS - FASTER, LOUDER AND ALIVE (2002/2026)(COLORIDO)",
    "preco": 260,
-   "url": "https://www.locomotivadiscos.com.br/pd-94bad1-lp-fugazi-repeater-novo-lacrado.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/94BAD1/17D7CD9/330xN.jpg",
+   "url": "https://www.locomotivadiscos.com.br/pd-9841cd-lp-street-bulldogs-faster-louder-and-alive-2002-2026-colorido.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/9841CD/18AF540/330xN.jpg",
    "busca": "Ottis Redding",
    "precoTotal": 260,
    "teto": 120,
@@ -564,22 +612,6 @@
    "criterios": {
     "teto": false,
     "discogs": true,
-    "maisBarato": null
-   }
-  },
-  {
-   "id": "Locomotiva Discos:988bb8",
-   "fonte": "Locomotiva Discos",
-   "titulo": "LP GAL COSTA - ÍNDIA [CAPA DUPLA] (NOVO/LACRADO)",
-   "preco": 290,
-   "url": "https://www.locomotivadiscos.com.br/pd-988bb8-lp-gal-costa-india-capa-dupla-novo-lacrado.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/988BB8/18C2FF5/330xN.jpg",
-   "busca": "Ottis Redding",
-   "precoTotal": 290,
-   "teto": 120,
-   "criterios": {
-    "teto": false,
-    "discogs": null,
     "maisBarato": null
    }
   },
@@ -716,22 +748,6 @@
    "imagem": "https://s3.amazonaws.com/img.iluria.com/product/94BA9D/17D7C4A/330xN.jpg",
    "busca": "punk",
    "precoTotal": 350,
-   "teto": 120,
-   "criterios": {
-    "teto": false,
-    "discogs": null,
-    "maisBarato": null
-   }
-  },
-  {
-   "id": "Locomotiva Discos:8c4f30",
-   "fonte": "Locomotiva Discos",
-   "titulo": "LP RODRIGO AMARANTE - DRAMA (IMP/COLORIDO)(NOVO/LACRADO)",
-   "preco": 370,
-   "url": "https://www.locomotivadiscos.com.br/pd-8c4f30-lp-rodrigo-amarante-drama-imp-colorido-novo-lacrado.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/8C4F30/16186A3/330xN.jpg",
-   "busca": "Ottis Redding",
-   "precoTotal": 370,
    "teto": 120,
    "criterios": {
     "teto": false,
