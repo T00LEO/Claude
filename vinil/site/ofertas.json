@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-20T12:15:41.615Z",
+ "geradoEm": "2026-12-20T17:22:11.991Z",
  "teto": 200,
  "tetoVarredura": 120,
  "fatorDiscogs": 0.9,
@@ -199,12 +199,11 @@
    }
   },
   {
-   "id": "Locomotiva Discos:96812b",
-   "fonte": "Locomotiva Discos",
-   "titulo": "LP VÁRIOS ARTISTAS - A DIVINA TRAGÉDIA - ALTERNATIVE POST-PUNK VOL. 3",
+   "id": "Baratos Afins:363303609",
+   "fonte": "Baratos Afins",
+   "titulo": "LOS EX TRIDENTES - LP",
    "preco": 150,
-   "url": "https://www.locomotivadiscos.com.br/pd-96812b-lp-varios-artistas-a-divina-tragedia-alternative-post-punk-vol-3.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/96812B/183D68B/330xN.jpg",
+   "url": "https://www.baratosafins.com.br/los-ex-tridentes-lp",
    "busca": "punk",
    "precoTotal": 150,
    "teto": 120,
@@ -215,11 +214,12 @@
    }
   },
   {
-   "id": "Baratos Afins:363303609",
-   "fonte": "Baratos Afins",
-   "titulo": "LOS EX TRIDENTES - LP",
+   "id": "Locomotiva Discos:96812b",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP VÁRIOS ARTISTAS - A DIVINA TRAGÉDIA - ALTERNATIVE POST-PUNK VOL. 3",
    "preco": 150,
-   "url": "https://www.baratosafins.com.br/los-ex-tridentes-lp",
+   "url": "https://www.locomotivadiscos.com.br/pd-96812b-lp-varios-artistas-a-divina-tragedia-alternative-post-punk-vol-3.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/96812B/183D68B/330xN.jpg",
    "busca": "punk",
    "precoTotal": 150,
    "teto": 120,
@@ -351,22 +351,6 @@
    }
   },
   {
-   "id": "Locomotiva Discos:986bb3",
-   "fonte": "Locomotiva Discos",
-   "titulo": "LP DRAB MAJESTY - UNKNOWN TO THE I (NOVO/LACRADO)",
-   "preco": 180,
-   "url": "https://www.locomotivadiscos.com.br/pd-986bb3-lp-drab-majesty-unknown-to-the-i-novo-lacrado.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/986BB3/18BA3CF/330xN.jpg",
-   "busca": "Ottis Redding",
-   "precoTotal": 180,
-   "teto": 120,
-   "criterios": {
-    "teto": false,
-    "discogs": null,
-    "maisBarato": null
-   }
-  },
-  {
    "id": "Locomotiva Discos:97cc6f",
    "fonte": "Locomotiva Discos",
    "titulo": "LP MULAMBO JAZZAGRÁRIO - MULAMBO (NOVO/LACRADO)",
@@ -390,6 +374,21 @@
    "url": "https://www.baratosafins.com.br/produto/nat-king-cole-the-feeling-of-jazz.html",
    "busca": "jazz",
    "precoTotal": 190,
+   "teto": 120,
+   "criterios": {
+    "teto": false,
+    "discogs": null,
+    "maisBarato": null
+   }
+  },
+  {
+   "id": "Baratos Afins:202092391",
+   "fonte": "Baratos Afins",
+   "titulo": "ATLANTIC JAZZ PIANO- LP",
+   "preco": 220,
+   "url": "https://www.baratosafins.com.br/produto/atlantic-jazz-piano.html",
+   "busca": "jazz",
+   "precoTotal": 220,
    "teto": 120,
    "criterios": {
     "teto": false,
@@ -430,13 +429,14 @@
    }
   },
   {
-   "id": "Baratos Afins:202092391",
-   "fonte": "Baratos Afins",
-   "titulo": "ATLANTIC JAZZ PIANO- LP",
-   "preco": 220,
-   "url": "https://www.baratosafins.com.br/produto/atlantic-jazz-piano.html",
-   "busca": "jazz",
-   "precoTotal": 220,
+   "id": "Locomotiva Discos:94dd92",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP NOFX - PUNK IN DRUBLIC (NOVO/LACRADO)",
+   "preco": 230,
+   "url": "https://www.locomotivadiscos.com.br/pd-94dd92-lp-nofx-punk-in-drublic-novo-lacrado.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/94DD92/17DF231/330xN.jpg",
+   "busca": "punk",
+   "precoTotal": 230,
    "teto": 120,
    "criterios": {
     "teto": false,
@@ -445,13 +445,13 @@
    }
   },
   {
-   "id": "Locomotiva Discos:94dd92",
+   "id": "Locomotiva Discos:968c0c",
    "fonte": "Locomotiva Discos",
-   "titulo": "LP NOFX - PUNK IN DRUBLIC (NOVO/LACRADO)",
+   "titulo": "LP JESUS LIZARD - PURE (NOVO/LACRADO)",
    "preco": 230,
-   "url": "https://www.locomotivadiscos.com.br/pd-94dd92-lp-nofx-punk-in-drublic-novo-lacrado.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/94DD92/17DF231/330xN.jpg",
-   "busca": "punk",
+   "url": "https://www.locomotivadiscos.com.br/pd-968c0c-lp-jesus-lizard-pure-novo-lacrado.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/968C0C/18401EC/330xN.jpg",
+   "busca": "Ottis Redding",
    "precoTotal": 230,
    "teto": 120,
    "criterios": {
@@ -477,6 +477,22 @@
    }
   },
   {
+   "id": "Locomotiva Discos:973079",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP ALCEU VALENÇA - VIVO! (NOVO)",
+   "preco": 240,
+   "url": "https://www.locomotivadiscos.com.br/pd-973079-lp-alceu-valenca-vivo-novo.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/973079/186A154/330xN.jpg",
+   "busca": "Ottis Redding",
+   "precoTotal": 240,
+   "teto": 120,
+   "criterios": {
+    "teto": false,
+    "discogs": null,
+    "maisBarato": null
+   }
+  },
+  {
    "id": "Baratos Afins:199915400",
    "fonte": "Baratos Afins",
    "titulo": "50 YEARS OF JAZZ GUITAR - LP",
@@ -492,14 +508,13 @@
    }
   },
   {
-   "id": "Locomotiva Discos:962431",
-   "fonte": "Locomotiva Discos",
-   "titulo": "LP KHANATE- THINGS VIRAL (IMP/COLORIDO/NOVO/LACRADO)",
-   "preco": 260,
-   "url": "https://www.locomotivadiscos.com.br/pd-962431-lp-khanate-things-viral-imp-colorido-novo-lacrado.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/962431/1826452/330xN.jpg",
-   "busca": "Ottis Redding",
-   "precoTotal": 260,
+   "id": "Baratos Afins:202254140",
+   "fonte": "Baratos Afins",
+   "titulo": "TULIO MOURÃO - JAZZ MINEIRO- LP",
+   "preco": 280,
+   "url": "https://www.baratosafins.com.br/produto/tulio-mourao-jazz-mineiro.html",
+   "busca": "jazz",
+   "precoTotal": 280,
    "teto": 120,
    "criterios": {
     "teto": false,
@@ -515,21 +530,6 @@
    "url": "https://www.locomotivadiscos.com.br/pd-972fd9-lp-daft-punk-discovery-2xlps-novo-lacrado.html",
    "imagem": "https://s3.amazonaws.com/img.iluria.com/product/972FD9/1869FE9/330xN.jpg",
    "busca": "punk",
-   "precoTotal": 280,
-   "teto": 120,
-   "criterios": {
-    "teto": false,
-    "discogs": null,
-    "maisBarato": null
-   }
-  },
-  {
-   "id": "Baratos Afins:202254140",
-   "fonte": "Baratos Afins",
-   "titulo": "TULIO MOURÃO - JAZZ MINEIRO- LP",
-   "preco": 280,
-   "url": "https://www.baratosafins.com.br/produto/tulio-mourao-jazz-mineiro.html",
-   "busca": "jazz",
    "precoTotal": 280,
    "teto": 120,
    "criterios": {
@@ -612,6 +612,22 @@
     "teto": false,
     "discogs": false,
     "maisBarato": true
+   }
+  },
+  {
+   "id": "Locomotiva Discos:96b10b",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP TIM MAIA - NUVENS (NOVO/LACRADO) IMPORTADO",
+   "preco": 295,
+   "url": "https://www.locomotivadiscos.com.br/pd-96b10b-lp-tim-maia-nuvens-novo-lacrado-importado.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/96B10B/1849DE1/330xN.jpg",
+   "busca": "Ottis Redding",
+   "precoTotal": 295,
+   "teto": 120,
+   "criterios": {
+    "teto": false,
+    "discogs": null,
+    "maisBarato": null
    }
   },
   {
@@ -808,7 +824,7 @@
    },
    "url": "https://www.discogs.com/sell/release/15492475",
    "imagem": "https://i.discogs.com/hN4taDZHlkTFowUvGOqQ40KMM7UwxymMyE8J6v0hTlk/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NDky/NDc1LTE1OTI0MzIx/MjAtNTY5NC5qcGVn.jpeg",
-   "observacao": "Menor preço entre 24 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
+   "observacao": "Menor preço entre 25 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "foals-what-went-down",
    "busca": "Foals – What went down",
    "precoTotal": 424.04,
@@ -959,6 +975,35 @@
    }
   },
   {
+   "id": "discogs:27423360",
+   "fonte": "Discogs",
+   "titulo": "LCD Soundsystem - Sound Of Silver (2023, US)",
+   "preco": 161.82,
+   "precoOriginal": {
+    "valor": 161.82,
+    "moeda": "BRL"
+   },
+   "url": "https://www.discogs.com/sell/release/27423360",
+   "imagem": "https://i.discogs.com/5Cp2gZYkVIHbbHokK4HVnEho_Ltmoql6KqefGmvuX68/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NDIz/MzYwLTE2ODcxMzEy/NTQtOTc1Mi5qcGVn.jpeg",
+   "observacao": "Menor preço entre 40 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
+   "desejo": "lcd-soundsystem-sound-of-silver",
+   "busca": "LCD Soundsystem – Sound of Silver",
+   "precoTotal": 565.84,
+   "custos": {
+    "frete": 113.6,
+    "impostoImportacao": 165.25,
+    "icms": 110.17,
+    "despacho": 15
+   },
+   "teto": 200,
+   "refDiscogs": 232.20912553191485,
+   "criterios": {
+    "teto": false,
+    "discogs": true,
+    "maisBarato": false
+   }
+  },
+  {
    "id": "discogs:1312950",
    "fonte": "Discogs",
    "titulo": "LCD Soundsystem - Sound Of Silver (2007, US)",
@@ -977,35 +1022,6 @@
     "frete": 113.6,
     "impostoImportacao": 166.93,
     "icms": 111.28,
-    "despacho": 15
-   },
-   "teto": 200,
-   "refDiscogs": 232.20912553191485,
-   "criterios": {
-    "teto": false,
-    "discogs": true,
-    "maisBarato": false
-   }
-  },
-  {
-   "id": "discogs:27423360",
-   "fonte": "Discogs",
-   "titulo": "LCD Soundsystem - Sound Of Silver (2023, US)",
-   "preco": 170.4,
-   "precoOriginal": {
-    "valor": 170.4,
-    "moeda": "BRL"
-   },
-   "url": "https://www.discogs.com/sell/release/27423360",
-   "imagem": "https://i.discogs.com/5Cp2gZYkVIHbbHokK4HVnEho_Ltmoql6KqefGmvuX68/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NDIz/MzYwLTE2ODcxMzEy/NTQtOTc1Mi5qcGVn.jpeg",
-   "observacao": "Menor preço entre 38 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
-   "desejo": "lcd-soundsystem-sound-of-silver",
-   "busca": "LCD Soundsystem – Sound of Silver",
-   "precoTotal": 583,
-   "custos": {
-    "frete": 113.6,
-    "impostoImportacao": 170.4,
-    "icms": 113.6,
     "despacho": 15
    },
    "teto": 200,
