@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-20T17:22:11.991Z",
+ "geradoEm": "2026-12-20T21:36:58.735Z",
  "teto": 200,
  "tetoVarredura": 120,
  "fatorDiscogs": 0.9,
@@ -382,21 +382,6 @@
    }
   },
   {
-   "id": "Baratos Afins:202092391",
-   "fonte": "Baratos Afins",
-   "titulo": "ATLANTIC JAZZ PIANO- LP",
-   "preco": 220,
-   "url": "https://www.baratosafins.com.br/produto/atlantic-jazz-piano.html",
-   "busca": "jazz",
-   "precoTotal": 220,
-   "teto": 120,
-   "criterios": {
-    "teto": false,
-    "discogs": null,
-    "maisBarato": null
-   }
-  },
-  {
    "id": "Locomotiva Discos:9870ed",
    "fonte": "Locomotiva Discos",
    "titulo": "LP PETER AND THE TEST TUBE BABIES - THE LOUD BLARING PUNK ROCK LP",
@@ -429,14 +414,13 @@
    }
   },
   {
-   "id": "Locomotiva Discos:94dd92",
-   "fonte": "Locomotiva Discos",
-   "titulo": "LP NOFX - PUNK IN DRUBLIC (NOVO/LACRADO)",
-   "preco": 230,
-   "url": "https://www.locomotivadiscos.com.br/pd-94dd92-lp-nofx-punk-in-drublic-novo-lacrado.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/94DD92/17DF231/330xN.jpg",
-   "busca": "punk",
-   "precoTotal": 230,
+   "id": "Baratos Afins:202092391",
+   "fonte": "Baratos Afins",
+   "titulo": "ATLANTIC JAZZ PIANO- LP",
+   "preco": 220,
+   "url": "https://www.baratosafins.com.br/produto/atlantic-jazz-piano.html",
+   "busca": "jazz",
+   "precoTotal": 220,
    "teto": 120,
    "criterios": {
     "teto": false,
@@ -445,13 +429,13 @@
    }
   },
   {
-   "id": "Locomotiva Discos:968c0c",
+   "id": "Locomotiva Discos:94dd92",
    "fonte": "Locomotiva Discos",
-   "titulo": "LP JESUS LIZARD - PURE (NOVO/LACRADO)",
+   "titulo": "LP NOFX - PUNK IN DRUBLIC (NOVO/LACRADO)",
    "preco": 230,
-   "url": "https://www.locomotivadiscos.com.br/pd-968c0c-lp-jesus-lizard-pure-novo-lacrado.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/968C0C/18401EC/330xN.jpg",
-   "busca": "Ottis Redding",
+   "url": "https://www.locomotivadiscos.com.br/pd-94dd92-lp-nofx-punk-in-drublic-novo-lacrado.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/94DD92/17DF231/330xN.jpg",
+   "busca": "punk",
    "precoTotal": 230,
    "teto": 120,
    "criterios": {
@@ -477,22 +461,6 @@
    }
   },
   {
-   "id": "Locomotiva Discos:973079",
-   "fonte": "Locomotiva Discos",
-   "titulo": "LP ALCEU VALENÇA - VIVO! (NOVO)",
-   "preco": 240,
-   "url": "https://www.locomotivadiscos.com.br/pd-973079-lp-alceu-valenca-vivo-novo.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/973079/186A154/330xN.jpg",
-   "busca": "Ottis Redding",
-   "precoTotal": 240,
-   "teto": 120,
-   "criterios": {
-    "teto": false,
-    "discogs": null,
-    "maisBarato": null
-   }
-  },
-  {
    "id": "Baratos Afins:199915400",
    "fonte": "Baratos Afins",
    "titulo": "50 YEARS OF JAZZ GUITAR - LP",
@@ -508,12 +476,13 @@
    }
   },
   {
-   "id": "Baratos Afins:202254140",
-   "fonte": "Baratos Afins",
-   "titulo": "TULIO MOURÃO - JAZZ MINEIRO- LP",
+   "id": "Locomotiva Discos:972fd9",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP DAFT PUNK - DISCOVERY (2xLPs) (NOVO/LACRADO)",
    "preco": 280,
-   "url": "https://www.baratosafins.com.br/produto/tulio-mourao-jazz-mineiro.html",
-   "busca": "jazz",
+   "url": "https://www.locomotivadiscos.com.br/pd-972fd9-lp-daft-punk-discovery-2xlps-novo-lacrado.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/972FD9/1869FE9/330xN.jpg",
+   "busca": "punk",
    "precoTotal": 280,
    "teto": 120,
    "criterios": {
@@ -523,13 +492,12 @@
    }
   },
   {
-   "id": "Locomotiva Discos:972fd9",
-   "fonte": "Locomotiva Discos",
-   "titulo": "LP DAFT PUNK - DISCOVERY (2xLPs) (NOVO/LACRADO)",
+   "id": "Baratos Afins:202254140",
+   "fonte": "Baratos Afins",
+   "titulo": "TULIO MOURÃO - JAZZ MINEIRO- LP",
    "preco": 280,
-   "url": "https://www.locomotivadiscos.com.br/pd-972fd9-lp-daft-punk-discovery-2xlps-novo-lacrado.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/972FD9/1869FE9/330xN.jpg",
-   "busca": "punk",
+   "url": "https://www.baratosafins.com.br/produto/tulio-mourao-jazz-mineiro.html",
+   "busca": "jazz",
    "precoTotal": 280,
    "teto": 120,
    "criterios": {
@@ -612,22 +580,6 @@
     "teto": false,
     "discogs": false,
     "maisBarato": true
-   }
-  },
-  {
-   "id": "Locomotiva Discos:96b10b",
-   "fonte": "Locomotiva Discos",
-   "titulo": "LP TIM MAIA - NUVENS (NOVO/LACRADO) IMPORTADO",
-   "preco": 295,
-   "url": "https://www.locomotivadiscos.com.br/pd-96b10b-lp-tim-maia-nuvens-novo-lacrado-importado.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/96B10B/1849DE1/330xN.jpg",
-   "busca": "Ottis Redding",
-   "precoTotal": 295,
-   "teto": 120,
-   "criterios": {
-    "teto": false,
-    "discogs": null,
-    "maisBarato": null
    }
   },
   {
