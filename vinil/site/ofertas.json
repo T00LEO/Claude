@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-20T21:36:58.735Z",
+ "geradoEm": "2026-12-21T05:40:11.224Z",
  "teto": 200,
  "tetoVarredura": 120,
  "fatorDiscogs": 0.9,
@@ -48,6 +48,38 @@
   }
  ],
  "ofertas": [
+  {
+   "id": "Locomotiva Discos:6f73f0",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP VÁRIOS - MIAMI SOUND II (VG)",
+   "preco": 60,
+   "url": "https://www.locomotivadiscos.com.br/pd-6f73f0-lp-varios-miami-sound-ii-vg.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/6F73F0/114551F/330xN.jpg",
+   "busca": "Ottis Redding",
+   "precoTotal": 60,
+   "teto": 120,
+   "criterios": {
+    "teto": true,
+    "discogs": null,
+    "maisBarato": null
+   }
+  },
+  {
+   "id": "Locomotiva Discos:63e155",
+   "fonte": "Locomotiva Discos",
+   "titulo": "Compacto CANTOR DOM - VOCÊ TEM O DOM (7\")",
+   "preco": 77,
+   "url": "https://www.locomotivadiscos.com.br/pd-63e155-compacto-cantor-dom-voce-tem-o-dom-7.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/63E155/F5C951/330xN.jpg",
+   "busca": "Ottis Redding",
+   "precoTotal": 77,
+   "teto": 120,
+   "criterios": {
+    "teto": true,
+    "discogs": null,
+    "maisBarato": null
+   }
+  },
   {
    "id": "Baratos Afins:202161374",
    "fonte": "Baratos Afins",
@@ -119,6 +151,22 @@
    "teto": 120,
    "criterios": {
     "teto": true,
+    "discogs": null,
+    "maisBarato": null
+   }
+  },
+  {
+   "id": "Locomotiva Discos:6a9dd7",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP MARVA VON THEO - DREAM WITHIN A DREAM (VINIL BLACK) (NOVO)",
+   "preco": 130,
+   "url": "https://www.locomotivadiscos.com.br/pd-6a9dd7-lp-marva-von-theo-dream-within-a-dream-vinil-black-novo.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/6A9DD7/1078E29/330xN.jpg",
+   "busca": "Ottis Redding",
+   "precoTotal": 130,
+   "teto": 120,
+   "criterios": {
+    "teto": false,
     "discogs": null,
     "maisBarato": null
    }
@@ -199,11 +247,12 @@
    }
   },
   {
-   "id": "Baratos Afins:363303609",
-   "fonte": "Baratos Afins",
-   "titulo": "LOS EX TRIDENTES - LP",
+   "id": "Locomotiva Discos:96812b",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP VÁRIOS ARTISTAS - A DIVINA TRAGÉDIA - ALTERNATIVE POST-PUNK VOL. 3",
    "preco": 150,
-   "url": "https://www.baratosafins.com.br/los-ex-tridentes-lp",
+   "url": "https://www.locomotivadiscos.com.br/pd-96812b-lp-varios-artistas-a-divina-tragedia-alternative-post-punk-vol-3.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/96812B/183D68B/330xN.jpg",
    "busca": "punk",
    "precoTotal": 150,
    "teto": 120,
@@ -214,12 +263,11 @@
    }
   },
   {
-   "id": "Locomotiva Discos:96812b",
-   "fonte": "Locomotiva Discos",
-   "titulo": "LP VÁRIOS ARTISTAS - A DIVINA TRAGÉDIA - ALTERNATIVE POST-PUNK VOL. 3",
+   "id": "Baratos Afins:363303609",
+   "fonte": "Baratos Afins",
+   "titulo": "LOS EX TRIDENTES - LP",
    "preco": 150,
-   "url": "https://www.locomotivadiscos.com.br/pd-96812b-lp-varios-artistas-a-divina-tragedia-alternative-post-punk-vol-3.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/96812B/183D68B/330xN.jpg",
+   "url": "https://www.baratosafins.com.br/los-ex-tridentes-lp",
    "busca": "punk",
    "precoTotal": 150,
    "teto": 120,
@@ -546,7 +594,7 @@
    },
    "url": "https://www.discogs.com/sell/release/1324386",
    "imagem": "https://i.discogs.com/G4xOIesjUESvvKB1rRp9SsSxqPkFIzTTaxjI72iXjnY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMjQz/ODYtMTI2OTExNjM1/NC5qcGVn.jpeg",
-   "observacao": "Menor preço entre 10 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
+   "observacao": "Menor preço entre 9 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "the-rapture-pieces-of-the-people-we-love",
    "busca": "The Rapture – Pieces of the People We Love",
    "precoTotal": 290.54,
@@ -747,7 +795,7 @@
    },
    "url": "https://www.discogs.com/sell/release/7392977",
    "imagem": "https://i.discogs.com/59a1RRECUuB-8DYG6mDzsuBCh7Ud5rcF1Fpu0fqRA0I/rs:fit/g:sm/q:90/h:480/w:480/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczOTI5/NzctMTQ0MDUyNjY2/NC01MjAzLmpwZWc.jpeg",
-   "observacao": "Menor preço entre 53 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
+   "observacao": "Menor preço entre 52 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "foals-what-went-down",
    "busca": "Foals – What went down",
    "precoTotal": 412.6,
@@ -937,7 +985,7 @@
    },
    "url": "https://www.discogs.com/sell/release/27423360",
    "imagem": "https://i.discogs.com/5Cp2gZYkVIHbbHokK4HVnEho_Ltmoql6KqefGmvuX68/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NDIz/MzYwLTE2ODcxMzEy/NTQtOTc1Mi5qcGVn.jpeg",
-   "observacao": "Menor preço entre 40 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
+   "observacao": "Menor preço entre 39 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "lcd-soundsystem-sound-of-silver",
    "busca": "LCD Soundsystem – Sound of Silver",
    "precoTotal": 565.84,
