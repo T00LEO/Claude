@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-22T14:00:06.188Z",
+ "geradoEm": "2026-12-22T23:06:26.597Z",
  "teto": 200,
  "tetoVarredura": 120,
  "fatorDiscogs": 0.9,
@@ -9,21 +9,21 @@
    "artista": "LCD Soundsystem",
    "titulo": "Sound of Silver",
    "teto": 200,
-   "refDiscogs": 221.89682177419348
+   "refDiscogs": 221.8966242861979
   },
   {
    "chave": "the-rapture-pieces-of-the-people-we-love",
    "artista": "The Rapture",
    "titulo": "Pieces of the People We Love",
    "teto": 200,
-   "refDiscogs": 51.04219354838708
+   "refDiscogs": 51.04214812087526
   },
   {
    "chave": "rotten-mind-unflavored",
    "artista": "Rotten Mind",
    "titulo": "Unflavored",
    "teto": 200,
-   "refDiscogs": 136.72016129032258
+   "refDiscogs": 136.72003960948734
   },
   {
    "chave": "home-front-games-of-power",
@@ -37,33 +37,17 @@
    "artista": "Foals",
    "titulo": "What went down",
    "teto": 200,
-   "refDiscogs": 179.5591451612903
+   "refDiscogs": 179.55898535379333
   },
   {
    "chave": "schedule-1-crucible",
    "artista": "Schedule 1",
    "titulo": "Crucible",
    "teto": 200,
-   "refDiscogs": 109.37612903225806
+   "refDiscogs": 109.37603168758986
   }
  ],
  "ofertas": [
-  {
-   "id": "Locomotiva Discos:4896de",
-   "fonte": "Locomotiva Discos",
-   "titulo": "LP NANAI E SEU CONJUNTO - NOITE DE SAMBA NO NANAI (EX)",
-   "preco": 80,
-   "url": "https://www.locomotivadiscos.com.br/pd-4896de-lp-nanai-e-seu-conjunto-noite-de-samba-no-nanai-ex.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/4896DE/AEC647/330xN.jpg",
-   "busca": "Ottis Redding",
-   "precoTotal": 80,
-   "teto": 120,
-   "criterios": {
-    "teto": true,
-    "discogs": null,
-    "maisBarato": null
-   }
-  },
   {
    "id": "Baratos Afins:202161374",
    "fonte": "Baratos Afins",
@@ -398,22 +382,6 @@
    }
   },
   {
-   "id": "Locomotiva Discos:9897de",
-   "fonte": "Locomotiva Discos",
-   "titulo": "LP HOLY MARTYR - INVINCIBLE (USADO/NM)",
-   "preco": 200,
-   "url": "https://www.locomotivadiscos.com.br/pd-9897de-lp-holy-martyr-invincible-usado-nm.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/9897DE/18C6386/330xN.jpg",
-   "busca": "Ottis Redding",
-   "precoTotal": 200,
-   "teto": 120,
-   "criterios": {
-    "teto": false,
-    "discogs": null,
-    "maisBarato": null
-   }
-  },
-  {
    "id": "Locomotiva Discos:9870ed",
    "fonte": "Locomotiva Discos",
    "titulo": "LP PETER AND THE TEST TUBE BABIES - THE LOUD BLARING PUNK ROCK LP",
@@ -452,22 +420,6 @@
    "preco": 220,
    "url": "https://www.baratosafins.com.br/produto/atlantic-jazz-piano.html",
    "busca": "jazz",
-   "precoTotal": 220,
-   "teto": 120,
-   "criterios": {
-    "teto": false,
-    "discogs": null,
-    "maisBarato": null
-   }
-  },
-  {
-   "id": "Locomotiva Discos:94bad3",
-   "fonte": "Locomotiva Discos",
-   "titulo": "LP FUGAZI - FIRST DEMO (NOVO/LACRADO)",
-   "preco": 220,
-   "url": "https://www.locomotivadiscos.com.br/pd-94bad3-lp-fugazi-first-demo-novo-lacrado.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/94BAD3/17D7CDD/330xN.jpg",
-   "busca": "Ottis Redding",
    "precoTotal": 220,
    "teto": 120,
    "criterios": {
@@ -576,7 +528,7 @@
     "despacho": 15
    },
    "teto": 200,
-   "refDiscogs": 51.04219354838708,
+   "refDiscogs": 51.04214812087526,
    "criterios": {
     "teto": false,
     "discogs": true,
@@ -605,7 +557,7 @@
     "despacho": 15
    },
    "teto": 200,
-   "refDiscogs": 51.04219354838708,
+   "refDiscogs": 51.04214812087526,
    "criterios": {
     "teto": false,
     "discogs": true,
@@ -623,7 +575,7 @@
    "busca": "LCD Soundsystem – Sound of Silver",
    "precoTotal": 295,
    "teto": 200,
-   "refDiscogs": 221.89682177419348,
+   "refDiscogs": 221.8966242861979,
    "criterios": {
     "teto": false,
     "discogs": false,
@@ -682,7 +634,7 @@
     "despacho": 15
    },
    "teto": 200,
-   "refDiscogs": 136.72016129032258,
+   "refDiscogs": 136.72003960948734,
    "criterios": {
     "teto": false,
     "discogs": true,
@@ -753,6 +705,22 @@
    }
   },
   {
+   "id": "Locomotiva Discos:987efe",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP MADONNA - CONFESSIONS II (VERMELHO TRANSLÚCIDO) (NOVO/LACRADO)",
+   "preco": 350,
+   "url": "https://www.locomotivadiscos.com.br/pd-987efe-lp-madonna-confessions-ii-vermelho-translucido-novo-lacrado.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/987EFE/18BF942/330xN.jpg",
+   "busca": "Ottis Redding",
+   "precoTotal": 350,
+   "teto": 120,
+   "criterios": {
+    "teto": false,
+    "discogs": null,
+    "maisBarato": null
+   }
+  },
+  {
    "id": "Locomotiva Discos:9874aa",
    "fonte": "Locomotiva Discos",
    "titulo": "LP CAP'N JAZZ - BURRITOS, INSPIRATION POINT, FORK... (NOVO/LACRADO)",
@@ -806,7 +774,7 @@
     "despacho": 15
    },
    "teto": 200,
-   "refDiscogs": 179.5591451612903,
+   "refDiscogs": 179.55898535379333,
    "criterios": {
     "teto": false,
     "discogs": true,
@@ -835,7 +803,7 @@
     "despacho": 15
    },
    "teto": 200,
-   "refDiscogs": 136.72016129032258,
+   "refDiscogs": 136.72003960948734,
    "criterios": {
     "teto": false,
     "discogs": true,
@@ -880,7 +848,7 @@
     "despacho": 15
    },
    "teto": 200,
-   "refDiscogs": 109.37612903225806,
+   "refDiscogs": 109.37603168758986,
    "criterios": {
     "teto": false,
     "discogs": false,
@@ -909,7 +877,7 @@
     "despacho": 15
    },
    "teto": 200,
-   "refDiscogs": 136.72016129032258,
+   "refDiscogs": 136.72003960948734,
    "criterios": {
     "teto": false,
     "discogs": true,
@@ -938,7 +906,7 @@
     "despacho": 15
    },
    "teto": 200,
-   "refDiscogs": 109.37612903225806,
+   "refDiscogs": 109.37603168758986,
    "criterios": {
     "teto": false,
     "discogs": false,
@@ -956,7 +924,7 @@
    },
    "url": "https://www.discogs.com/sell/release/27423360",
    "imagem": "https://i.discogs.com/5Cp2gZYkVIHbbHokK4HVnEho_Ltmoql6KqefGmvuX68/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NDIz/MzYwLTE2ODcxMzEy/NTQtOTc1Mi5qcGVn.jpeg",
-   "observacao": "Menor preço entre 42 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
+   "observacao": "Menor preço entre 43 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "lcd-soundsystem-sound-of-silver",
    "busca": "LCD Soundsystem – Sound of Silver",
    "precoTotal": 565.28,
@@ -967,7 +935,7 @@
     "despacho": 15
    },
    "teto": 200,
-   "refDiscogs": 221.89682177419348,
+   "refDiscogs": 221.8966242861979,
    "criterios": {
     "teto": false,
     "discogs": true,
@@ -996,7 +964,7 @@
     "despacho": 15
    },
    "teto": 200,
-   "refDiscogs": 221.89682177419348,
+   "refDiscogs": 221.8966242861979,
    "criterios": {
     "teto": false,
     "discogs": true,
@@ -1025,7 +993,7 @@
     "despacho": 15
    },
    "teto": 200,
-   "refDiscogs": 221.89682177419348,
+   "refDiscogs": 221.8966242861979,
    "criterios": {
     "teto": false,
     "discogs": true,
@@ -1054,7 +1022,7 @@
     "despacho": 15
    },
    "teto": 200,
-   "refDiscogs": 179.5591451612903,
+   "refDiscogs": 179.55898535379333,
    "criterios": {
     "teto": false,
     "discogs": false,
@@ -1083,7 +1051,7 @@
     "despacho": 15
    },
    "teto": 200,
-   "refDiscogs": 109.37612903225806,
+   "refDiscogs": 109.37603168758986,
    "criterios": {
     "teto": false,
     "discogs": false,
@@ -1141,7 +1109,7 @@
     "despacho": 15
    },
    "teto": 200,
-   "refDiscogs": 179.5591451612903,
+   "refDiscogs": 179.55898535379333,
    "criterios": {
     "teto": false,
     "discogs": false,
@@ -1170,7 +1138,7 @@
     "despacho": 15
    },
    "teto": 200,
-   "refDiscogs": 51.04219354838708,
+   "refDiscogs": 51.04214812087526,
    "criterios": {
     "teto": false,
     "discogs": false,
