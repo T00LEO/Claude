@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-21T15:19:27.633Z",
+ "geradoEm": "2026-12-22T00:35:18.926Z",
  "teto": 200,
  "tetoVarredura": 120,
  "fatorDiscogs": 0.9,
@@ -9,21 +9,21 @@
    "artista": "LCD Soundsystem",
    "titulo": "Sound of Silver",
    "teto": 200,
-   "refDiscogs": 231.80030664893616
+   "refDiscogs": 219.53602190017452
   },
   {
    "chave": "the-rapture-pieces-of-the-people-we-love",
    "artista": "The Rapture",
    "titulo": "Pieces of the People We Love",
    "teto": 200,
-   "refDiscogs": 50.4991914893617
+   "refDiscogs": 50.49914654512127
   },
   {
    "chave": "rotten-mind-unflavored",
    "artista": "Rotten Mind",
    "titulo": "Unflavored",
    "teto": 200,
-   "refDiscogs": 135.2656914893617
+   "refDiscogs": 135.26557110300342
   },
   {
    "chave": "home-front-games-of-power",
@@ -37,14 +37,14 @@
    "artista": "Foals",
    "titulo": "What went down",
    "teto": 200,
-   "refDiscogs": 213.8180625
+   "refDiscogs": 213.81787220209375
   },
   {
    "chave": "schedule-1-crucible",
    "artista": "Schedule 1",
    "titulo": "Crucible",
    "teto": 200,
-   "refDiscogs": 108.21255319148935
+   "refDiscogs": 108.21245688240273
   }
  ],
  "ofertas": [
@@ -199,12 +199,11 @@
    }
   },
   {
-   "id": "Locomotiva Discos:96812b",
-   "fonte": "Locomotiva Discos",
-   "titulo": "LP VÁRIOS ARTISTAS - A DIVINA TRAGÉDIA - ALTERNATIVE POST-PUNK VOL. 3",
+   "id": "Baratos Afins:363303609",
+   "fonte": "Baratos Afins",
+   "titulo": "LOS EX TRIDENTES - LP",
    "preco": 150,
-   "url": "https://www.locomotivadiscos.com.br/pd-96812b-lp-varios-artistas-a-divina-tragedia-alternative-post-punk-vol-3.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/96812B/183D68B/330xN.jpg",
+   "url": "https://www.baratosafins.com.br/los-ex-tridentes-lp",
    "busca": "punk",
    "precoTotal": 150,
    "teto": 120,
@@ -215,11 +214,12 @@
    }
   },
   {
-   "id": "Baratos Afins:363303609",
-   "fonte": "Baratos Afins",
-   "titulo": "LOS EX TRIDENTES - LP",
+   "id": "Locomotiva Discos:96812b",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP VÁRIOS ARTISTAS - A DIVINA TRAGÉDIA - ALTERNATIVE POST-PUNK VOL. 3",
    "preco": 150,
-   "url": "https://www.baratosafins.com.br/los-ex-tridentes-lp",
+   "url": "https://www.locomotivadiscos.com.br/pd-96812b-lp-varios-artistas-a-divina-tragedia-alternative-post-punk-vol-3.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/96812B/183D68B/330xN.jpg",
    "busca": "punk",
    "precoTotal": 150,
    "teto": 120,
@@ -382,6 +382,21 @@
    }
   },
   {
+   "id": "Baratos Afins:202092391",
+   "fonte": "Baratos Afins",
+   "titulo": "ATLANTIC JAZZ PIANO- LP",
+   "preco": 220,
+   "url": "https://www.baratosafins.com.br/produto/atlantic-jazz-piano.html",
+   "busca": "jazz",
+   "precoTotal": 220,
+   "teto": 120,
+   "criterios": {
+    "teto": false,
+    "discogs": null,
+    "maisBarato": null
+   }
+  },
+  {
    "id": "Locomotiva Discos:9870ed",
    "fonte": "Locomotiva Discos",
    "titulo": "LP PETER AND THE TEST TUBE BABIES - THE LOUD BLARING PUNK ROCK LP",
@@ -405,21 +420,6 @@
    "url": "https://www.locomotivadiscos.com.br/pd-97d97e-lp-the-exploited-punks-not-dead-novo-lacrado.html",
    "imagem": "https://s3.amazonaws.com/img.iluria.com/product/97D97E/1894AAD/330xN.jpg",
    "busca": "punk",
-   "precoTotal": 220,
-   "teto": 120,
-   "criterios": {
-    "teto": false,
-    "discogs": null,
-    "maisBarato": null
-   }
-  },
-  {
-   "id": "Baratos Afins:202092391",
-   "fonte": "Baratos Afins",
-   "titulo": "ATLANTIC JAZZ PIANO- LP",
-   "preco": 220,
-   "url": "https://www.baratosafins.com.br/produto/atlantic-jazz-piano.html",
-   "busca": "jazz",
    "precoTotal": 220,
    "teto": 120,
    "criterios": {
@@ -476,14 +476,13 @@
    }
   },
   {
-   "id": "Locomotiva Discos:988ba8",
-   "fonte": "Locomotiva Discos",
-   "titulo": "LP DEF LEPPARD - ADRENALIZE (NOVO/LACRADO)",
-   "preco": 250,
-   "url": "https://www.locomotivadiscos.com.br/pd-988ba8-lp-def-leppard-adrenalize-novo-lacrado.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/988BA8/18C2F94/330xN.jpg",
-   "busca": "Ottis Redding",
-   "precoTotal": 250,
+   "id": "Baratos Afins:202254140",
+   "fonte": "Baratos Afins",
+   "titulo": "TULIO MOURÃO - JAZZ MINEIRO- LP",
+   "preco": 280,
+   "url": "https://www.baratosafins.com.br/produto/tulio-mourao-jazz-mineiro.html",
+   "busca": "jazz",
+   "precoTotal": 280,
    "teto": 120,
    "criterios": {
     "teto": false,
@@ -499,21 +498,6 @@
    "url": "https://www.locomotivadiscos.com.br/pd-972fd9-lp-daft-punk-discovery-2xlps-novo-lacrado.html",
    "imagem": "https://s3.amazonaws.com/img.iluria.com/product/972FD9/1869FE9/330xN.jpg",
    "busca": "punk",
-   "precoTotal": 280,
-   "teto": 120,
-   "criterios": {
-    "teto": false,
-    "discogs": null,
-    "maisBarato": null
-   }
-  },
-  {
-   "id": "Baratos Afins:202254140",
-   "fonte": "Baratos Afins",
-   "titulo": "TULIO MOURÃO - JAZZ MINEIRO- LP",
-   "preco": 280,
-   "url": "https://www.baratosafins.com.br/produto/tulio-mourao-jazz-mineiro.html",
-   "busca": "jazz",
    "precoTotal": 280,
    "teto": 120,
    "criterios": {
@@ -544,7 +528,7 @@
     "despacho": 15
    },
    "teto": 200,
-   "refDiscogs": 50.4991914893617,
+   "refDiscogs": 50.49914654512127,
    "criterios": {
     "teto": false,
     "discogs": true,
@@ -573,7 +557,7 @@
     "despacho": 15
    },
    "teto": 200,
-   "refDiscogs": 50.4991914893617,
+   "refDiscogs": 50.49914654512127,
    "criterios": {
     "teto": false,
     "discogs": true,
@@ -591,7 +575,7 @@
    "busca": "LCD Soundsystem – Sound of Silver",
    "precoTotal": 295,
    "teto": 200,
-   "refDiscogs": 231.80030664893616,
+   "refDiscogs": 219.53602190017452,
    "criterios": {
     "teto": false,
     "discogs": false,
@@ -650,7 +634,7 @@
     "despacho": 15
    },
    "teto": 200,
-   "refDiscogs": 135.2656914893617,
+   "refDiscogs": 135.26557110300342,
    "criterios": {
     "teto": false,
     "discogs": true,
@@ -774,7 +758,7 @@
     "despacho": 15
    },
    "teto": 200,
-   "refDiscogs": 213.8180625,
+   "refDiscogs": 213.81787220209375,
    "criterios": {
     "teto": false,
     "discogs": true,
@@ -792,7 +776,7 @@
    },
    "url": "https://www.discogs.com/sell/release/15492475",
    "imagem": "https://i.discogs.com/hN4taDZHlkTFowUvGOqQ40KMM7UwxymMyE8J6v0hTlk/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NDky/NDc1LTE1OTI0MzIx/MjAtNTY5NC5qcGVn.jpeg",
-   "observacao": "Menor preço entre 26 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
+   "observacao": "Menor preço entre 27 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "foals-what-went-down",
    "busca": "Foals – What went down",
    "precoTotal": 423.72,
@@ -803,7 +787,7 @@
     "despacho": 15
    },
    "teto": 200,
-   "refDiscogs": 213.8180625,
+   "refDiscogs": 213.81787220209375,
    "criterios": {
     "teto": false,
     "discogs": true,
@@ -832,7 +816,7 @@
     "despacho": 15
    },
    "teto": 200,
-   "refDiscogs": 135.2656914893617,
+   "refDiscogs": 135.26557110300342,
    "criterios": {
     "teto": false,
     "discogs": true,
@@ -859,9 +843,9 @@
    "id": "discogs:30474635",
    "fonte": "Discogs",
    "titulo": "Schedule 1 - Crucible (2024, Spain)",
-   "preco": 120.04,
+   "preco": 120.03,
    "precoOriginal": {
-    "valor": 120.04,
+    "valor": 120.03,
     "moeda": "BRL"
    },
    "url": "https://www.discogs.com/sell/release/30474635",
@@ -869,15 +853,15 @@
    "observacao": "Menor preço entre 3 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "schedule-1-crucible",
    "busca": "Schedule 1 – Crucible",
-   "precoTotal": 482.28,
+   "precoTotal": 482.26,
    "custos": {
     "frete": 113.6,
     "impostoImportacao": 140.18,
-    "icms": 93.46,
+    "icms": 93.45,
     "despacho": 15
    },
    "teto": 200,
-   "refDiscogs": 108.21255319148935,
+   "refDiscogs": 108.21245688240273,
    "criterios": {
     "teto": false,
     "discogs": false,
@@ -906,7 +890,7 @@
     "despacho": 15
    },
    "teto": 200,
-   "refDiscogs": 135.2656914893617,
+   "refDiscogs": 135.26557110300342,
    "criterios": {
     "teto": false,
     "discogs": true,
@@ -935,7 +919,7 @@
     "despacho": 15
    },
    "teto": 200,
-   "refDiscogs": 108.21255319148935,
+   "refDiscogs": 108.21245688240273,
    "criterios": {
     "teto": false,
     "discogs": false,
@@ -953,7 +937,7 @@
    },
    "url": "https://www.discogs.com/sell/release/27423360",
    "imagem": "https://i.discogs.com/5Cp2gZYkVIHbbHokK4HVnEho_Ltmoql6KqefGmvuX68/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NDIz/MzYwLTE2ODcxMzEy/NTQtOTc1Mi5qcGVn.jpeg",
-   "observacao": "Menor preço entre 40 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
+   "observacao": "Menor preço entre 42 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "lcd-soundsystem-sound-of-silver",
    "busca": "LCD Soundsystem – Sound of Silver",
    "precoTotal": 565.28,
@@ -964,7 +948,7 @@
     "despacho": 15
    },
    "teto": 200,
-   "refDiscogs": 231.80030664893616,
+   "refDiscogs": 219.53602190017452,
    "criterios": {
     "teto": false,
     "discogs": true,
@@ -993,7 +977,7 @@
     "despacho": 15
    },
    "teto": 200,
-   "refDiscogs": 231.80030664893616,
+   "refDiscogs": 219.53602190017452,
    "criterios": {
     "teto": false,
     "discogs": true,
@@ -1022,7 +1006,7 @@
     "despacho": 15
    },
    "teto": 200,
-   "refDiscogs": 108.21255319148935,
+   "refDiscogs": 108.21245688240273,
    "criterios": {
     "teto": false,
     "discogs": false,
@@ -1080,7 +1064,7 @@
     "despacho": 15
    },
    "teto": 200,
-   "refDiscogs": 213.8180625,
+   "refDiscogs": 213.81787220209375,
    "criterios": {
     "teto": false,
     "discogs": false,
@@ -1109,7 +1093,7 @@
     "despacho": 15
    },
    "teto": 200,
-   "refDiscogs": 50.4991914893617,
+   "refDiscogs": 50.49914654512127,
    "criterios": {
     "teto": false,
     "discogs": false,
