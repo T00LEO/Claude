@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-22T23:06:26.597Z",
+ "geradoEm": "2026-12-23T06:00:21.785Z",
  "teto": 200,
  "tetoVarredura": 120,
  "fatorDiscogs": 0.9,
@@ -48,6 +48,22 @@
   }
  ],
  "ofertas": [
+  {
+   "id": "Locomotiva Discos:8ff393",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP A TURMA DA PILANTRAGEM - O SOM DA PILANTRAGEM (USADO) (EX)",
+   "preco": 65,
+   "url": "https://www.locomotivadiscos.com.br/pd-8ff393-lp-a-turma-da-pilantragem-o-som-da-pilantragem-usado-ex.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/8FF393/16D3194/330xN.jpg",
+   "busca": "Ottis Redding",
+   "precoTotal": 65,
+   "teto": 120,
+   "criterios": {
+    "teto": true,
+    "discogs": null,
+    "maisBarato": null
+   }
+  },
   {
    "id": "Baratos Afins:202161374",
    "fonte": "Baratos Afins",
@@ -199,12 +215,11 @@
    }
   },
   {
-   "id": "Locomotiva Discos:96812b",
-   "fonte": "Locomotiva Discos",
-   "titulo": "LP VÁRIOS ARTISTAS - A DIVINA TRAGÉDIA - ALTERNATIVE POST-PUNK VOL. 3",
+   "id": "Baratos Afins:363303609",
+   "fonte": "Baratos Afins",
+   "titulo": "LOS EX TRIDENTES - LP",
    "preco": 150,
-   "url": "https://www.locomotivadiscos.com.br/pd-96812b-lp-varios-artistas-a-divina-tragedia-alternative-post-punk-vol-3.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/96812B/183D68B/330xN.jpg",
+   "url": "https://www.baratosafins.com.br/los-ex-tridentes-lp",
    "busca": "punk",
    "precoTotal": 150,
    "teto": 120,
@@ -215,11 +230,12 @@
    }
   },
   {
-   "id": "Baratos Afins:363303609",
-   "fonte": "Baratos Afins",
-   "titulo": "LOS EX TRIDENTES - LP",
+   "id": "Locomotiva Discos:96812b",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP VÁRIOS ARTISTAS - A DIVINA TRAGÉDIA - ALTERNATIVE POST-PUNK VOL. 3",
    "preco": 150,
-   "url": "https://www.baratosafins.com.br/los-ex-tridentes-lp",
+   "url": "https://www.locomotivadiscos.com.br/pd-96812b-lp-varios-artistas-a-divina-tragedia-alternative-post-punk-vol-3.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/96812B/183D68B/330xN.jpg",
    "busca": "punk",
    "precoTotal": 150,
    "teto": 120,
@@ -583,6 +599,22 @@
    }
   },
   {
+   "id": "Locomotiva Discos:981016",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP COCTEAU TWINS - HEAVEN OR LAS VEGAS (NOVO/LACRADO/IMP) 180g",
+   "preco": 295,
+   "url": "https://www.locomotivadiscos.com.br/pd-981016-lp-cocteau-twins-heaven-or-las-vegas-novo-lacrado-imp-180g.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/981016/18A25EF/330xN.jpg",
+   "busca": "Ottis Redding",
+   "precoTotal": 295,
+   "teto": 120,
+   "criterios": {
+    "teto": false,
+    "discogs": null,
+    "maisBarato": null
+   }
+  },
+  {
    "id": "Baratos Afins:375651404",
    "fonte": "Baratos Afins",
    "titulo": "RED HOT CHILI PEPPERS - MOTHER'S MILK - LP",
@@ -705,22 +737,6 @@
    }
   },
   {
-   "id": "Locomotiva Discos:987efe",
-   "fonte": "Locomotiva Discos",
-   "titulo": "LP MADONNA - CONFESSIONS II (VERMELHO TRANSLÚCIDO) (NOVO/LACRADO)",
-   "preco": 350,
-   "url": "https://www.locomotivadiscos.com.br/pd-987efe-lp-madonna-confessions-ii-vermelho-translucido-novo-lacrado.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/987EFE/18BF942/330xN.jpg",
-   "busca": "Ottis Redding",
-   "precoTotal": 350,
-   "teto": 120,
-   "criterios": {
-    "teto": false,
-    "discogs": null,
-    "maisBarato": null
-   }
-  },
-  {
    "id": "Locomotiva Discos:9874aa",
    "fonte": "Locomotiva Discos",
    "titulo": "LP CAP'N JAZZ - BURRITOS, INSPIRATION POINT, FORK... (NOVO/LACRADO)",
@@ -744,6 +760,22 @@
    "url": "https://www.locomotivadiscos.com.br/pd-986c21-lp-bembeya-jazz-bembeya-jazz-novo-lacrado.html",
    "imagem": "https://s3.amazonaws.com/img.iluria.com/product/986C21/18BA566/330xN.jpg",
    "busca": "jazz",
+   "precoTotal": 390,
+   "teto": 120,
+   "criterios": {
+    "teto": false,
+    "discogs": null,
+    "maisBarato": null
+   }
+  },
+  {
+   "id": "Locomotiva Discos:8d0650",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP GUIDED BY VOICES - ISOLATION DRILLS (NOVO/LACR/DUPLO) IMP",
+   "preco": 390,
+   "url": "https://www.locomotivadiscos.com.br/pd-8d0650-lp-guided-by-voices-isolation-drills-novo-lacr-duplo-imp.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/8D0650/163C8BA/330xN.jpg",
+   "busca": "Ottis Redding",
    "precoTotal": 390,
    "teto": 120,
    "criterios": {
@@ -924,7 +956,7 @@
    },
    "url": "https://www.discogs.com/sell/release/27423360",
    "imagem": "https://i.discogs.com/5Cp2gZYkVIHbbHokK4HVnEho_Ltmoql6KqefGmvuX68/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NDIz/MzYwLTE2ODcxMzEy/NTQtOTc1Mi5qcGVn.jpeg",
-   "observacao": "Menor preço entre 43 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
+   "observacao": "Menor preço entre 44 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "lcd-soundsystem-sound-of-silver",
    "busca": "LCD Soundsystem – Sound of Silver",
    "precoTotal": 565.28,
@@ -961,35 +993,6 @@
     "frete": 113.6,
     "impostoImportacao": 166.75,
     "icms": 111.17,
-    "despacho": 15
-   },
-   "teto": 200,
-   "refDiscogs": 221.8966242861979,
-   "criterios": {
-    "teto": false,
-    "discogs": true,
-    "maisBarato": false
-   }
-  },
-  {
-   "id": "discogs:9691744",
-   "fonte": "Discogs",
-   "titulo": "LCD Soundsystem - Sound Of Silver (2016, Europe)",
-   "preco": 170.04,
-   "precoOriginal": {
-    "valor": 170.04,
-    "moeda": "BRL"
-   },
-   "url": "https://www.discogs.com/sell/release/9691744",
-   "imagem": "https://i.discogs.com/UhDD5b6JzdNIWBxvpEe_0pIpIw_ZWejlmcMJsJAXf1M/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk2OTE3/NDQtMTU4MDA0Mzk5/Ni04MjY0LmpwZWc.jpeg",
-   "observacao": "Menor preço entre 58 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
-   "desejo": "lcd-soundsystem-sound-of-silver",
-   "busca": "LCD Soundsystem – Sound of Silver",
-   "precoTotal": 582.28,
-   "custos": {
-    "frete": 113.6,
-    "impostoImportacao": 170.18,
-    "icms": 113.46,
     "despacho": 15
    },
    "teto": 200,
