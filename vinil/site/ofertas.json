@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-24T13:52:47.238Z",
+ "geradoEm": "2026-12-24T22:55:02.740Z",
  "teto": 200,
  "tetoVarredura": 120,
  "fatorDiscogs": 0.9,
@@ -230,22 +230,6 @@
    }
   },
   {
-   "id": "Locomotiva Discos:8e65a5",
-   "fonte": "Locomotiva Discos",
-   "titulo": "LP BARCLAY JAMES HARVEST - OCTOBERON (USADO) (EX)",
-   "preco": 150,
-   "url": "https://www.locomotivadiscos.com.br/pd-8e65a5-lp-barclay-james-harvest-octoberon-usado-ex.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/8E65A5/16848F6/330xN.jpg",
-   "busca": "Ottis Redding",
-   "precoTotal": 150,
-   "teto": 120,
-   "criterios": {
-    "teto": false,
-    "discogs": null,
-    "maisBarato": null
-   }
-  },
-  {
    "id": "Baratos Afins:202092355",
    "fonte": "Baratos Afins",
    "titulo": "ATLANTIC JAZZ MAINSTREAM- LP",
@@ -398,22 +382,6 @@
    }
   },
   {
-   "id": "Locomotiva Discos:976886",
-   "fonte": "Locomotiva Discos",
-   "titulo": "LP NARA LEÃO - NARA (NOVO/LACRADO)",
-   "preco": 195,
-   "url": "https://www.locomotivadiscos.com.br/pd-976886-lp-nara-leao-nara-novo-lacrado.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/976886/1877C9A/330xN.jpg",
-   "busca": "Ottis Redding",
-   "precoTotal": 195,
-   "teto": 120,
-   "criterios": {
-    "teto": false,
-    "discogs": null,
-    "maisBarato": null
-   }
-  },
-  {
    "id": "Locomotiva Discos:9870ed",
    "fonte": "Locomotiva Discos",
    "titulo": "LP PETER AND THE TEST TUBE BABIES - THE LOUD BLARING PUNK ROCK LP",
@@ -500,6 +468,38 @@
    "url": "https://www.baratosafins.com.br/produto/50-years-of-jazz-guitar.html",
    "busca": "jazz",
    "precoTotal": 250,
+   "teto": 120,
+   "criterios": {
+    "teto": false,
+    "discogs": null,
+    "maisBarato": null
+   }
+  },
+  {
+   "id": "Locomotiva Discos:985770",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP POND - BEARD, WIVES, DENIM (2xLPs) (USADO/NM) IMPORTADO",
+   "preco": 250,
+   "url": "https://www.locomotivadiscos.com.br/pd-985770-lp-pond-beard-wives-denim-2xlps-usado-nm-importado.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/985770/18B4FB1/330xN.jpg",
+   "busca": "Ottis Redding",
+   "precoTotal": 250,
+   "teto": 120,
+   "criterios": {
+    "teto": false,
+    "discogs": null,
+    "maisBarato": null
+   }
+  },
+  {
+   "id": "Locomotiva Discos:96d239",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP GLLBERTO GIL- GILBERTO GIL (1a PRENSAGEM/USADO)",
+   "preco": 260,
+   "url": "https://www.locomotivadiscos.com.br/pd-96d239-lp-gllberto-gil-gilberto-gil-1a-prensagem-usado.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/96D239/185271D/330xN.jpg",
+   "busca": "Ottis Redding",
+   "precoTotal": 260,
    "teto": 120,
    "criterios": {
     "teto": false,
@@ -808,7 +808,7 @@
    },
    "url": "https://www.discogs.com/sell/release/15492475",
    "imagem": "https://i.discogs.com/hN4taDZHlkTFowUvGOqQ40KMM7UwxymMyE8J6v0hTlk/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NDky/NDc1LTE1OTI0MzIx/MjAtNTY5NC5qcGVn.jpeg",
-   "observacao": "Menor preço entre 30 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
+   "observacao": "Menor preço entre 31 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "foals-what-went-down",
    "busca": "Foals – What went down",
    "precoTotal": 422.52,
@@ -998,7 +998,7 @@
    },
    "url": "https://www.discogs.com/sell/release/27423360",
    "imagem": "https://i.discogs.com/5Cp2gZYkVIHbbHokK4HVnEho_Ltmoql6KqefGmvuX68/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NDIz/MzYwLTE2ODcxMzEy/NTQtOTc1Mi5qcGVn.jpeg",
-   "observacao": "Menor preço entre 49 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
+   "observacao": "Menor preço entre 50 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "lcd-soundsystem-sound-of-silver",
    "busca": "LCD Soundsystem – Sound of Silver",
    "precoTotal": 564.08,
