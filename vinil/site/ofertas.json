@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-23T22:56:45.912Z",
+ "geradoEm": "2026-12-24T06:03:43.664Z",
  "teto": 200,
  "tetoVarredura": 120,
  "fatorDiscogs": 0.9,
@@ -119,22 +119,6 @@
    "teto": 120,
    "criterios": {
     "teto": true,
-    "discogs": null,
-    "maisBarato": null
-   }
-  },
-  {
-   "id": "Locomotiva Discos:6f75ba",
-   "fonte": "Locomotiva Discos",
-   "titulo": "LP NULL AND VOID ‎– HAPPINESS AND CONTEMPT/MONTAGE MORTE (2014) (NM)",
-   "preco": 125,
-   "url": "https://www.locomotivadiscos.com.br/pd-6f75ba-lp-null-and-void-happiness-and-contempt-montage-morte-2014-nm.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/6F75BA/114595B/330xN.jpg",
-   "busca": "Ottis Redding",
-   "precoTotal": 125,
-   "teto": 120,
-   "criterios": {
-    "teto": false,
     "discogs": null,
     "maisBarato": null
    }
@@ -398,14 +382,14 @@
    }
   },
   {
-   "id": "Locomotiva Discos:96d40c",
+   "id": "Locomotiva Discos:92ddcc",
    "fonte": "Locomotiva Discos",
-   "titulo": "LP CHICO CÉSAR e ZECA BALEIRO - AO ARREPIO DA LEI (NOVO/LACRADO)",
-   "preco": 210,
-   "url": "https://www.locomotivadiscos.com.br/pd-96d40c-lp-chico-cesar-e-zeca-baleiro-ao-arrepio-da-lei-novo-lacrado.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/96D40C/1852F8E/330xN.jpg",
+   "titulo": "LP GROSS - TEMPO LOUCO (NOVO/LACRADO)",
+   "preco": 195,
+   "url": "https://www.locomotivadiscos.com.br/pd-92ddcc-lp-gross-tempo-louco-novo-lacrado.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/92DDCC/1772F38/330xN.jpg",
    "busca": "Ottis Redding",
-   "precoTotal": 210,
+   "precoTotal": 195,
    "teto": 120,
    "criterios": {
     "teto": false,
@@ -461,22 +445,6 @@
    }
   },
   {
-   "id": "Locomotiva Discos:986be2",
-   "fonte": "Locomotiva Discos",
-   "titulo": "LP JARDS MACALÉ - JARDS MACALÉ (NOVO/LACRADO)",
-   "preco": 220,
-   "url": "https://www.locomotivadiscos.com.br/pd-986be2-lp-jards-macale-jards-macale-novo-lacrado.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/986BE2/18BA45C/330xN.jpg",
-   "busca": "Ottis Redding",
-   "precoTotal": 220,
-   "teto": 120,
-   "criterios": {
-    "teto": false,
-    "discogs": null,
-    "maisBarato": null
-   }
-  },
-  {
    "id": "Locomotiva Discos:94dd92",
    "fonte": "Locomotiva Discos",
    "titulo": "LP NOFX - PUNK IN DRUBLIC (NOVO/LACRADO)",
@@ -516,6 +484,22 @@
    "url": "https://www.baratosafins.com.br/produto/50-years-of-jazz-guitar.html",
    "busca": "jazz",
    "precoTotal": 250,
+   "teto": 120,
+   "criterios": {
+    "teto": false,
+    "discogs": null,
+    "maisBarato": null
+   }
+  },
+  {
+   "id": "Locomotiva Discos:9890bd",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP SEPULTURA - THE CLOUD OF UNKOWING EP (NOVO/LACRADO)",
+   "preco": 260,
+   "url": "https://www.locomotivadiscos.com.br/pd-9890bd-lp-sepultura-the-cloud-of-unkowing-ep-novo-lacrado.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/9890BD/18C4426/330xN.jpg",
+   "busca": "Ottis Redding",
+   "precoTotal": 260,
    "teto": 120,
    "criterios": {
     "teto": false,
