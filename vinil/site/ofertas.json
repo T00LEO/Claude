@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-25T13:46:40.342Z",
+ "geradoEm": "2026-12-25T22:54:59.758Z",
  "teto": 200,
  "tetoVarredura": 120,
  "fatorDiscogs": 0.9,
@@ -221,22 +221,6 @@
    "preco": 150,
    "url": "https://www.baratosafins.com.br/los-ex-tridentes-lp",
    "busca": "punk",
-   "precoTotal": 150,
-   "teto": 120,
-   "criterios": {
-    "teto": false,
-    "discogs": null,
-    "maisBarato": null
-   }
-  },
-  {
-   "id": "Locomotiva Discos:93d5a5",
-   "fonte": "Locomotiva Discos",
-   "titulo": "LP VALTER E CAMBOJAM - O BEM, O MAL (AMARELO ESFUMAÇADO) (NOVO)",
-   "preco": 150,
-   "url": "https://www.locomotivadiscos.com.br/pd-93d5a5-lp-valter-e-cambojam-o-bem-o-mal-amarelo-esfumacado-novo.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/93D5A5/17A7AA0/330xN.jpg",
-   "busca": "Ottis Redding",
    "precoTotal": 150,
    "teto": 120,
    "criterios": {
@@ -468,6 +452,22 @@
    "url": "https://www.locomotivadiscos.com.br/pd-983776-lp-rupa-disco-jazz-novo-lacrado-imp.html",
    "imagem": "https://s3.amazonaws.com/img.iluria.com/product/983776/18ACB54/330xN.jpg",
    "busca": "jazz",
+   "precoTotal": 240,
+   "teto": 120,
+   "criterios": {
+    "teto": false,
+    "discogs": null,
+    "maisBarato": null
+   }
+  },
+  {
+   "id": "Locomotiva Discos:988c4e",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP BASEMENT - WIRED (180 gram) (NOVO/LACRADO)",
+   "preco": 240,
+   "url": "https://www.locomotivadiscos.com.br/pd-988c4e-lp-basement-wired-180-gram-novo-lacrado.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/988C4E/18C31E1/330xN.jpg",
+   "busca": "Ottis Redding",
    "precoTotal": 240,
    "teto": 120,
    "criterios": {
@@ -792,7 +792,7 @@
    },
    "url": "https://www.discogs.com/sell/release/15492475",
    "imagem": "https://i.discogs.com/hN4taDZHlkTFowUvGOqQ40KMM7UwxymMyE8J6v0hTlk/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NDky/NDc1LTE1OTI0MzIx/MjAtNTY5NC5qcGVn.jpeg",
-   "observacao": "Menor preço entre 32 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
+   "observacao": "Menor preço entre 33 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "foals-what-went-down",
    "busca": "Foals – What went down",
    "precoTotal": 423.14,
