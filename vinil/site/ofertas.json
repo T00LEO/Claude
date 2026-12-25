@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-24T22:55:02.740Z",
+ "geradoEm": "2026-12-25T05:59:34.307Z",
  "teto": 200,
  "tetoVarredura": 120,
  "fatorDiscogs": 0.9,
@@ -9,7 +9,7 @@
    "artista": "LCD Soundsystem",
    "titulo": "Sound of Silver",
    "teto": 200,
-   "refDiscogs": 219.536217287234
+   "refDiscogs": 190.18124999999998
   },
   {
    "chave": "the-rapture-pieces-of-the-people-we-love",
@@ -30,7 +30,7 @@
    "artista": "Home Front",
    "titulo": "Games of Power",
    "teto": 200,
-   "refDiscogs": 211.91625
+   "refDiscogs": 135.54163350000002
   },
   {
    "chave": "foals-what-went-down",
@@ -445,6 +445,22 @@
    }
   },
   {
+   "id": "Locomotiva Discos:96eca9",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP CRUMB - JINX (NOVO/LACRADO/IMP)",
+   "preco": 230,
+   "url": "https://www.locomotivadiscos.com.br/pd-96eca9-lp-crumb-jinx-novo-lacrado-imp.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/96ECA9/1858F1D/330xN.jpg",
+   "busca": "Ottis Redding",
+   "precoTotal": 230,
+   "teto": 120,
+   "criterios": {
+    "teto": false,
+    "discogs": null,
+    "maisBarato": null
+   }
+  },
+  {
    "id": "Locomotiva Discos:983776",
    "fonte": "Locomotiva Discos",
    "titulo": "LP RUPA - DISCO JAZZ (NOVO/LACRADO/IMP)",
@@ -468,38 +484,6 @@
    "url": "https://www.baratosafins.com.br/produto/50-years-of-jazz-guitar.html",
    "busca": "jazz",
    "precoTotal": 250,
-   "teto": 120,
-   "criterios": {
-    "teto": false,
-    "discogs": null,
-    "maisBarato": null
-   }
-  },
-  {
-   "id": "Locomotiva Discos:985770",
-   "fonte": "Locomotiva Discos",
-   "titulo": "LP POND - BEARD, WIVES, DENIM (2xLPs) (USADO/NM) IMPORTADO",
-   "preco": 250,
-   "url": "https://www.locomotivadiscos.com.br/pd-985770-lp-pond-beard-wives-denim-2xlps-usado-nm-importado.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/985770/18B4FB1/330xN.jpg",
-   "busca": "Ottis Redding",
-   "precoTotal": 250,
-   "teto": 120,
-   "criterios": {
-    "teto": false,
-    "discogs": null,
-    "maisBarato": null
-   }
-  },
-  {
-   "id": "Locomotiva Discos:96d239",
-   "fonte": "Locomotiva Discos",
-   "titulo": "LP GLLBERTO GIL- GILBERTO GIL (1a PRENSAGEM/USADO)",
-   "preco": 260,
-   "url": "https://www.locomotivadiscos.com.br/pd-96d239-lp-gllberto-gil-gilberto-gil-1a-prensagem-usado.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/96D239/185271D/330xN.jpg",
-   "busca": "Ottis Redding",
-   "precoTotal": 260,
    "teto": 120,
    "criterios": {
     "teto": false,
@@ -607,11 +591,27 @@
    "busca": "LCD Soundsystem – Sound of Silver",
    "precoTotal": 295,
    "teto": 200,
-   "refDiscogs": 219.536217287234,
+   "refDiscogs": 190.18124999999998,
    "criterios": {
     "teto": false,
     "discogs": false,
     "maisBarato": true
+   }
+  },
+  {
+   "id": "Locomotiva Discos:9874a4",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP TERNO REI - NENHUMA ESTRELA (VINIL AZUL) (NOVO/LACRADO)",
+   "preco": 300,
+   "url": "https://www.locomotivadiscos.com.br/pd-9874a4-lp-terno-rei-nenhuma-estrela-vinil-azul-novo-lacrado.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/9874A4/18BCB96/330xN.jpg",
+   "busca": "Ottis Redding",
+   "precoTotal": 300,
+   "teto": 120,
+   "criterios": {
+    "teto": false,
+    "discogs": null,
+    "maisBarato": null
    }
   },
   {
@@ -951,11 +951,40 @@
     "despacho": 15
    },
    "teto": 200,
-   "refDiscogs": 211.91625,
+   "refDiscogs": 135.54163350000002,
+   "criterios": {
+    "teto": false,
+    "discogs": false,
+    "maisBarato": null
+   }
+  },
+  {
+   "id": "discogs:12060565",
+   "fonte": "Discogs",
+   "titulo": "LCD Soundsystem - Sound Of Silver (2016, US)",
+   "preco": 137.81,
+   "precoOriginal": {
+    "valor": 137.81,
+    "moeda": "BRL"
+   },
+   "url": "https://www.discogs.com/sell/release/12060565",
+   "imagem": "https://i.discogs.com/doMuynSyHaY6kTKzH34MxCF0IRGNad6njmo9VAebuQY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMDYw/NTY1LTE3Njk4NjM1/MzgtODIyMy5qcGVn.jpeg",
+   "observacao": "Menor preço entre 12 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
+   "desejo": "lcd-soundsystem-sound-of-silver",
+   "busca": "LCD Soundsystem – Sound of Silver",
+   "precoTotal": 516.62,
+   "custos": {
+    "frete": 113,
+    "impostoImportacao": 150.49,
+    "icms": 100.32,
+    "despacho": 15
+   },
+   "teto": 200,
+   "refDiscogs": 190.18124999999998,
    "criterios": {
     "teto": false,
     "discogs": true,
-    "maisBarato": null
+    "maisBarato": false
    }
   },
   {
@@ -988,35 +1017,6 @@
    }
   },
   {
-   "id": "discogs:27423360",
-   "fonte": "Discogs",
-   "titulo": "LCD Soundsystem - Sound Of Silver (2023, US)",
-   "preco": 161.54,
-   "precoOriginal": {
-    "valor": 161.54,
-    "moeda": "BRL"
-   },
-   "url": "https://www.discogs.com/sell/release/27423360",
-   "imagem": "https://i.discogs.com/5Cp2gZYkVIHbbHokK4HVnEho_Ltmoql6KqefGmvuX68/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NDIz/MzYwLTE2ODcxMzEy/NTQtOTc1Mi5qcGVn.jpeg",
-   "observacao": "Menor preço entre 50 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
-   "desejo": "lcd-soundsystem-sound-of-silver",
-   "busca": "LCD Soundsystem – Sound of Silver",
-   "precoTotal": 564.08,
-   "custos": {
-    "frete": 113,
-    "impostoImportacao": 164.72,
-    "icms": 109.82,
-    "despacho": 15
-   },
-   "teto": 200,
-   "refDiscogs": 219.536217287234,
-   "criterios": {
-    "teto": false,
-    "discogs": true,
-    "maisBarato": false
-   }
-  },
-  {
    "id": "discogs:1312950",
    "fonte": "Discogs",
    "titulo": "LCD Soundsystem - Sound Of Silver (2007, US)",
@@ -1038,7 +1038,7 @@
     "despacho": 15
    },
    "teto": 200,
-   "refDiscogs": 219.536217287234,
+   "refDiscogs": 190.18124999999998,
    "criterios": {
     "teto": false,
     "discogs": true,
@@ -1096,7 +1096,7 @@
     "despacho": 15
    },
    "teto": 200,
-   "refDiscogs": 211.91625,
+   "refDiscogs": 135.54163350000002,
    "criterios": {
     "teto": false,
     "discogs": false,
