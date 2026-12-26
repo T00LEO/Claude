@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-25T22:54:59.758Z",
+ "geradoEm": "2026-12-26T05:53:02.805Z",
  "teto": 200,
  "tetoVarredura": 120,
  "fatorDiscogs": 0.9,
@@ -9,7 +9,7 @@
    "artista": "LCD Soundsystem",
    "titulo": "Sound of Silver",
    "teto": 200,
-   "refDiscogs": 221.11411693548382
+   "refDiscogs": 189.51041666666666
   },
   {
    "chave": "the-rapture-pieces-of-the-people-we-love",
@@ -461,22 +461,6 @@
    }
   },
   {
-   "id": "Locomotiva Discos:988c4e",
-   "fonte": "Locomotiva Discos",
-   "titulo": "LP BASEMENT - WIRED (180 gram) (NOVO/LACRADO)",
-   "preco": 240,
-   "url": "https://www.locomotivadiscos.com.br/pd-988c4e-lp-basement-wired-180-gram-novo-lacrado.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/988C4E/18C31E1/330xN.jpg",
-   "busca": "Ottis Redding",
-   "precoTotal": 240,
-   "teto": 120,
-   "criterios": {
-    "teto": false,
-    "discogs": null,
-    "maisBarato": null
-   }
-  },
-  {
    "id": "Baratos Afins:199915400",
    "fonte": "Baratos Afins",
    "titulo": "50 YEARS OF JAZZ GUITAR - LP",
@@ -591,7 +575,7 @@
    "busca": "LCD Soundsystem – Sound of Silver",
    "precoTotal": 295,
    "teto": 200,
-   "refDiscogs": 221.11411693548382,
+   "refDiscogs": 189.51041666666666,
    "criterios": {
     "teto": false,
     "discogs": false,
@@ -943,6 +927,35 @@
    }
   },
   {
+   "id": "discogs:12060565",
+   "fonte": "Discogs",
+   "titulo": "LCD Soundsystem - Sound Of Silver (2016, US)",
+   "preco": 138.29,
+   "precoOriginal": {
+    "valor": 138.29,
+    "moeda": "BRL"
+   },
+   "url": "https://www.discogs.com/sell/release/12060565",
+   "imagem": "https://i.discogs.com/doMuynSyHaY6kTKzH34MxCF0IRGNad6njmo9VAebuQY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMDYw/NTY1LTE3Njk4NjM1/MzgtODIyMy5qcGVn.jpeg",
+   "observacao": "Menor preço entre 13 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
+   "desejo": "lcd-soundsystem-sound-of-silver",
+   "busca": "LCD Soundsystem – Sound of Silver",
+   "precoTotal": 517.58,
+   "custos": {
+    "frete": 113,
+    "impostoImportacao": 150.77,
+    "icms": 100.52,
+    "despacho": 15
+   },
+   "teto": 200,
+   "refDiscogs": 189.51041666666666,
+   "criterios": {
+    "teto": false,
+    "discogs": true,
+    "maisBarato": false
+   }
+  },
+  {
    "id": "discogs:30813726",
    "fonte": "Discogs",
    "titulo": "Schedule 1 - Crucible (2024, US)",
@@ -972,35 +985,6 @@
    }
   },
   {
-   "id": "discogs:27423360",
-   "fonte": "Discogs",
-   "titulo": "LCD Soundsystem - Sound Of Silver (2023, US)",
-   "preco": 160.97,
-   "precoOriginal": {
-    "valor": 160.97,
-    "moeda": "BRL"
-   },
-   "url": "https://www.discogs.com/sell/release/27423360",
-   "imagem": "https://i.discogs.com/5Cp2gZYkVIHbbHokK4HVnEho_Ltmoql6KqefGmvuX68/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NDIz/MzYwLTE2ODcxMzEy/NTQtOTc1Mi5qcGVn.jpeg",
-   "observacao": "Menor preço entre 51 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
-   "desejo": "lcd-soundsystem-sound-of-silver",
-   "busca": "LCD Soundsystem – Sound of Silver",
-   "precoTotal": 562.94,
-   "custos": {
-    "frete": 113,
-    "impostoImportacao": 164.38,
-    "icms": 109.59,
-    "despacho": 15
-   },
-   "teto": 200,
-   "refDiscogs": 221.11411693548382,
-   "criterios": {
-    "teto": false,
-    "discogs": true,
-    "maisBarato": false
-   }
-  },
-  {
    "id": "discogs:1312950",
    "fonte": "Discogs",
    "titulo": "LCD Soundsystem - Sound Of Silver (2007, US)",
@@ -1022,7 +1006,7 @@
     "despacho": 15
    },
    "teto": 200,
-   "refDiscogs": 221.11411693548382,
+   "refDiscogs": 189.51041666666666,
    "criterios": {
     "teto": false,
     "discogs": true,
