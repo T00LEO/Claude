@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-26T13:02:13.380Z",
+ "geradoEm": "2026-12-26T21:49:52.823Z",
  "teto": 200,
  "tetoVarredura": 120,
  "fatorDiscogs": 0.9,
@@ -49,14 +49,14 @@
  ],
  "ofertas": [
   {
-   "id": "Locomotiva Discos:70b8e0",
+   "id": "Locomotiva Discos:5cff5e",
    "fonte": "Locomotiva Discos",
-   "titulo": "LP TATÁ GUARNIERI - ALBATROZ (1983) NOVO",
-   "preco": 60,
-   "url": "https://www.locomotivadiscos.com.br/pd-70b8e0-lp-tata-guarnieri-albatroz-1983-novo.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/70B8E0/1178DFA/330xN.jpg",
+   "titulo": "Compacto PAUL ANKA - I DON'T LIKE TO SLEEP ALONE (USADO, 7\")",
+   "preco": 20,
+   "url": "https://www.locomotivadiscos.com.br/pd-5cff5e-compacto-paul-anka-i-don-t-like-to-sleep-alone-usado-7.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/5CFF5E/E3A1FD/330xN.jpg",
    "busca": "Ottis Redding",
-   "precoTotal": 60,
+   "precoTotal": 20,
    "teto": 120,
    "criterios": {
     "teto": true,
@@ -358,22 +358,6 @@
    "preco": 180,
    "url": "https://www.baratosafins.com.br/produto/atlantic-jazz-the-avant-garde.html",
    "busca": "jazz",
-   "precoTotal": 180,
-   "teto": 120,
-   "criterios": {
-    "teto": false,
-    "discogs": null,
-    "maisBarato": null
-   }
-  },
-  {
-   "id": "Locomotiva Discos:8ec752",
-   "fonte": "Locomotiva Discos",
-   "titulo": "LP THE NEW YORK ROCK ENSEMBLE - ROLL OVER (IMPORT/USADO)",
-   "preco": 180,
-   "url": "https://www.locomotivadiscos.com.br/pd-8ec752-lp-the-new-york-rock-ensemble-roll-over-import-usado.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/8EC752/1697AA5/330xN.jpg",
-   "busca": "Ottis Redding",
    "precoTotal": 180,
    "teto": 120,
    "criterios": {
@@ -737,6 +721,22 @@
    }
   },
   {
+   "id": "Locomotiva Discos:96d426",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP MATEUS ALELUIA - FOGUEIRA (NOVO/LACRADO/DUPLO)",
+   "preco": 350,
+   "url": "https://www.locomotivadiscos.com.br/pd-96d426-lp-mateus-aleluia-fogueira-novo-lacrado-duplo.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/96D426/1852FE6/330xN.jpg",
+   "busca": "Ottis Redding",
+   "precoTotal": 350,
+   "teto": 120,
+   "criterios": {
+    "teto": false,
+    "discogs": null,
+    "maisBarato": null
+   }
+  },
+  {
    "id": "Locomotiva Discos:9874aa",
    "fonte": "Locomotiva Discos",
    "titulo": "LP CAP'N JAZZ - BURRITOS, INSPIRATION POINT, FORK... (NOVO/LACRADO)",
@@ -808,7 +808,7 @@
    },
    "url": "https://www.discogs.com/sell/release/15492475",
    "imagem": "https://i.discogs.com/hN4taDZHlkTFowUvGOqQ40KMM7UwxymMyE8J6v0hTlk/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NDky/NDc1LTE1OTI0MzIx/MjAtNTY5NC5qcGVn.jpeg",
-   "observacao": "Menor preço entre 34 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
+   "observacao": "Menor preço entre 35 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "foals-what-went-down",
    "busca": "Foals – What went down",
    "precoTotal": 423.14,
@@ -969,7 +969,7 @@
    },
    "url": "https://www.discogs.com/sell/release/12060565",
    "imagem": "https://i.discogs.com/doMuynSyHaY6kTKzH34MxCF0IRGNad6njmo9VAebuQY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMDYw/NTY1LTE3Njk4NjM1/MzgtODIyMy5qcGVn.jpeg",
-   "observacao": "Menor preço entre 14 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
+   "observacao": "Menor preço entre 13 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "lcd-soundsystem-sound-of-silver",
    "busca": "LCD Soundsystem – Sound of Silver",
    "precoTotal": 517.58,
