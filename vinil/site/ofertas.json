@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-26T21:49:52.823Z",
+ "geradoEm": "2026-12-27T05:44:55.752Z",
  "teto": 200,
  "tetoVarredura": 120,
  "fatorDiscogs": 0.9,
@@ -9,7 +9,7 @@
    "artista": "LCD Soundsystem",
    "titulo": "Sound of Silver",
    "teto": 200,
-   "refDiscogs": 189.51041666666666
+   "refDiscogs": 317.88844086021504
   },
   {
    "chave": "the-rapture-pieces-of-the-people-we-love",
@@ -48,22 +48,6 @@
   }
  ],
  "ofertas": [
-  {
-   "id": "Locomotiva Discos:5cff5e",
-   "fonte": "Locomotiva Discos",
-   "titulo": "Compacto PAUL ANKA - I DON'T LIKE TO SLEEP ALONE (USADO, 7\")",
-   "preco": 20,
-   "url": "https://www.locomotivadiscos.com.br/pd-5cff5e-compacto-paul-anka-i-don-t-like-to-sleep-alone-usado-7.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/5CFF5E/E3A1FD/330xN.jpg",
-   "busca": "Ottis Redding",
-   "precoTotal": 20,
-   "teto": 120,
-   "criterios": {
-    "teto": true,
-    "discogs": null,
-    "maisBarato": null
-   }
-  },
   {
    "id": "Baratos Afins:202161374",
    "fonte": "Baratos Afins",
@@ -135,6 +119,22 @@
    "teto": 120,
    "criterios": {
     "teto": true,
+    "discogs": null,
+    "maisBarato": null
+   }
+  },
+  {
+   "id": "Locomotiva Discos:926643",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP THE MAINLINERS - BRING ON THE SWEETLIFE (NOVO/LACRADO) 150g",
+   "preco": 130,
+   "url": "https://www.locomotivadiscos.com.br/pd-926643-lp-the-mainliners-bring-on-the-sweetlife-novo-lacrado-150g.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/926643/1757A03/330xN.jpg",
+   "busca": "Ottis Redding",
+   "precoTotal": 130,
+   "teto": 120,
+   "criterios": {
+    "teto": false,
     "discogs": null,
     "maisBarato": null
    }
@@ -477,6 +477,22 @@
    }
   },
   {
+   "id": "Locomotiva Discos:978bdd",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP KHRUANGBIN - A LA SALA (NOVO/LACRADO/IMP)",
+   "preco": 240,
+   "url": "https://www.locomotivadiscos.com.br/pd-978bdd-lp-khruangbin-a-la-sala-novo-lacrado-imp.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/978BDD/18806F5/330xN.jpg",
+   "busca": "Ottis Redding",
+   "precoTotal": 240,
+   "teto": 120,
+   "criterios": {
+    "teto": false,
+    "discogs": null,
+    "maisBarato": null
+   }
+  },
+  {
    "id": "Baratos Afins:199915400",
    "fonte": "Baratos Afins",
    "titulo": "50 YEARS OF JAZZ GUITAR - LP",
@@ -591,11 +607,27 @@
    "busca": "LCD Soundsystem – Sound of Silver",
    "precoTotal": 295,
    "teto": 200,
-   "refDiscogs": 189.51041666666666,
+   "refDiscogs": 317.88844086021504,
    "criterios": {
     "teto": false,
     "discogs": false,
     "maisBarato": true
+   }
+  },
+  {
+   "id": "Locomotiva Discos:96ecb2",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP AESOP ROCK - FLOAT (DUPLO/LACRADO/IMP)",
+   "preco": 295,
+   "url": "https://www.locomotivadiscos.com.br/pd-96ecb2-lp-aesop-rock-float-duplo-lacrado-imp.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/96ECB2/1858F3D/330xN.jpg",
+   "busca": "Ottis Redding",
+   "precoTotal": 295,
+   "teto": 120,
+   "criterios": {
+    "teto": false,
+    "discogs": null,
+    "maisBarato": null
    }
   },
   {
@@ -712,22 +744,6 @@
    "url": "https://www.locomotivadiscos.com.br/pd-94ba9d-lp-daft-punk-discovery-novo-lacrado-duplo.html",
    "imagem": "https://s3.amazonaws.com/img.iluria.com/product/94BA9D/17D7C4A/330xN.jpg",
    "busca": "punk",
-   "precoTotal": 350,
-   "teto": 120,
-   "criterios": {
-    "teto": false,
-    "discogs": null,
-    "maisBarato": null
-   }
-  },
-  {
-   "id": "Locomotiva Discos:96d426",
-   "fonte": "Locomotiva Discos",
-   "titulo": "LP MATEUS ALELUIA - FOGUEIRA (NOVO/LACRADO/DUPLO)",
-   "preco": 350,
-   "url": "https://www.locomotivadiscos.com.br/pd-96d426-lp-mateus-aleluia-fogueira-novo-lacrado-duplo.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/96D426/1852FE6/330xN.jpg",
-   "busca": "Ottis Redding",
    "precoTotal": 350,
    "teto": 120,
    "criterios": {
@@ -959,35 +975,6 @@
    }
   },
   {
-   "id": "discogs:12060565",
-   "fonte": "Discogs",
-   "titulo": "LCD Soundsystem - Sound Of Silver (2016, US)",
-   "preco": 138.29,
-   "precoOriginal": {
-    "valor": 138.29,
-    "moeda": "BRL"
-   },
-   "url": "https://www.discogs.com/sell/release/12060565",
-   "imagem": "https://i.discogs.com/doMuynSyHaY6kTKzH34MxCF0IRGNad6njmo9VAebuQY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMDYw/NTY1LTE3Njk4NjM1/MzgtODIyMy5qcGVn.jpeg",
-   "observacao": "Menor preço entre 13 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
-   "desejo": "lcd-soundsystem-sound-of-silver",
-   "busca": "LCD Soundsystem – Sound of Silver",
-   "precoTotal": 517.58,
-   "custos": {
-    "frete": 113,
-    "impostoImportacao": 150.77,
-    "icms": 100.52,
-    "despacho": 15
-   },
-   "teto": 200,
-   "refDiscogs": 189.51041666666666,
-   "criterios": {
-    "teto": false,
-    "discogs": true,
-    "maisBarato": false
-   }
-  },
-  {
    "id": "discogs:30813726",
    "fonte": "Discogs",
    "titulo": "Schedule 1 - Crucible (2024, US)",
@@ -1038,7 +1025,7 @@
     "despacho": 15
    },
    "teto": 200,
-   "refDiscogs": 189.51041666666666,
+   "refDiscogs": 317.88844086021504,
    "criterios": {
     "teto": false,
     "discogs": true,
@@ -1130,6 +1117,35 @@
     "teto": false,
     "discogs": false,
     "maisBarato": null
+   }
+  },
+  {
+   "id": "discogs:1114048",
+   "fonte": "Discogs",
+   "titulo": "LCD Soundsystem - Sound Of Silver (2007, UK)",
+   "preco": 729.03,
+   "precoOriginal": {
+    "valor": 729.03,
+    "moeda": "BRL"
+   },
+   "url": "https://www.discogs.com/sell/release/1114048",
+   "imagem": "https://i.discogs.com/lHyyMEJu5HgBzY8J07eOAhefL0BrXpiuFQjKqzrV8YQ/rs:fit/g:sm/q:90/h:374/w:494/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMTQw/NDgtMTM0NDk3MzAy/OC03NTMyLmpwZWc.jpeg",
+   "observacao": "Menor preço entre 3 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
+   "desejo": "lcd-soundsystem-sound-of-silver",
+   "busca": "LCD Soundsystem – Sound of Silver",
+   "precoTotal": 1699.06,
+   "custos": {
+    "frete": 113,
+    "impostoImportacao": 505.22,
+    "icms": 336.81,
+    "despacho": 15
+   },
+   "teto": 200,
+   "refDiscogs": 317.88844086021504,
+   "criterios": {
+    "teto": false,
+    "discogs": false,
+    "maisBarato": false
    }
   },
   {
