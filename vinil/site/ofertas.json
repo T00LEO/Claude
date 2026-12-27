@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-27T05:44:55.752Z",
+ "geradoEm": "2026-12-27T13:16:33.471Z",
  "teto": 200,
  "tetoVarredura": 120,
  "fatorDiscogs": 0.9,
@@ -9,7 +9,7 @@
    "artista": "LCD Soundsystem",
    "titulo": "Sound of Silver",
    "teto": 200,
-   "refDiscogs": 317.88844086021504
+   "refDiscogs": 379.0208333333333
   },
   {
    "chave": "the-rapture-pieces-of-the-people-we-love",
@@ -30,7 +30,7 @@
    "artista": "Home Front",
    "titulo": "Games of Power",
    "teto": 200,
-   "refDiscogs": 135.06353250000004
+   "refDiscogs": 191.73
   },
   {
    "chave": "foals-what-went-down",
@@ -124,22 +124,6 @@
    }
   },
   {
-   "id": "Locomotiva Discos:926643",
-   "fonte": "Locomotiva Discos",
-   "titulo": "LP THE MAINLINERS - BRING ON THE SWEETLIFE (NOVO/LACRADO) 150g",
-   "preco": 130,
-   "url": "https://www.locomotivadiscos.com.br/pd-926643-lp-the-mainliners-bring-on-the-sweetlife-novo-lacrado-150g.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/926643/1757A03/330xN.jpg",
-   "busca": "Ottis Redding",
-   "precoTotal": 130,
-   "teto": 120,
-   "criterios": {
-    "teto": false,
-    "discogs": null,
-    "maisBarato": null
-   }
-  },
-  {
    "id": "Baratos Afins:202157491",
    "fonte": "Baratos Afins",
    "titulo": "JAZZ ARRANGER VOL1- LP",
@@ -215,12 +199,11 @@
    }
   },
   {
-   "id": "Locomotiva Discos:96812b",
-   "fonte": "Locomotiva Discos",
-   "titulo": "LP VÁRIOS ARTISTAS - A DIVINA TRAGÉDIA - ALTERNATIVE POST-PUNK VOL. 3",
+   "id": "Baratos Afins:363303609",
+   "fonte": "Baratos Afins",
+   "titulo": "LOS EX TRIDENTES - LP",
    "preco": 150,
-   "url": "https://www.locomotivadiscos.com.br/pd-96812b-lp-varios-artistas-a-divina-tragedia-alternative-post-punk-vol-3.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/96812B/183D68B/330xN.jpg",
+   "url": "https://www.baratosafins.com.br/los-ex-tridentes-lp",
    "busca": "punk",
    "precoTotal": 150,
    "teto": 120,
@@ -231,11 +214,12 @@
    }
   },
   {
-   "id": "Baratos Afins:363303609",
-   "fonte": "Baratos Afins",
-   "titulo": "LOS EX TRIDENTES - LP",
+   "id": "Locomotiva Discos:96812b",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP VÁRIOS ARTISTAS - A DIVINA TRAGÉDIA - ALTERNATIVE POST-PUNK VOL. 3",
    "preco": 150,
-   "url": "https://www.baratosafins.com.br/los-ex-tridentes-lp",
+   "url": "https://www.locomotivadiscos.com.br/pd-96812b-lp-varios-artistas-a-divina-tragedia-alternative-post-punk-vol-3.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/96812B/183D68B/330xN.jpg",
    "busca": "punk",
    "precoTotal": 150,
    "teto": 120,
@@ -477,12 +461,12 @@
    }
   },
   {
-   "id": "Locomotiva Discos:978bdd",
+   "id": "Locomotiva Discos:9831fb",
    "fonte": "Locomotiva Discos",
-   "titulo": "LP KHRUANGBIN - A LA SALA (NOVO/LACRADO/IMP)",
+   "titulo": "LP THE MERCURY PROGRAM - FROM THE VAPOR OF GASOLINE (NOVO/LACRADO)",
    "preco": 240,
-   "url": "https://www.locomotivadiscos.com.br/pd-978bdd-lp-khruangbin-a-la-sala-novo-lacrado-imp.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/978BDD/18806F5/330xN.jpg",
+   "url": "https://www.locomotivadiscos.com.br/pd-9831fb-lp-the-mercury-program-from-the-vapor-of-gasoline-novo-lacrado.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/9831FB/18AB58D/330xN.jpg",
    "busca": "Ottis Redding",
    "precoTotal": 240,
    "teto": 120,
@@ -499,6 +483,22 @@
    "preco": 250,
    "url": "https://www.baratosafins.com.br/produto/50-years-of-jazz-guitar.html",
    "busca": "jazz",
+   "precoTotal": 250,
+   "teto": 120,
+   "criterios": {
+    "teto": false,
+    "discogs": null,
+    "maisBarato": null
+   }
+  },
+  {
+   "id": "Locomotiva Discos:989a4e",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP YEAH YEAH YEAHS - SHOW YOUR BONES (NOVO/LACRADO)",
+   "preco": 250,
+   "url": "https://www.locomotivadiscos.com.br/pd-989a4e-lp-yeah-yeah-yeahs-show-your-bones-novo-lacrado.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/989A4E/18C6F69/330xN.jpg",
+   "busca": "Ottis Redding",
    "precoTotal": 250,
    "teto": 120,
    "criterios": {
@@ -607,27 +607,11 @@
    "busca": "LCD Soundsystem – Sound of Silver",
    "precoTotal": 295,
    "teto": 200,
-   "refDiscogs": 317.88844086021504,
+   "refDiscogs": 379.0208333333333,
    "criterios": {
     "teto": false,
-    "discogs": false,
+    "discogs": true,
     "maisBarato": true
-   }
-  },
-  {
-   "id": "Locomotiva Discos:96ecb2",
-   "fonte": "Locomotiva Discos",
-   "titulo": "LP AESOP ROCK - FLOAT (DUPLO/LACRADO/IMP)",
-   "preco": 295,
-   "url": "https://www.locomotivadiscos.com.br/pd-96ecb2-lp-aesop-rock-float-duplo-lacrado-imp.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/96ECB2/1858F3D/330xN.jpg",
-   "busca": "Ottis Redding",
-   "precoTotal": 295,
-   "teto": 120,
-   "criterios": {
-    "teto": false,
-    "discogs": null,
-    "maisBarato": null
    }
   },
   {
@@ -795,7 +779,7 @@
    },
    "url": "https://www.discogs.com/sell/release/7392977",
    "imagem": "https://i.discogs.com/59a1RRECUuB-8DYG6mDzsuBCh7Ud5rcF1Fpu0fqRA0I/rs:fit/g:sm/q:90/h:480/w:480/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczOTI5/NzctMTQ0MDUyNjY2/NC01MjAzLmpwZWc.jpeg",
-   "observacao": "Menor preço entre 54 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
+   "observacao": "Menor preço entre 53 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "foals-what-went-down",
    "busca": "Foals – What went down",
    "precoTotal": 410.5,
@@ -824,7 +808,7 @@
    },
    "url": "https://www.discogs.com/sell/release/15492475",
    "imagem": "https://i.discogs.com/hN4taDZHlkTFowUvGOqQ40KMM7UwxymMyE8J6v0hTlk/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NDky/NDc1LTE1OTI0MzIx/MjAtNTY5NC5qcGVn.jpeg",
-   "observacao": "Menor preço entre 35 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
+   "observacao": "Menor preço entre 13 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "foals-what-went-down",
    "busca": "Foals – What went down",
    "precoTotal": 423.14,
@@ -868,6 +852,22 @@
    "criterios": {
     "teto": false,
     "discogs": true,
+    "maisBarato": null
+   }
+  },
+  {
+   "id": "Locomotiva Discos:9859c2",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP MEGADETH - MEGADETH (2xLPs) (NOVO/LACRADO/IMP)",
+   "preco": 450,
+   "url": "https://www.locomotivadiscos.com.br/pd-9859c2-lp-megadeth-megadeth-2xlps-novo-lacrado-imp.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/9859C2/18B5A72/330xN.jpg",
+   "busca": "Ottis Redding",
+   "precoTotal": 450,
+   "teto": 120,
+   "criterios": {
+    "teto": false,
+    "discogs": null,
     "maisBarato": null
    }
   },
@@ -946,35 +946,6 @@
    }
   },
   {
-   "id": "discogs:37531311",
-   "fonte": "Discogs",
-   "titulo": "Home Front (2) - Games Of Power (2026, Europe)",
-   "preco": 133.05,
-   "precoOriginal": {
-    "valor": 133.05,
-    "moeda": "BRL"
-   },
-   "url": "https://www.discogs.com/sell/release/37531311",
-   "imagem": "https://i.discogs.com/DyDY_XxAFP6dR6wHpIYrZCxDEaX2q_MvMNVYERIYw0U/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NTMx/MzExLTE3ODQ0OTIz/MjYtMTczNS5qcGVn.jpeg",
-   "observacao": "Menor preço entre 7 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
-   "desejo": "home-front-games-of-power",
-   "busca": "Home Front – Games of Power",
-   "precoTotal": 507.1,
-   "custos": {
-    "frete": 113,
-    "impostoImportacao": 147.63,
-    "icms": 98.42,
-    "despacho": 15
-   },
-   "teto": 200,
-   "refDiscogs": 135.06353250000004,
-   "criterios": {
-    "teto": false,
-    "discogs": false,
-    "maisBarato": null
-   }
-  },
-  {
    "id": "discogs:30813726",
    "fonte": "Discogs",
    "titulo": "Schedule 1 - Crucible (2024, US)",
@@ -1004,28 +975,28 @@
    }
   },
   {
-   "id": "discogs:1312950",
+   "id": "discogs:932618",
    "fonte": "Discogs",
-   "titulo": "LCD Soundsystem - Sound Of Silver (2007, US)",
-   "preco": 163.74,
+   "titulo": "LCD Soundsystem - Sound Of Silver (2007, Europe)",
+   "preco": 212.63,
    "precoOriginal": {
-    "valor": 163.74,
+    "valor": 212.63,
     "moeda": "BRL"
    },
-   "url": "https://www.discogs.com/sell/release/1312950",
-   "imagem": "https://i.discogs.com/hIzE3Jtg4GDuWsQk3MSJbOsPRzcT6ydO1HNFqn5_Ojw/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMTI5/NTAtMTU4OTI0ODUy/OS0yNzM1LmpwZWc.jpeg",
-   "observacao": "Menor preço entre 7 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
+   "url": "https://www.discogs.com/sell/release/932618",
+   "imagem": "https://i.discogs.com/iTYwikBvgkWKfkl8ScjppkQTON9zzNnTU4ZL4YlMXcg/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkzMjYx/OC0xNjAyNTM1MDE1/LTExOTIuanBlZw.jpeg",
+   "observacao": "Menor preço entre 14 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "lcd-soundsystem-sound-of-silver",
    "busca": "LCD Soundsystem – Sound of Silver",
-   "precoTotal": 568.48,
+   "precoTotal": 666.26,
    "custos": {
     "frete": 113,
-    "impostoImportacao": 166.04,
-    "icms": 110.7,
+    "impostoImportacao": 195.38,
+    "icms": 130.25,
     "despacho": 15
    },
    "teto": 200,
-   "refDiscogs": 317.88844086021504,
+   "refDiscogs": 379.0208333333333,
    "criterios": {
     "teto": false,
     "discogs": true,
@@ -1062,6 +1033,35 @@
    }
   },
   {
+   "id": "discogs:31394993",
+   "fonte": "Discogs",
+   "titulo": "LCD Soundsystem - Sound Of Silver (2024, Argentina)",
+   "preco": 291.61,
+   "precoOriginal": {
+    "valor": 291.61,
+    "moeda": "BRL"
+   },
+   "url": "https://www.discogs.com/sell/release/31394993",
+   "imagem": "https://i.discogs.com/xOAnHDNLNGcNNwA2rrbBPGKHER71V_Vlj1J9CHptNf0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMzk0/OTkzLTE3MjI3Mzg1/OTMtMTMwMS5qcGVn.jpeg",
+   "observacao": "Menor preço entre 7 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
+   "desejo": "lcd-soundsystem-sound-of-silver",
+   "busca": "LCD Soundsystem – Sound of Silver",
+   "precoTotal": 824.22,
+   "custos": {
+    "frete": 113,
+    "impostoImportacao": 242.77,
+    "icms": 161.84,
+    "despacho": 15
+   },
+   "teto": 200,
+   "refDiscogs": 379.0208333333333,
+   "criterios": {
+    "teto": false,
+    "discogs": true,
+    "maisBarato": false
+   }
+  },
+  {
    "id": "discogs:26264924",
    "fonte": "Discogs",
    "titulo": "Home Front (2) - Games Of Power (2023, UK)",
@@ -1083,7 +1083,7 @@
     "despacho": 15
    },
    "teto": 200,
-   "refDiscogs": 135.06353250000004,
+   "refDiscogs": 191.73,
    "criterios": {
     "teto": false,
     "discogs": false,
@@ -1117,35 +1117,6 @@
     "teto": false,
     "discogs": false,
     "maisBarato": null
-   }
-  },
-  {
-   "id": "discogs:1114048",
-   "fonte": "Discogs",
-   "titulo": "LCD Soundsystem - Sound Of Silver (2007, UK)",
-   "preco": 729.03,
-   "precoOriginal": {
-    "valor": 729.03,
-    "moeda": "BRL"
-   },
-   "url": "https://www.discogs.com/sell/release/1114048",
-   "imagem": "https://i.discogs.com/lHyyMEJu5HgBzY8J07eOAhefL0BrXpiuFQjKqzrV8YQ/rs:fit/g:sm/q:90/h:374/w:494/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMTQw/NDgtMTM0NDk3MzAy/OC03NTMyLmpwZWc.jpeg",
-   "observacao": "Menor preço entre 3 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
-   "desejo": "lcd-soundsystem-sound-of-silver",
-   "busca": "LCD Soundsystem – Sound of Silver",
-   "precoTotal": 1699.06,
-   "custos": {
-    "frete": 113,
-    "impostoImportacao": 505.22,
-    "icms": 336.81,
-    "despacho": 15
-   },
-   "teto": 200,
-   "refDiscogs": 317.88844086021504,
-   "criterios": {
-    "teto": false,
-    "discogs": false,
-    "maisBarato": false
    }
   },
   {
