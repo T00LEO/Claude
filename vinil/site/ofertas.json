@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-27T13:16:33.471Z",
+ "geradoEm": "2026-12-27T22:16:21.065Z",
  "teto": 200,
  "tetoVarredura": 120,
  "fatorDiscogs": 0.9,
@@ -199,11 +199,12 @@
    }
   },
   {
-   "id": "Baratos Afins:363303609",
-   "fonte": "Baratos Afins",
-   "titulo": "LOS EX TRIDENTES - LP",
+   "id": "Locomotiva Discos:96812b",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP VÁRIOS ARTISTAS - A DIVINA TRAGÉDIA - ALTERNATIVE POST-PUNK VOL. 3",
    "preco": 150,
-   "url": "https://www.baratosafins.com.br/los-ex-tridentes-lp",
+   "url": "https://www.locomotivadiscos.com.br/pd-96812b-lp-varios-artistas-a-divina-tragedia-alternative-post-punk-vol-3.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/96812B/183D68B/330xN.jpg",
    "busca": "punk",
    "precoTotal": 150,
    "teto": 120,
@@ -214,12 +215,11 @@
    }
   },
   {
-   "id": "Locomotiva Discos:96812b",
-   "fonte": "Locomotiva Discos",
-   "titulo": "LP VÁRIOS ARTISTAS - A DIVINA TRAGÉDIA - ALTERNATIVE POST-PUNK VOL. 3",
+   "id": "Baratos Afins:363303609",
+   "fonte": "Baratos Afins",
+   "titulo": "LOS EX TRIDENTES - LP",
    "preco": 150,
-   "url": "https://www.locomotivadiscos.com.br/pd-96812b-lp-varios-artistas-a-divina-tragedia-alternative-post-punk-vol-3.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/96812B/183D68B/330xN.jpg",
+   "url": "https://www.baratosafins.com.br/los-ex-tridentes-lp",
    "busca": "punk",
    "precoTotal": 150,
    "teto": 120,
@@ -461,44 +461,12 @@
    }
   },
   {
-   "id": "Locomotiva Discos:9831fb",
-   "fonte": "Locomotiva Discos",
-   "titulo": "LP THE MERCURY PROGRAM - FROM THE VAPOR OF GASOLINE (NOVO/LACRADO)",
-   "preco": 240,
-   "url": "https://www.locomotivadiscos.com.br/pd-9831fb-lp-the-mercury-program-from-the-vapor-of-gasoline-novo-lacrado.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/9831FB/18AB58D/330xN.jpg",
-   "busca": "Ottis Redding",
-   "precoTotal": 240,
-   "teto": 120,
-   "criterios": {
-    "teto": false,
-    "discogs": null,
-    "maisBarato": null
-   }
-  },
-  {
    "id": "Baratos Afins:199915400",
    "fonte": "Baratos Afins",
    "titulo": "50 YEARS OF JAZZ GUITAR - LP",
    "preco": 250,
    "url": "https://www.baratosafins.com.br/produto/50-years-of-jazz-guitar.html",
    "busca": "jazz",
-   "precoTotal": 250,
-   "teto": 120,
-   "criterios": {
-    "teto": false,
-    "discogs": null,
-    "maisBarato": null
-   }
-  },
-  {
-   "id": "Locomotiva Discos:989a4e",
-   "fonte": "Locomotiva Discos",
-   "titulo": "LP YEAH YEAH YEAHS - SHOW YOUR BONES (NOVO/LACRADO)",
-   "preco": 250,
-   "url": "https://www.locomotivadiscos.com.br/pd-989a4e-lp-yeah-yeah-yeahs-show-your-bones-novo-lacrado.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/989A4E/18C6F69/330xN.jpg",
-   "busca": "Ottis Redding",
    "precoTotal": 250,
    "teto": 120,
    "criterios": {
@@ -612,6 +580,22 @@
     "teto": false,
     "discogs": true,
     "maisBarato": true
+   }
+  },
+  {
+   "id": "Locomotiva Discos:98327c",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP CASSIANO - APRESENTAMOS NOSSO CASSIANO (NOVO/LACRADO)",
+   "preco": 295,
+   "url": "https://www.locomotivadiscos.com.br/pd-98327c-lp-cassiano-apresentamos-nosso-cassiano-novo-lacrado.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/98327C/18AB819/330xN.jpg",
+   "busca": "Ottis Redding",
+   "precoTotal": 295,
+   "teto": 120,
+   "criterios": {
+    "teto": false,
+    "discogs": null,
+    "maisBarato": null
    }
   },
   {
@@ -779,7 +763,7 @@
    },
    "url": "https://www.discogs.com/sell/release/7392977",
    "imagem": "https://i.discogs.com/59a1RRECUuB-8DYG6mDzsuBCh7Ud5rcF1Fpu0fqRA0I/rs:fit/g:sm/q:90/h:480/w:480/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczOTI5/NzctMTQ0MDUyNjY2/NC01MjAzLmpwZWc.jpeg",
-   "observacao": "Menor preço entre 53 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
+   "observacao": "Menor preço entre 52 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "foals-what-went-down",
    "busca": "Foals – What went down",
    "precoTotal": 410.5,
@@ -808,7 +792,7 @@
    },
    "url": "https://www.discogs.com/sell/release/15492475",
    "imagem": "https://i.discogs.com/hN4taDZHlkTFowUvGOqQ40KMM7UwxymMyE8J6v0hTlk/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NDky/NDc1LTE1OTI0MzIx/MjAtNTY5NC5qcGVn.jpeg",
-   "observacao": "Menor preço entre 13 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
+   "observacao": "Menor preço entre 14 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "foals-what-went-down",
    "busca": "Foals – What went down",
    "precoTotal": 423.14,
@@ -852,22 +836,6 @@
    "criterios": {
     "teto": false,
     "discogs": true,
-    "maisBarato": null
-   }
-  },
-  {
-   "id": "Locomotiva Discos:9859c2",
-   "fonte": "Locomotiva Discos",
-   "titulo": "LP MEGADETH - MEGADETH (2xLPs) (NOVO/LACRADO/IMP)",
-   "preco": 450,
-   "url": "https://www.locomotivadiscos.com.br/pd-9859c2-lp-megadeth-megadeth-2xlps-novo-lacrado-imp.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/9859C2/18B5A72/330xN.jpg",
-   "busca": "Ottis Redding",
-   "precoTotal": 450,
-   "teto": 120,
-   "criterios": {
-    "teto": false,
-    "discogs": null,
     "maisBarato": null
    }
   },
@@ -1036,21 +1004,21 @@
    "id": "discogs:31394993",
    "fonte": "Discogs",
    "titulo": "LCD Soundsystem - Sound Of Silver (2024, Argentina)",
-   "preco": 291.61,
+   "preco": 259.35,
    "precoOriginal": {
-    "valor": 291.61,
+    "valor": 259.35,
     "moeda": "BRL"
    },
    "url": "https://www.discogs.com/sell/release/31394993",
    "imagem": "https://i.discogs.com/xOAnHDNLNGcNNwA2rrbBPGKHER71V_Vlj1J9CHptNf0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMzk0/OTkzLTE3MjI3Mzg1/OTMtMTMwMS5qcGVn.jpeg",
-   "observacao": "Menor preço entre 7 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
+   "observacao": "Menor preço entre 8 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "lcd-soundsystem-sound-of-silver",
    "busca": "LCD Soundsystem – Sound of Silver",
-   "precoTotal": 824.22,
+   "precoTotal": 759.7,
    "custos": {
     "frete": 113,
-    "impostoImportacao": 242.77,
-    "icms": 161.84,
+    "impostoImportacao": 223.41,
+    "icms": 148.94,
     "despacho": 15
    },
    "teto": 200,
