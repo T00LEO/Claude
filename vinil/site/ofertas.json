@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-27T22:16:21.065Z",
+ "geradoEm": "2026-12-28T06:31:33.321Z",
  "teto": 200,
  "tetoVarredura": 120,
  "fatorDiscogs": 0.9,
@@ -9,7 +9,7 @@
    "artista": "LCD Soundsystem",
    "titulo": "Sound of Silver",
    "teto": 200,
-   "refDiscogs": 379.0208333333333
+   "refDiscogs": 189.51041666666666
   },
   {
    "chave": "the-rapture-pieces-of-the-people-we-love",
@@ -30,7 +30,7 @@
    "artista": "Home Front",
    "titulo": "Games of Power",
    "teto": 200,
-   "refDiscogs": 191.73
+   "refDiscogs": 204.79
   },
   {
    "chave": "foals-what-went-down",
@@ -48,6 +48,22 @@
   }
  ],
  "ofertas": [
+  {
+   "id": "Locomotiva Discos:6f7e84",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP RICK ASTLEY - HOLD ME IN YOUR ARMS (1988) (NM)",
+   "preco": 60,
+   "url": "https://www.locomotivadiscos.com.br/pd-6f7e84-lp-rick-astley-hold-me-in-your-arms-1988-nm.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/6F7E84/114717B/330xN.jpg",
+   "busca": "Ottis Redding",
+   "precoTotal": 60,
+   "teto": 120,
+   "criterios": {
+    "teto": true,
+    "discogs": null,
+    "maisBarato": null
+   }
+  },
   {
    "id": "Baratos Afins:202161374",
    "fonte": "Baratos Afins",
@@ -199,12 +215,11 @@
    }
   },
   {
-   "id": "Locomotiva Discos:96812b",
-   "fonte": "Locomotiva Discos",
-   "titulo": "LP VÁRIOS ARTISTAS - A DIVINA TRAGÉDIA - ALTERNATIVE POST-PUNK VOL. 3",
+   "id": "Baratos Afins:363303609",
+   "fonte": "Baratos Afins",
+   "titulo": "LOS EX TRIDENTES - LP",
    "preco": 150,
-   "url": "https://www.locomotivadiscos.com.br/pd-96812b-lp-varios-artistas-a-divina-tragedia-alternative-post-punk-vol-3.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/96812B/183D68B/330xN.jpg",
+   "url": "https://www.baratosafins.com.br/los-ex-tridentes-lp",
    "busca": "punk",
    "precoTotal": 150,
    "teto": 120,
@@ -215,11 +230,12 @@
    }
   },
   {
-   "id": "Baratos Afins:363303609",
-   "fonte": "Baratos Afins",
-   "titulo": "LOS EX TRIDENTES - LP",
+   "id": "Locomotiva Discos:96812b",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP VÁRIOS ARTISTAS - A DIVINA TRAGÉDIA - ALTERNATIVE POST-PUNK VOL. 3",
    "preco": 150,
-   "url": "https://www.baratosafins.com.br/los-ex-tridentes-lp",
+   "url": "https://www.locomotivadiscos.com.br/pd-96812b-lp-varios-artistas-a-divina-tragedia-alternative-post-punk-vol-3.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/96812B/183D68B/330xN.jpg",
    "busca": "punk",
    "precoTotal": 150,
    "teto": 120,
@@ -575,27 +591,11 @@
    "busca": "LCD Soundsystem – Sound of Silver",
    "precoTotal": 295,
    "teto": 200,
-   "refDiscogs": 379.0208333333333,
+   "refDiscogs": 189.51041666666666,
    "criterios": {
     "teto": false,
-    "discogs": true,
+    "discogs": false,
     "maisBarato": true
-   }
-  },
-  {
-   "id": "Locomotiva Discos:98327c",
-   "fonte": "Locomotiva Discos",
-   "titulo": "LP CASSIANO - APRESENTAMOS NOSSO CASSIANO (NOVO/LACRADO)",
-   "preco": 295,
-   "url": "https://www.locomotivadiscos.com.br/pd-98327c-lp-cassiano-apresentamos-nosso-cassiano-novo-lacrado.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/98327C/18AB819/330xN.jpg",
-   "busca": "Ottis Redding",
-   "precoTotal": 295,
-   "teto": 120,
-   "criterios": {
-    "teto": false,
-    "discogs": null,
-    "maisBarato": null
    }
   },
   {
@@ -713,6 +713,22 @@
    "imagem": "https://s3.amazonaws.com/img.iluria.com/product/94BA9D/17D7C4A/330xN.jpg",
    "busca": "punk",
    "precoTotal": 350,
+   "teto": 120,
+   "criterios": {
+    "teto": false,
+    "discogs": null,
+    "maisBarato": null
+   }
+  },
+  {
+   "id": "Locomotiva Discos:98255b",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP STARS OF THE LID - MUSIC FOR NITROUS OXIDE (2xLPs) (NOVO/LACRADO)",
+   "preco": 360,
+   "url": "https://www.locomotivadiscos.com.br/pd-98255b-lp-stars-of-the-lid-music-for-nitrous-oxide-2xlps-novo-lacrado.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/98255B/18A8106/330xN.jpg",
+   "busca": "Ottis Redding",
+   "precoTotal": 360,
    "teto": 120,
    "criterios": {
     "teto": false,
@@ -914,6 +930,35 @@
    }
   },
   {
+   "id": "discogs:37531311",
+   "fonte": "Discogs",
+   "titulo": "Home Front (2) - Games Of Power (2026, Europe)",
+   "preco": 133.05,
+   "precoOriginal": {
+    "valor": 133.05,
+    "moeda": "BRL"
+   },
+   "url": "https://www.discogs.com/sell/release/37531311",
+   "imagem": "https://i.discogs.com/DyDY_XxAFP6dR6wHpIYrZCxDEaX2q_MvMNVYERIYw0U/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NTMx/MzExLTE3ODQ0OTIz/MjYtMTczNS5qcGVn.jpeg",
+   "observacao": "Menor preço entre 6 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
+   "desejo": "home-front-games-of-power",
+   "busca": "Home Front – Games of Power",
+   "precoTotal": 507.1,
+   "custos": {
+    "frete": 113,
+    "impostoImportacao": 147.63,
+    "icms": 98.42,
+    "despacho": 15
+   },
+   "teto": 200,
+   "refDiscogs": 204.79,
+   "criterios": {
+    "teto": false,
+    "discogs": true,
+    "maisBarato": null
+   }
+  },
+  {
    "id": "discogs:30813726",
    "fonte": "Discogs",
    "titulo": "Schedule 1 - Crucible (2024, US)",
@@ -943,6 +988,35 @@
    }
   },
   {
+   "id": "discogs:1312950",
+   "fonte": "Discogs",
+   "titulo": "LCD Soundsystem - Sound Of Silver (2007, US)",
+   "preco": 163.74,
+   "precoOriginal": {
+    "valor": 163.74,
+    "moeda": "BRL"
+   },
+   "url": "https://www.discogs.com/sell/release/1312950",
+   "imagem": "https://i.discogs.com/hIzE3Jtg4GDuWsQk3MSJbOsPRzcT6ydO1HNFqn5_Ojw/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMTI5/NTAtMTU4OTI0ODUy/OS0yNzM1LmpwZWc.jpeg",
+   "observacao": "Menor preço entre 8 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
+   "desejo": "lcd-soundsystem-sound-of-silver",
+   "busca": "LCD Soundsystem – Sound of Silver",
+   "precoTotal": 568.48,
+   "custos": {
+    "frete": 113,
+    "impostoImportacao": 166.04,
+    "icms": 110.7,
+    "despacho": 15
+   },
+   "teto": 200,
+   "refDiscogs": 189.51041666666666,
+   "criterios": {
+    "teto": false,
+    "discogs": true,
+    "maisBarato": false
+   }
+  },
+  {
    "id": "discogs:932618",
    "fonte": "Discogs",
    "titulo": "LCD Soundsystem - Sound Of Silver (2007, Europe)",
@@ -964,10 +1038,10 @@
     "despacho": 15
    },
    "teto": 200,
-   "refDiscogs": 379.0208333333333,
+   "refDiscogs": 189.51041666666666,
    "criterios": {
     "teto": false,
-    "discogs": true,
+    "discogs": false,
     "maisBarato": false
    }
   },
@@ -1022,10 +1096,10 @@
     "despacho": 15
    },
    "teto": 200,
-   "refDiscogs": 379.0208333333333,
+   "refDiscogs": 189.51041666666666,
    "criterios": {
     "teto": false,
-    "discogs": true,
+    "discogs": false,
     "maisBarato": false
    }
   },
@@ -1051,7 +1125,7 @@
     "despacho": 15
    },
    "teto": 200,
-   "refDiscogs": 191.73,
+   "refDiscogs": 204.79,
    "criterios": {
     "teto": false,
     "discogs": false,
