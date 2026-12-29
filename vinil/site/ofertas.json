@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-29T07:06:38.678Z",
+ "geradoEm": "2026-12-29T19:58:04.320Z",
  "teto": 200,
  "tetoVarredura": 120,
  "fatorDiscogs": 0.9,
@@ -30,14 +30,14 @@
    "artista": "Home Front",
    "titulo": "Games of Power",
    "teto": 200,
-   "refDiscogs": 191.83
+   "refDiscogs": 191.65
   },
   {
    "chave": "foals-what-went-down",
    "artista": "Foals",
    "titulo": "What went down",
    "teto": 200,
-   "refDiscogs": 213.8180625
+   "refDiscogs": 177.6489414893617
   },
   {
    "chave": "schedule-1-crucible",
@@ -321,6 +321,22 @@
    }
   },
   {
+   "id": "Locomotiva Discos:65f31a",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP DIVE - SNAKEDRESSED (VINIL AMARELO) (VINIL DUPLO) (NOVO)",
+   "preco": 170,
+   "url": "https://www.locomotivadiscos.com.br/pd-65f31a-lp-dive-snakedressed-vinil-amarelo-vinil-duplo-novo.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/65F31A/FB292F/330xN.jpg",
+   "busca": "Ottis Redding",
+   "precoTotal": 170,
+   "teto": 120,
+   "criterios": {
+    "teto": false,
+    "discogs": null,
+    "maisBarato": null
+   }
+  },
+  {
    "id": "Baratos Afins:202112929",
    "fonte": "Baratos Afins",
    "titulo": "CHOCK GERAL - NOTICIAS DE PAZ- LP",
@@ -374,22 +390,6 @@
    "url": "https://www.baratosafins.com.br/produto/nat-king-cole-the-feeling-of-jazz.html",
    "busca": "jazz",
    "precoTotal": 190,
-   "teto": 120,
-   "criterios": {
-    "teto": false,
-    "discogs": null,
-    "maisBarato": null
-   }
-  },
-  {
-   "id": "Locomotiva Discos:985fad",
-   "fonte": "Locomotiva Discos",
-   "titulo": "LP LETIERES LEITE & ORKESTRA RUMPILEZZ - MOACIR DE TODOS OS SANTOS",
-   "preco": 195,
-   "url": "https://www.locomotivadiscos.com.br/pd-985fad-lp-letieres-leite-orkestra-rumpilezz-moacir-de-todos-os-santos.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/985FAD/18B756E/330xN.jpg",
-   "busca": "Ottis Redding",
-   "precoTotal": 195,
    "teto": 120,
    "criterios": {
     "teto": false,
@@ -483,6 +483,22 @@
    "preco": 250,
    "url": "https://www.baratosafins.com.br/produto/50-years-of-jazz-guitar.html",
    "busca": "jazz",
+   "precoTotal": 250,
+   "teto": 120,
+   "criterios": {
+    "teto": false,
+    "discogs": null,
+    "maisBarato": null
+   }
+  },
+  {
+   "id": "Locomotiva Discos:95ee1c",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP DESTINY - THE TRACY CHAPTER (VINIL VERDE) (USADO)",
+   "preco": 250,
+   "url": "https://www.locomotivadiscos.com.br/pd-95ee1c-lp-destiny-the-tracy-chapter-vinil-verde-usado.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/95EE1C/1818DDC/330xN.jpg",
+   "busca": "Ottis Redding",
    "precoTotal": 250,
    "teto": 120,
    "criterios": {
@@ -599,6 +615,22 @@
    }
   },
   {
+   "id": "Locomotiva Discos:9897e9",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP ORIGENS - ORIGENS (2xLPs 180g) (VERMELHO/AMARELO) (USADO/NM)",
+   "preco": 300,
+   "url": "https://www.locomotivadiscos.com.br/pd-9897e9-lp-origens-origens-2xlps-180g-vermelho-amarelo-usado-nm.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/9897E9/18C63A9/330xN.jpg",
+   "busca": "Ottis Redding",
+   "precoTotal": 300,
+   "teto": 120,
+   "criterios": {
+    "teto": false,
+    "discogs": null,
+    "maisBarato": null
+   }
+  },
+  {
    "id": "Baratos Afins:375651404",
    "fonte": "Baratos Afins",
    "titulo": "RED HOT CHILI PEPPERS - MOTHER'S MILK - LP",
@@ -673,6 +705,22 @@
    }
   },
   {
+   "id": "Locomotiva Discos:989d59",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP ALICE IN CHAINS - UNPLUGGED (2xLPs) (NOVO/LACRADO)",
+   "preco": 340,
+   "url": "https://www.locomotivadiscos.com.br/pd-989d59-lp-alice-in-chains-unplugged-2xlps-novo-lacrado.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/989D59/18C7B95/330xN.jpg",
+   "busca": "Ottis Redding",
+   "precoTotal": 340,
+   "teto": 120,
+   "criterios": {
+    "teto": false,
+    "discogs": null,
+    "maisBarato": null
+   }
+  },
+  {
    "id": "Locomotiva Discos:987fef",
    "fonte": "Locomotiva Discos",
    "titulo": "LP CAN'T STOP IT II - AUSTRALIAN POST-PUNK 1979-84 (2xLPs) (NOV/LAC)",
@@ -712,22 +760,6 @@
    "url": "https://www.locomotivadiscos.com.br/pd-94ba9d-lp-daft-punk-discovery-novo-lacrado-duplo.html",
    "imagem": "https://s3.amazonaws.com/img.iluria.com/product/94BA9D/17D7C4A/330xN.jpg",
    "busca": "punk",
-   "precoTotal": 350,
-   "teto": 120,
-   "criterios": {
-    "teto": false,
-    "discogs": null,
-    "maisBarato": null
-   }
-  },
-  {
-   "id": "Locomotiva Discos:9745ec",
-   "fonte": "Locomotiva Discos",
-   "titulo": "LP THE HARD QUARTET - THE HARD QUARTET (DUPLO/LACRADO/IMP)",
-   "preco": 350,
-   "url": "https://www.locomotivadiscos.com.br/pd-9745ec-lp-the-hard-quartet-the-hard-quartet-duplo-lacrado-imp.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/9745EC/186F1C1/330xN.jpg",
-   "busca": "Ottis Redding",
    "precoTotal": 350,
    "teto": 120,
    "criterios": {
@@ -790,36 +822,7 @@
     "despacho": 15
    },
    "teto": 200,
-   "refDiscogs": 213.8180625,
-   "criterios": {
-    "teto": false,
-    "discogs": true,
-    "maisBarato": null
-   }
-  },
-  {
-   "id": "discogs:15492475",
-   "fonte": "Discogs",
-   "titulo": "Foals - What Went Down (2015, UK & Europe)",
-   "preco": 90.76,
-   "precoOriginal": {
-    "valor": 90.76,
-    "moeda": "BRL"
-   },
-   "url": "https://www.discogs.com/sell/release/15492475",
-   "imagem": "https://i.discogs.com/hN4taDZHlkTFowUvGOqQ40KMM7UwxymMyE8J6v0hTlk/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NDky/NDc1LTE1OTI0MzIx/MjAtNTY5NC5qcGVn.jpeg",
-   "observacao": "Menor preço entre 14 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
-   "desejo": "foals-what-went-down",
-   "busca": "Foals – What went down",
-   "precoTotal": 423.72,
-   "custos": {
-    "frete": 113.6,
-    "impostoImportacao": 122.62,
-    "icms": 81.74,
-    "despacho": 15
-   },
-   "teto": 200,
-   "refDiscogs": 213.8180625,
+   "refDiscogs": 177.6489414893617,
    "criterios": {
     "teto": false,
     "discogs": true,
@@ -901,6 +904,35 @@
    }
   },
   {
+   "id": "discogs:26287316",
+   "fonte": "Discogs",
+   "titulo": "Home Front (2) - Games Of Power (2023, UK)",
+   "preco": 134.04,
+   "precoOriginal": {
+    "valor": 134.04,
+    "moeda": "BRL"
+   },
+   "url": "https://www.discogs.com/sell/release/26287316",
+   "imagem": "https://i.discogs.com/6rLoqnU4DTf4MitESLfsQRPGLEQd1LhWKjte1I8qs6Q/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2Mjg3/MzE2LTE2ODgyMDEx/OTMtNTI2Ni5qcGVn.jpeg",
+   "observacao": "Menor preço entre 36 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
+   "desejo": "home-front-games-of-power",
+   "busca": "Home Front – Games of Power",
+   "precoTotal": 510.28,
+   "custos": {
+    "frete": 113.6,
+    "impostoImportacao": 148.58,
+    "icms": 99.06,
+    "despacho": 15
+   },
+   "teto": 200,
+   "refDiscogs": 191.65,
+   "criterios": {
+    "teto": false,
+    "discogs": true,
+    "maisBarato": null
+   }
+  },
+  {
    "id": "discogs:30813726",
    "fonte": "Discogs",
    "titulo": "Schedule 1 - Crucible (2024, US)",
@@ -956,6 +988,35 @@
     "teto": false,
     "discogs": true,
     "maisBarato": false
+   }
+  },
+  {
+   "id": "discogs:35365384",
+   "fonte": "Discogs",
+   "titulo": "Foals - What Went Down (2025, Worldwide)",
+   "preco": 168.29,
+   "precoOriginal": {
+    "valor": 168.29,
+    "moeda": "BRL"
+   },
+   "url": "https://www.discogs.com/sell/release/35365384",
+   "imagem": "https://i.discogs.com/yJWVWkmZfK4LBBJxe4-EqM9B0QrTKdgfsZUb-OGzOss/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MzY1/Mzg0LTE3NjAzNzU2/MTEtODcxOC5qcGVn.jpeg",
+   "observacao": "Menor preço entre 31 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
+   "desejo": "foals-what-went-down",
+   "busca": "Foals – What went down",
+   "precoTotal": 578.78,
+   "custos": {
+    "frete": 113.6,
+    "impostoImportacao": 169.13,
+    "icms": 112.76,
+    "despacho": 15
+   },
+   "teto": 200,
+   "refDiscogs": 177.6489414893617,
+   "criterios": {
+    "teto": false,
+    "discogs": false,
+    "maisBarato": null
    }
   },
   {
@@ -1017,35 +1078,6 @@
    }
   },
   {
-   "id": "discogs:26264924",
-   "fonte": "Discogs",
-   "titulo": "Home Front (2) - Games Of Power (2023, UK)",
-   "preco": 363.1,
-   "precoOriginal": {
-    "valor": 363.1,
-    "moeda": "BRL"
-   },
-   "url": "https://www.discogs.com/sell/release/26264924",
-   "imagem": "https://i.discogs.com/-z-_OQVI-HkRe0IH1E4ldf-S9_sDHn9DV_hFAdukSLw/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MjY0/OTI0LTE3MTIyNzQx/NzAtNTU0MC5qcGVn.jpeg",
-   "observacao": "Menor preço entre 1 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
-   "desejo": "home-front-games-of-power",
-   "busca": "Home Front – Games of Power",
-   "precoTotal": 968.4,
-   "custos": {
-    "frete": 113.6,
-    "impostoImportacao": 286.02,
-    "icms": 190.68,
-    "despacho": 15
-   },
-   "teto": 200,
-   "refDiscogs": 191.83,
-   "criterios": {
-    "teto": false,
-    "discogs": false,
-    "maisBarato": null
-   }
-  },
-  {
    "id": "discogs:7404155",
    "fonte": "Discogs",
    "titulo": "Foals - What Went Down (2015, UK & Europe)",
@@ -1067,7 +1099,7 @@
     "despacho": 15
    },
    "teto": 200,
-   "refDiscogs": 213.8180625,
+   "refDiscogs": 177.6489414893617,
    "criterios": {
     "teto": false,
     "discogs": false,
