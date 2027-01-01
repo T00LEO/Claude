@@ -1,5 +1,5 @@
 {
- "geradoEm": "2027-01-01T06:54:41.570Z",
+ "geradoEm": "2027-01-01T19:52:12.303Z",
  "teto": 200,
  "tetoVarredura": 120,
  "fatorDiscogs": 0.9,
@@ -30,7 +30,7 @@
    "artista": "Home Front",
    "titulo": "Games of Power",
    "teto": 200,
-   "refDiscogs": 153.92378368421052
+   "refDiscogs": 214.15875000000003
   },
   {
    "chave": "foals-what-went-down",
@@ -222,6 +222,22 @@
    "url": "https://www.baratosafins.com.br/los-ex-tridentes-lp",
    "busca": "punk",
    "precoTotal": 150,
+   "teto": 120,
+   "criterios": {
+    "teto": false,
+    "discogs": null,
+    "maisBarato": null
+   }
+  },
+  {
+   "id": "Locomotiva Discos:955cea",
+   "fonte": "Locomotiva Discos",
+   "titulo": "LP VÁRIOS - LOUNGE BOSSA ORCHESTRA (NOVO)",
+   "preco": 155,
+   "url": "https://www.locomotivadiscos.com.br/pd-955cea-lp-varios-lounge-bossa-orchestra-novo.html",
+   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/955CEA/17F84D3/330xN.jpg",
+   "busca": "Ottis Redding",
+   "precoTotal": 155,
    "teto": 120,
    "criterios": {
     "teto": false,
@@ -554,22 +570,6 @@
    }
   },
   {
-   "id": "Locomotiva Discos:987567",
-   "fonte": "Locomotiva Discos",
-   "titulo": "LP PLACEBO - PLACEBO RE:CREATED (LP+7\") (NOVO/LACRADO/IMP)",
-   "preco": 310,
-   "url": "https://www.locomotivadiscos.com.br/pd-987567-lp-placebo-placebo-re-created-lp-7-novo-lacrado-imp.html",
-   "imagem": "https://s3.amazonaws.com/img.iluria.com/product/987567/18BCED1/330xN.jpg",
-   "busca": "Ottis Redding",
-   "precoTotal": 310,
-   "teto": 120,
-   "criterios": {
-    "teto": false,
-    "discogs": null,
-    "maisBarato": null
-   }
-  },
-  {
    "id": "Baratos Afins:375651404",
    "fonte": "Baratos Afins",
    "titulo": "RED HOT CHILI PEPPERS - MOTHER'S MILK - LP",
@@ -734,7 +734,7 @@
    },
    "url": "https://www.discogs.com/sell/release/7392977",
    "imagem": "https://i.discogs.com/59a1RRECUuB-8DYG6mDzsuBCh7Ud5rcF1Fpu0fqRA0I/rs:fit/g:sm/q:90/h:480/w:480/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczOTI5/NzctMTQ0MDUyNjY2/NC01MjAzLmpwZWc.jpeg",
-   "observacao": "Menor preço entre 51 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
+   "observacao": "Menor preço entre 50 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
    "desejo": "foals-what-went-down",
    "busca": "Foals – What went down",
    "precoTotal": 415.7,
@@ -849,35 +849,6 @@
    },
    "teto": 200,
    "refDiscogs": 135.25815789473683,
-   "criterios": {
-    "teto": false,
-    "discogs": true,
-    "maisBarato": null
-   }
-  },
-  {
-   "id": "discogs:26287316",
-   "fonte": "Discogs",
-   "titulo": "Home Front (2) - Games Of Power (2023, UK)",
-   "preco": 133.75,
-   "precoOriginal": {
-    "valor": 133.75,
-    "moeda": "BRL"
-   },
-   "url": "https://www.discogs.com/sell/release/26287316",
-   "imagem": "https://i.discogs.com/6rLoqnU4DTf4MitESLfsQRPGLEQd1LhWKjte1I8qs6Q/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2Mjg3/MzE2LTE2ODgyMDEx/OTMtNTI2Ni5qcGVn.jpeg",
-   "observacao": "Menor preço entre 32 anúncio(s); total supõe vendedor no exterior (frete e impostos estimados)",
-   "desejo": "home-front-games-of-power",
-   "busca": "Home Front – Games of Power",
-   "precoTotal": 511.3,
-   "custos": {
-    "frete": 114.4,
-    "impostoImportacao": 148.89,
-    "icms": 99.26,
-    "despacho": 15
-   },
-   "teto": 200,
-   "refDiscogs": 153.92378368421052,
    "criterios": {
     "teto": false,
     "discogs": true,
@@ -1022,7 +993,7 @@
     "despacho": 15
    },
    "teto": 200,
-   "refDiscogs": 153.92378368421052,
+   "refDiscogs": 214.15875000000003,
    "criterios": {
     "teto": false,
     "discogs": false,
